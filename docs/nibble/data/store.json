@@ -17934,6 +17934,111 @@
 },
 "yield": "4"
 },
+"pe-apple-cinnamon-overnight-oats": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#b99279",
+"creator": "thepickyeater",
+"date": "2026-11-24",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:14+00:00",
+"id": "pe-apple-cinnamon-overnight-oats",
+"ingredients": [
+"2 cups rolled oats",
+"1/4 cup chia seeds",
+"1 cup plain Greek coconut milk yogurt",
+"2 cup plant milk",
+"2 tsp ground cinnamon (divided)",
+"1 tsp ground nutmeg (divided)",
+"2 tsp vanilla extract",
+"2 tbsp maple syrup",
+"2 tbsp vegan butter",
+"2 Honeycrisp Apples (cored and diced)",
+"2 tsp ground cinnamon",
+"1 tsp ground nutmeg",
+"2 tbsp maple syrup"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 250,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-apple-cinnamon-overnight-oats.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/apple-cinnamon-overnight-oats/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Add all of the ingredients for the oats to a blender. Blend until smooth and creamy.",
+"Pour the mixture evenly into four glass containers.",
+"Dice the apples, removing the core and the seeds.",
+"Melt the vegan butter over medium heat in a saucepan.",
+"Add the apples and sprinkle with cinnamon, nutmeg, and maple syrup. Stir to combine. Lower the heat and simmer for about 5 minutes or until softened.",
+"Top the oats with the apple mixture.",
+"Cover the jars and refrigerate overnight.",
+"In the morning, top with chopped walnuts or pecans if desired, and sprinkle with cinnamon."
+],
+"summary": "If you need some morning motivation, these apple cinnamon overnight oats are sure to get you up and out of bed. Sweet apples, creamy oats, and warm cinnamon make this one of my favorite fall overnight…",
+"tags": [
+"breakfast",
+"sweet"
+],
+"thumb": "thumbs/pe-apple-cinnamon-overnight-oats.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 250 min total",
+"title": "Apple Cinnamon Overnight Oats",
+"url": "https://pickyeaterblog.com/apple-cinnamon-overnight-oats/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-24",
+"description": "If you need some morning motivation, these apple cinnamon overnight oats are sure to get you up and out of bed. Sweet apples, creamy oats, and warm cinnamon make this one of my favorite fall overnight oats recipes. With just 10 minutes of prep time, I can prepare everything before bed and wake up to a nourishing breakfast.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/10/apple-overnight-oats-2.jpg",
+"ingredients": [
+"2 cups rolled oats",
+"1/4 cup chia seeds",
+"1 cup plain Greek coconut milk yogurt",
+"2 cup plant milk",
+"2 tsp ground cinnamon (divided)",
+"1 tsp ground nutmeg (divided)",
+"2 tsp vanilla extract",
+"2 tbsp maple syrup",
+"2 tbsp vegan butter",
+"2 Honeycrisp Apples (cored and diced)",
+"2 tsp ground cinnamon",
+"1 tsp ground nutmeg",
+"2 tbsp maple syrup"
+],
+"keywords": [
+"apple cinnamon overnight oats"
+],
+"minutes": 250,
+"name": "Apple Cinnamon Overnight Oats",
+"recipeCategory": [
+"Breakfast"
+],
+"steps": [
+"Add all of the ingredients for the oats to a blender. Blend until smooth and creamy.",
+"Pour the mixture evenly into four glass containers.",
+"Dice the apples, removing the core and the seeds.",
+"Melt the vegan butter over medium heat in a saucepan.",
+"Add the apples and sprinkle with cinnamon, nutmeg, and maple syrup. Stir to combine. Lower the heat and simmer for about 5 minutes or until softened.",
+"Top the oats with the apple mixture.",
+"Cover the jars and refrigerate overnight.",
+"In the morning, top with chopped walnuts or pecans if desired, and sprinkle with cinnamon."
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-asparagus-fries": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -22549,6 +22654,87 @@
 },
 "yield": "4"
 },
+"pe-hot-apple-cider-cocktail": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#a16f51",
+"creator": "thepickyeater",
+"date": "2026-11-21",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:18+00:00",
+"id": "pe-hot-apple-cider-cocktail",
+"ingredients": [
+"4 cups apple cider",
+"2 cinnamon sticks",
+"4 whole cloves",
+"2 whole star anise",
+"1 orange (sliced)",
+"4 oz spiced rum (1 oz per serving)",
+"apple slices (for garnish)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-hot-apple-cider-cocktail.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/hot-apple-cider-cocktail/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"In a medium saucepan, combine the apple cider, cinnamon sticks, cloves, star anise, and orange slices. Bring to a simmer over medium heat, then reduce the heat to low. Let it gently simmer for 10–15 minutes to allow the flavors to meld.",
+"Once the cider is ready, remove it from heat. Add 1 oz of bourbon or spiced rum to each mug (adjust to your taste preference).",
+"Ladle the hot spiced cider into the glass mugs. Garnish with apple slices or an extra cinnamon stick. Serve hot, and savor this cozy cocktail!"
+],
+"summary": "This hot apple cider cocktail combines warm apple cider, fragrant cinnamon and star anise, and spiced rum for a festive drink with plenty of autumn flavor. I simmer everything together and have it rea…",
+"tags": [],
+"thumb": "thumbs/pe-hot-apple-cider-cocktail.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Hot Apple Cider Cocktail",
+"url": "https://pickyeaterblog.com/hot-apple-cider-cocktail/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-21",
+"description": "This hot apple cider cocktail combines warm apple cider, fragrant cinnamon and star anise, and spiced rum for a festive drink with plenty of autumn flavor. I simmer everything together and have it ready in just 10 minutes, making it a lovely choice for winter holiday gatherings or chilly evenings at home.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/10/apple-cider-cocktail-1.jpg",
+"ingredients": [
+"4 cups apple cider",
+"2 cinnamon sticks",
+"4 whole cloves",
+"2 whole star anise",
+"1 orange (sliced)",
+"4 oz spiced rum (1 oz per serving)",
+"apple slices (for garnish)"
+],
+"keywords": [
+"apple cider cocktail",
+"hot apple cider cocktail"
+],
+"minutes": 10,
+"name": "Hot Apple Cider Cocktail",
+"recipeCategory": [
+"Drinks"
+],
+"steps": [
+"In a medium saucepan, combine the apple cider, cinnamon sticks, cloves, star anise, and orange slices. Bring to a simmer over medium heat, then reduce the heat to low. Let it gently simmer for 10–15 minutes to allow the flavors to meld.",
+"Once the cider is ready, remove it from heat. Add 1 oz of bourbon or spiced rum to each mug (adjust to your taste preference).",
+"Ladle the hot spiced cider into the glass mugs. Garnish with apple slices or an extra cinnamon stick. Serve hot, and savor this cozy cocktail!"
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-how-to-boil-green-beans": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -25184,6 +25370,111 @@
 },
 "yield": "4"
 },
+"pe-roasted-butternut-squash-and-red-pepper-soup": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#c59a71",
+"creator": "thepickyeater",
+"date": "2026-11-24",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:13+00:00",
+"id": "pe-roasted-butternut-squash-and-red-pepper-soup",
+"ingredients": [
+"4 cups butternut squash (peeled and cubed)",
+"2 red peppers (seeded and quartered)",
+"1 red onion (roughly chopped)",
+"2 tsp extra virgin olive oil",
+"2 cloves garlic",
+"1/2 tsp salt",
+"1/4 tsp black pepper",
+"2 cups low sodium vegetable stock",
+"1 cup full fat coconut milk (or coconut cream)",
+"8 fresh sage leaves (f)",
+"1/2 tsp turmeric",
+"1/2 tsp smoked paprika",
+"red pepper flakes",
+"pumpkin seeds"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 40,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-roasted-butternut-squash-and-red-pepper-soup.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/roasted-butternut-squash-and-red-pepper-soup/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat oven to 425 F.",
+"Cut butternut squash into 1 inch cubes. Quarter and seed two red bell peppers. Roughly chop red onion.",
+"Place the butternut squash, red pepper, onion, and garlic on baking sheet lined with parchment paper. Drizzle with olive oil, and season with salt and pepper. Roast for 20-25 minutes or until golden brown and fork tender.",
+"While butternut squash is roasting, in a large pot, heat vegetable stock, coconut milk, sage leaves, smoked paprika, and turmeric over medium heat. Bring to a boil.",
+"Reduce heat to a simmer. Add roasted vegetables, and bring back to a boil.",
+"Transfer the contents of the pot to a large high speed blender. Blend until smooth and creamy. Alternatively, use an immersion blender and blend in the pot.",
+"Divide among 6 bowls. Top each bowl with red pepper flakes and pumpkin seeds."
+],
+"summary": "This roasted butternut squash and red pepper soup is creamy, warming, and packed with delicious flavor from the roasted vegetables. I combine sweet butternut squash, red bell peppers, and fresh sage w…",
+"tags": [
+"sweet"
+],
+"thumb": "thumbs/pe-roasted-butternut-squash-and-red-pepper-soup.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 40 min total",
+"title": "Roasted Butternut Squash and Red Pepper Soup",
+"url": "https://pickyeaterblog.com/roasted-butternut-squash-and-red-pepper-soup/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-24",
+"description": "This roasted butternut squash and red pepper soup is creamy, warming, and packed with delicious flavor from the roasted vegetables. I combine sweet butternut squash, red bell peppers, and fresh sage with coconut milk and aromatic spices for a tasty vegan soup that is ready in 40 minutes.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/12/butternut-squash-red-pepper-soup-11.jpg",
+"ingredients": [
+"4 cups butternut squash (peeled and cubed)",
+"2 red peppers (seeded and quartered)",
+"1 red onion (roughly chopped)",
+"2 tsp extra virgin olive oil",
+"2 cloves garlic",
+"1/2 tsp salt",
+"1/4 tsp black pepper",
+"2 cups low sodium vegetable stock",
+"1 cup full fat coconut milk (or coconut cream)",
+"8 fresh sage leaves (f)",
+"1/2 tsp turmeric",
+"1/2 tsp smoked paprika",
+"red pepper flakes",
+"pumpkin seeds"
+],
+"keywords": [
+"butternut squash and red pepper soup"
+],
+"minutes": 40,
+"name": "Roasted Butternut Squash and Red Pepper Soup",
+"recipeCategory": [
+"Main Course",
+"Soup"
+],
+"steps": [
+"Preheat oven to 425 F.",
+"Cut butternut squash into 1 inch cubes. Quarter and seed two red bell peppers. Roughly chop red onion.",
+"Place the butternut squash, red pepper, onion, and garlic on baking sheet lined with parchment paper. Drizzle with olive oil, and season with salt and pepper. Roast for 20-25 minutes or until golden brown and fork tender.",
+"While butternut squash is roasting, in a large pot, heat vegetable stock, coconut milk, sage leaves, smoked paprika, and turmeric over medium heat. Bring to a boil.",
+"Reduce heat to a simmer. Add roasted vegetables, and bring back to a boil.",
+"Transfer the contents of the pot to a large high speed blender. Blend until smooth and creamy. Alternatively, use an immersion blender and blend in the pot.",
+"Divide among 6 bowls. Top each bowl with red pepper flakes and pumpkin seeds."
+],
+"yield": "6"
+},
+"yield": "6"
+},
 "pe-salted-caramel-cheesecake-no-bake-recipe": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -26556,6 +26847,115 @@
 "yield": "8"
 },
 "yield": "8"
+},
+"pe-vegan-apple-pie-bars": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#bca48a",
+"creator": "thepickyeater",
+"date": "2026-11-25",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:11+00:00",
+"id": "pe-vegan-apple-pie-bars",
+"ingredients": [
+"1 1/2 cup all-purpose flour",
+"1/2 cup powdered sugar",
+"1/4 tsp kosher salt",
+"1/2 cup cold vegan butter (cut into cubes)",
+"3 medium apples (peeled, cored, and thinly sliced)",
+"2 tbsp maple syrup",
+"1 tbsp lemon juice",
+"1 tsp ground cinnamon",
+"1/4 tsp ground nutmeg",
+"1 tbsp cornstarch",
+"1 cup rolled oats",
+"1/2 cup all-purpose flour",
+"1/2 cup brown sugar",
+"2 tsp ground cinnamon",
+"1/3 cup cold vegan butter (cut into cubes)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 95,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-apple-pie-bars.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-apple-pie-bars/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat the oven to 350°F (175°C) and line a 9x9-inch baking pan with parchment paper.",
+"Prepare the shortbread crust. Place the flour, powdered sugar, and salt in a food processor. Add cubed cold butter, and pulse until a crumbly texture forms.",
+"Transfer the shortbread to the prepared baking pan. Press the dough into the pan, and par bake for 20 minutes.",
+"In a separate bowl, toss the apple slices with maple syrup, lemon juice, cinnamon, nutmeg, and cornstarch. Make sure the apples are evenly coated.",
+"Prepare the streusel topping. Combine the rolled oats, all-purpose flour, brown sugar, and cinnamon in a bowl. Whisk to combine. Add the vegan butter. Use a fork or pastry cutter to cut the butter into the dry ingredients until a crumbly texture forms.",
+"Spread the apple filling evenly over the shortbread crust in the baking pan.",
+"Spread the streusel topping evenly over the apples.",
+"Bake for 30–40 minutes until the top is golden brown and the apples are tender. The edges should be slightly crisp."
+],
+"summary": "I love turning classic apple pie flavors into easy dessert bars, and these vegan apple pie bars do exactly that with tender apples, buttery shortbread, and a crumbly oat streusel. The layers bake toge…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-apple-pie-bars.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 95 min total",
+"title": "Vegan Apple Pie Bars",
+"url": "https://pickyeaterblog.com/vegan-apple-pie-bars/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-25",
+"description": "I love turning classic apple pie flavors into easy dessert bars, and these vegan apple pie bars do exactly that with tender apples, buttery shortbread, and a crumbly oat streusel. The layers bake together into a sweet and warmly spiced treat with all the familiar flavors of apple pie.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/10/apple-pie-bars-2.jpg",
+"ingredients": [
+"1 1/2 cup all-purpose flour",
+"1/2 cup powdered sugar",
+"1/4 tsp kosher salt",
+"1/2 cup cold vegan butter (cut into cubes)",
+"3 medium apples (peeled, cored, and thinly sliced)",
+"2 tbsp maple syrup",
+"1 tbsp lemon juice",
+"1 tsp ground cinnamon",
+"1/4 tsp ground nutmeg",
+"1 tbsp cornstarch",
+"1 cup rolled oats",
+"1/2 cup all-purpose flour",
+"1/2 cup brown sugar",
+"2 tsp ground cinnamon",
+"1/3 cup cold vegan butter (cut into cubes)"
+],
+"keywords": [
+"vegan apple pie bars"
+],
+"minutes": 95,
+"name": "Vegan Apple Pie Bars",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Preheat the oven to 350°F (175°C) and line a 9x9-inch baking pan with parchment paper.",
+"Prepare the shortbread crust. Place the flour, powdered sugar, and salt in a food processor. Add cubed cold butter, and pulse until a crumbly texture forms.",
+"Transfer the shortbread to the prepared baking pan. Press the dough into the pan, and par bake for 20 minutes.",
+"In a separate bowl, toss the apple slices with maple syrup, lemon juice, cinnamon, nutmeg, and cornstarch. Make sure the apples are evenly coated.",
+"Prepare the streusel topping. Combine the rolled oats, all-purpose flour, brown sugar, and cinnamon in a bowl. Whisk to combine. Add the vegan butter. Use a fork or pastry cutter to cut the butter into the dry ingredients until a crumbly texture forms.",
+"Spread the apple filling evenly over the shortbread crust in the baking pan.",
+"Spread the streusel topping evenly over the apples.",
+"Bake for 30–40 minutes until the top is golden brown and the apples are tender. The edges should be slightly crisp."
+],
+"yield": "9"
+},
+"yield": "9"
 },
 "pe-vegan-baked-potato-soup": {
 "account": "thepickyeater",
@@ -30525,6 +30925,90 @@
 },
 "yield": "15"
 },
+"pe-vegan-pumpkin-mug-cake": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#b18151",
+"creator": "thepickyeater",
+"date": "2026-11-21",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:19+00:00",
+"id": "pe-vegan-pumpkin-mug-cake",
+"ingredients": [
+"4 tbsp whole wheat flour",
+"2 tbsp date sugar",
+"1 tsp baking powder",
+"1/2 tsp pumpkin pie spice",
+"2 tbsp pumpkin puree",
+"3 tbsp oat milk (or dairy free milk of choice)",
+"1/2 tsp vanilla extract"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 3,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-pumpkin-mug-cake.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-pumpkin-mug-cake/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Mix all the dry ingredients together in the mug (flour, sugar, baking powder, and pumpkin pie spice).",
+"Add the wet ingredients (pumpkin puree, dairy-free milk, and vanilla). Stir to combine, making sure you combine the dry ingredients at the bottom of the mug.",
+"Microwave for 2 minutes on high. Remove from microwave. Top with coconut whipped cream and a sprinkle of pumpkin pie spice."
+],
+"summary": "A quick seasonal treat does not get any easier or any more delicious than this vegan pumpkin mug cake. I combine pumpkin puree, whole wheat flour, and pumpkin pie spice to create a warm and fluffy sin…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-pumpkin-mug-cake.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 3 min total",
+"title": "Vegan Pumpkin Mug Cake",
+"url": "https://pickyeaterblog.com/vegan-pumpkin-mug-cake/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-21",
+"description": "A quick seasonal treat does not get any easier or any more delicious than this vegan pumpkin mug cake. I combine pumpkin puree, whole wheat flour, and pumpkin pie spice to create a warm and fluffy single-serving dessert that is ready in just 3 minutes. I make it whenever I have a little pumpkin puree leftover and want a sweet dessert with all the fall flavors.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/11/pumpkin-mug-cake-FI.jpg",
+"ingredients": [
+"4 tbsp whole wheat flour",
+"2 tbsp date sugar",
+"1 tsp baking powder",
+"1/2 tsp pumpkin pie spice",
+"2 tbsp pumpkin puree",
+"3 tbsp oat milk (or dairy free milk of choice)",
+"1/2 tsp vanilla extract"
+],
+"keywords": [
+"pumpkin mug cake",
+"vegan pumpkin mug cake"
+],
+"minutes": 3,
+"name": "Vegan Pumpkin Mug Cake",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Mix all the dry ingredients together in the mug (flour, sugar, baking powder, and pumpkin pie spice).",
+"Add the wet ingredients (pumpkin puree, dairy-free milk, and vanilla). Stir to combine, making sure you combine the dry ingredients at the bottom of the mug.",
+"Microwave for 2 minutes on high. Remove from microwave. Top with coconut whipped cream and a sprinkle of pumpkin pie spice."
+],
+"yield": "1"
+},
+"yield": "1"
+},
 "pe-vegan-pumpkin-pancakes": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -30610,6 +31094,97 @@
 "yield": "4"
 },
 "yield": "4"
+},
+"pe-vegan-pumpkin-pasta": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "pasta",
+"color": "#e6ad48",
+"creator": "thepickyeater",
+"date": "2026-11-23",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:16+00:00",
+"id": "pe-vegan-pumpkin-pasta",
+"ingredients": [
+"1 small yellow onion (finely chopped)",
+"2 cloves garlic (finely minced)",
+"1/4 cup vegetable stock",
+"15 oz pumpkin puree (1 can)",
+"14 oz light coconut milk (1 can)",
+"1/2 tsp sage (dried)",
+"1/2 tsp thyme (dried)",
+"1/2 tsp rosemary (dried)",
+"salt and pepper to taste",
+"16 oz pasta (of your choice)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 35,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-pumpkin-pasta.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-pumpkin-pasta/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Finely dice one small yellow onion. Heat a large skillet over medium high heat. Add the vegetable stock or olive oil and onions. Sauté until the onions are soft and translucent. About 3-5 minutes. Add the minced garlic, and sauté an additional minute.",
+"Add sage, rosemary, and thyme. Stir to combine, and sauté an additional minute until fragrant.",
+"Add the pumpkin puree, and coconut milk. Whisk together until combined. Allow the sauce to come to a boil. Reduce the heat and simmer for 5-10 minutes or until sauce begins to thicken.",
+"Toss with your favorite pasta."
+],
+"summary": "For the ultimate fall comfort meal, I turn to this vegan pumpkin pasta. I use creamy coconut milk, velvety pumpkin puree, and fragrant herbs like sage and thyme to create a rich savory sauce.",
+"tags": [
+"pasta & noodles"
+],
+"thumb": "thumbs/pe-vegan-pumpkin-pasta.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 35 min total",
+"title": "Vegan Pumpkin Pasta",
+"url": "https://pickyeaterblog.com/vegan-pumpkin-pasta/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-23",
+"description": "For the ultimate fall comfort meal, I turn to this vegan pumpkin pasta. I use creamy coconut milk, velvety pumpkin puree, and fragrant herbs like sage and thyme to create a rich savory sauce. It takes just 35 minutes to make and can be tossed with your favorite pasta.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/07/vegan-pumpkin-pasta-15.jpg",
+"ingredients": [
+"1 small yellow onion (finely chopped)",
+"2 cloves garlic (finely minced)",
+"1/4 cup vegetable stock",
+"15 oz pumpkin puree (1 can)",
+"14 oz light coconut milk (1 can)",
+"1/2 tsp sage (dried)",
+"1/2 tsp thyme (dried)",
+"1/2 tsp rosemary (dried)",
+"salt and pepper to taste",
+"16 oz pasta (of your choice)"
+],
+"keywords": [
+"vegan pumpkin pasta"
+],
+"minutes": 35,
+"name": "Vegan Pumpkin Pasta",
+"recipeCategory": [
+"Main Course",
+"Pasta"
+],
+"steps": [
+"Finely dice one small yellow onion. Heat a large skillet over medium high heat. Add the vegetable stock or olive oil and onions. Sauté until the onions are soft and translucent. About 3-5 minutes. Add the minced garlic, and sauté an additional minute.",
+"Add sage, rosemary, and thyme. Stir to combine, and sauté an additional minute until fragrant.",
+"Add the pumpkin puree, and coconut milk. Whisk together until combined. Allow the sauce to come to a boil. Reduce the heat and simmer for 5-10 minutes or until sauce begins to thicken.",
+"Toss with your favorite pasta."
+],
+"yield": "8"
+},
+"yield": "8"
 },
 "pe-vegan-pumpkin-pie-bars": {
 "account": "thepickyeater",
@@ -30715,6 +31290,183 @@
 "yield": "9"
 },
 "yield": "9"
+},
+"pe-vegan-pumpkin-risotto": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#c5a270",
+"creator": "thepickyeater",
+"date": "2026-11-23",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:15+00:00",
+"id": "pe-vegan-pumpkin-risotto",
+"ingredients": [
+"6 1/4 cups vegetable stock",
+"1 cup dry white wine",
+"1 cup yellow onion (diced)",
+"2 cloves garlic (mined)",
+"2 cups arborio rice",
+"15 oz pumpkin puree",
+"2 tbsp coconut cream",
+"1/4 cup nutritional yeast",
+"parsley (for garnish)",
+"red pepper flakes (for garnish)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 75,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-pumpkin-risotto.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-pumpkin-risotto/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Add 1/4 cup of vegetable stock to a large pot heated to medium-high. Add chopped onion. Sauté for about 5 minutes or until translucent. Add minced garlic and sauté an additional 1-2 minutes or until fragrant. Reduce heat to medium. Add arborio rice. Coat in onions and stock.",
+"Add dry white wine. Cook, stirring frequently until rice has absorbed the liquid. Heat stock in a separate saucepan on low heat. Add 3 cups of warm vegetable stock. There should be enough stock that it covers the rice completely. Continue cooking, stirring frequently until all liquid has been absorbed.",
+"Add 1 cup of stock. Stir frequently until the liquid has been absorbed. Add another cup of stock. Repeat the process, stirring frequently until liquid has been absorbed. Add an additional cup of stock, and repeat the process again. Cook the rice until it is al dente and most of the liquid has been absorbed.",
+"Add pumpkin purée. Stir to combine. Add coconut cream and nutritional yeast. Stir to combine. Remove from the heat. Serve topped with fresh herbs and optional red pepper flakes."
+],
+"summary": "All the comforts of autumn come together in this vegan pumpkin risotto. I use creamy pumpkin puree, rich coconut cream, and starchy arborio rice to deliver restaurant-quality flavors with wholesome pl…",
+"tags": [],
+"thumb": "thumbs/pe-vegan-pumpkin-risotto.webp",
+"thumb_h": 556,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 75 min total",
+"title": "Vegan Pumpkin Risotto",
+"url": "https://pickyeaterblog.com/vegan-pumpkin-risotto/",
+"web": {
+"author": null,
+"cuisine": [
+"Italian"
+],
+"date": "2026-11-23",
+"description": "All the comforts of autumn come together in this vegan pumpkin risotto. I use creamy pumpkin puree, rich coconut cream, and starchy arborio rice to deliver restaurant-quality flavors with wholesome plant-based ingredients.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/07/vegan-pumpkin-risotto-2.jpg",
+"ingredients": [
+"6 1/4 cups vegetable stock",
+"1 cup dry white wine",
+"1 cup yellow onion (diced)",
+"2 cloves garlic (mined)",
+"2 cups arborio rice",
+"15 oz pumpkin puree",
+"2 tbsp coconut cream",
+"1/4 cup nutritional yeast",
+"parsley (for garnish)",
+"red pepper flakes (for garnish)"
+],
+"keywords": [
+"pumpkin risotto",
+"vegan pumpkin risotto"
+],
+"minutes": 75,
+"name": "Vegan Pumpkin Risotto",
+"recipeCategory": [
+"Main Course"
+],
+"steps": [
+"Add 1/4 cup of vegetable stock to a large pot heated to medium-high. Add chopped onion. Sauté for about 5 minutes or until translucent. Add minced garlic and sauté an additional 1-2 minutes or until fragrant. Reduce heat to medium. Add arborio rice. Coat in onions and stock.",
+"Add dry white wine. Cook, stirring frequently until rice has absorbed the liquid. Heat stock in a separate saucepan on low heat. Add 3 cups of warm vegetable stock. There should be enough stock that it covers the rice completely. Continue cooking, stirring frequently until all liquid has been absorbed.",
+"Add 1 cup of stock. Stir frequently until the liquid has been absorbed. Add another cup of stock. Repeat the process, stirring frequently until liquid has been absorbed. Add an additional cup of stock, and repeat the process again. Cook the rice until it is al dente and most of the liquid has been absorbed.",
+"Add pumpkin purée. Stir to combine. Add coconut cream and nutritional yeast. Stir to combine. Remove from the heat. Serve topped with fresh herbs and optional red pepper flakes."
+],
+"yield": "8"
+},
+"yield": "8"
+},
+"pe-vegan-pumpkin-soup-without-cream": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#b58447",
+"creator": "thepickyeater",
+"date": "2026-11-25",
+"extraction": "recipe-page",
+"fetched_at": "2026-11-28T15:43:12+00:00",
+"id": "pe-vegan-pumpkin-soup-without-cream",
+"ingredients": [
+"2 cups pumpkin puree (or 15 oz can)",
+"11/4 cup vegetable broth",
+"1 cup reduced fat coconut milk",
+"1 small yellow onion",
+"1 tbsp garlic (minced)",
+"1 tsp thyme",
+"1/2 tsp salt",
+"1/4 tsp pepper",
+"4 tbsp pumpkin seeds"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 15,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-pumpkin-soup-without-cream.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-pumpkin-soup-without-cream/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Chop onion and mince garlic. Sauté in medium saucepan with 1/4 cup of vegetable stock.",
+"Add pumpkin puree, 1 cup of vegetable broth, coconut milk, thyme, salt and pepper. Stir to combine ingredients. Heat on medium heat for 5 minutes or until heated through.",
+"Transfer soup to blender. Puree until all ingredients are combined.",
+"Pour into 4 bowls. Sprinkle with pumpkin seeds and black pepper."
+],
+"summary": "This vegan pumpkin soup without cream is made with pumpkin puree, coconut milk, and fragrant thyme for a creamy and savory bowl of fall goodness. I blend everything until smooth, finish with a sprinkl…",
+"tags": [
+"dinner"
+],
+"thumb": "thumbs/pe-vegan-pumpkin-soup-without-cream.webp",
+"thumb_h": 480,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 15 min total",
+"title": "Vegan Pumpkin Soup Without Cream",
+"url": "https://pickyeaterblog.com/vegan-pumpkin-soup-without-cream/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-11-25",
+"description": "This vegan pumpkin soup without cream is made with pumpkin puree, coconut milk, and fragrant thyme for a creamy and savory bowl of fall goodness. I blend everything until smooth, finish with a sprinkle of crunchy pumpkin seeds, and have dinner ready for my family in just 15 minutes.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/09/vegan-pumpkin-soup-6.jpg",
+"ingredients": [
+"2 cups pumpkin puree (or 15 oz can)",
+"11/4 cup vegetable broth",
+"1 cup reduced fat coconut milk",
+"1 small yellow onion",
+"1 tbsp garlic (minced)",
+"1 tsp thyme",
+"1/2 tsp salt",
+"1/4 tsp pepper",
+"4 tbsp pumpkin seeds"
+],
+"keywords": [
+"vegan pumpkin soup"
+],
+"minutes": 15,
+"name": "Vegan Pumpkin Soup Without Cream",
+"recipeCategory": [
+"Main Course"
+],
+"steps": [
+"Chop onion and mince garlic. Sauté in medium saucepan with 1/4 cup of vegetable stock.",
+"Add pumpkin puree, 1 cup of vegetable broth, coconut milk, thyme, salt and pepper. Stir to combine ingredients. Heat on medium heat for 5 minutes or until heated through.",
+"Transfer soup to blender. Puree until all ingredients are combined.",
+"Pour into 4 bowls. Sprinkle with pumpkin seeds and black pepper."
+],
+"yield": "4"
+},
+"yield": "4"
 },
 "pe-vegan-pumpkin-spice-latte": {
 "account": "thepickyeater",
@@ -49335,10 +50087,13 @@
 "color": "#a08d7e",
 "creator": "soniamazri_",
 "date": "2025-01-21",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:56+00:00",
 "id": "tt-7462504432115174702",
-"ingredients": [],
+"ingredients": [
+"1 avocado",
+"1/4 tsp lemon juice"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49348,7 +50103,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "We’re still doing first taste of everything. Today was avocado textured puree -1 Avocado -1/4 TSP lemon juice (Optional to avoid browning) - up to 3 TBSP Breastmilk, Formula or water",
@@ -49362,6 +50117,21 @@
 "time_basis": "",
 "title": "Today was avocado textured puree -1 Avocado -1/4 TSP lemon juice (Optional to…",
 "url": "https://www.tiktok.com/@soniamazri/video/7462504432115174702",
+"video": {
+"checked_at": "2026-11-28T15:45:33+00:00",
+"ingredients": [
+"1 avocado",
+"1/4 tsp lemon juice"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7462911807435623726": {
@@ -49401,6 +50171,18 @@
 "time_basis": "",
 "title": "Sweet potato & baby greens puree -1/2 cup sweet potato",
 "url": "https://www.tiktok.com/@soniamazri/video/7462911807435623726",
+"video": {
+"checked_at": "2026-11-28T15:45:26+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7463157296785263914": {
@@ -49516,6 +50298,18 @@
 "time_basis": "",
 "title": "Carrot puree for my 5 months old baby",
 "url": "https://www.tiktok.com/@soniamazri/video/7463949923671903534",
+"video": {
+"checked_at": "2026-11-28T15:45:23+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7464323974445534506": {
@@ -49527,10 +50321,13 @@
 "color": "#998b88",
 "creator": "soniamazri_",
 "date": "2025-01-26",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:54+00:00",
 "id": "tt-7464323974445534506",
-"ingredients": [],
+"ingredients": [
+"blueberries",
+"oatmeal"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49540,7 +50337,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "Finely blend oat -mix with water -add blueberries and steam -add breastmilk, formula or water",
@@ -49554,6 +50351,21 @@
 "time_basis": "",
 "title": "Let’s make my 5 months old blueberries oatmeal",
 "url": "https://www.tiktok.com/@soniamazri/video/7464323974445534506",
+"video": {
+"checked_at": "2026-11-28T15:45:20+00:00",
+"ingredients": [
+"blueberries",
+"oatmeal"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7464641418158673198": {
@@ -49627,6 +50439,18 @@
 "time_basis": "",
 "title": "Let’s make my 5 months old strawberry banana smoothie",
 "url": "https://www.tiktok.com/@soniamazri/video/7464660060732706094",
+"video": {
+"checked_at": "2026-11-28T15:45:17+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7465012464581725483": {
@@ -49675,10 +50499,13 @@
 "color": "#979483",
 "creator": "soniamazri_",
 "date": "2025-01-28",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:53+00:00",
 "id": "tt-7465031183609433387",
-"ingredients": [],
+"ingredients": [
+"broccoli",
+"mango"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49688,7 +50515,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "Broccoli -1/2 mango -1TBSP Breastmilk, formula or water",
@@ -49702,6 +50529,21 @@
 "time_basis": "",
 "title": "Let’s make my 5 months old broccoli mango puree",
 "url": "https://www.tiktok.com/@soniamazri/video/7465031183609433387",
+"video": {
+"checked_at": "2026-11-28T15:45:15+00:00",
+"ingredients": [
+"broccoli",
+"mango"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7465754490717719850": {
@@ -49750,10 +50592,14 @@
 "color": "#908776",
 "creator": "soniamazri_",
 "date": "2025-01-30",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:53+00:00",
 "id": "tt-7465781473333857578",
-"ingredients": [],
+"ingredients": [
+"sweet potato",
+"apple",
+"spinach"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49763,7 +50609,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -49778,6 +50624,22 @@
 "time_basis": "",
 "title": "Let’s make my 5 months old sweet potato apple spinach puree",
 "url": "https://www.tiktok.com/@soniamazri/video/7465781473333857578",
+"video": {
+"checked_at": "2026-11-28T15:45:11+00:00",
+"ingredients": [
+"sweet potato",
+"apple",
+"spinach"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7466125712576007466": {
@@ -49851,6 +50713,18 @@
 "time_basis": "",
 "title": "Quickest puree",
 "url": "https://www.tiktok.com/@soniamazri/video/7466156852825443627",
+"video": {
+"checked_at": "2026-11-28T15:45:04+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7466534091442179370": {
@@ -49862,10 +50736,13 @@
 "color": "#998b80",
 "creator": "soniamazri_",
 "date": "2025-02-01",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:52+00:00",
 "id": "tt-7466534091442179370",
-"ingredients": [],
+"ingredients": [
+"pear",
+"oatmeal"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49875,7 +50752,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -49889,6 +50766,21 @@
 "time_basis": "",
 "title": "Let’s make my 5 months old pear oatmeal",
 "url": "https://www.tiktok.com/@soniamazri/video/7466534091442179370",
+"video": {
+"checked_at": "2026-11-28T15:45:01+00:00",
+"ingredients": [
+"pear",
+"oatmeal"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7467271209550400811": {
@@ -49900,10 +50792,13 @@
 "color": "#9f8a71",
 "creator": "soniamazri_",
 "date": "2025-02-03",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:52+00:00",
 "id": "tt-7467271209550400811",
-"ingredients": [],
+"ingredients": [
+"butternut squash",
+"apple"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49913,7 +50808,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "About 2 cups butternut squash - 3 ounces apple sauce - 1/4 cup water or breastmilk",
@@ -49925,6 +50820,21 @@
 "time_basis": "",
 "title": "Let’s make my 5 months old butternut squash apple puree",
 "url": "https://www.tiktok.com/@soniamazri/video/7467271209550400811",
+"video": {
+"checked_at": "2026-11-28T15:44:59+00:00",
+"ingredients": [
+"butternut squash",
+"apple"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7467610089541602606": {
@@ -49969,7 +50879,7 @@
 "account_name": "Sonia | Baby Meal Plan",
 "account_url": "https://www.tiktok.com/@soniamazri",
 "caption": "Day 1 of baby led weaning. I think he did pretty good 😅. Keep watching to see his reaction  #baby #babyfood #babyledweaning #blw #babyrecipes #6monthsold ",
-"category": "meal",
+"category": "finger",
 "color": "#aa987d",
 "creator": "soniamazri_",
 "date": "2025-02-04",
@@ -49990,7 +50900,10 @@
 "status": "ok",
 "steps": [],
 "summary": ". Keep watching to see his reaction",
-"tags": [],
+"tags": [
+"finger food",
+"veggies"
+],
 "thumb": "thumbs/tt-7467677144081091882.webp",
 "thumb_h": 574,
 "thumb_w": 400,
@@ -49998,6 +50911,18 @@
 "time_basis": "",
 "title": "I think he did pretty good",
 "url": "https://www.tiktok.com/@soniamazri/video/7467677144081091882",
+"video": {
+"checked_at": "2026-11-28T15:44:56+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Here we go, day one of babylite weaning for my six months old. Now I'm excited and nervous at the same time because I've been giving him purees when he was five months old and I'm a little nervous of the gagging. Now I know it's normal and this is how he's gonna learn. So let's go. Today I'm making him steamed broccoli. It's supposed to be big enough so he can hold it with his hands and it has to be well cooked that you can smash it with your fingers. On top of that I'm adding strawberry mixed with Greek yogurt. I was gonna do blueberries but I'm out of it. And I'm adding bananas. I am using this cutter. It helps add some texture to the banana so it's less slippery. And that's it. Now I know he's not gonna eat everything here I just want him to explore and play with the food. Keep watching to see how he did.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7468352395471326507": {
@@ -50046,10 +50971,15 @@
 "color": "#8f7658",
 "creator": "soniamazri_",
 "date": "2025-02-06",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:51+00:00",
 "id": "tt-7468434664848592174",
-"ingredients": [],
+"ingredients": [
+"egg yolk",
+"avocado",
+"banana",
+"tomato"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -50059,7 +50989,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -50073,6 +51003,23 @@
 "time_basis": "",
 "title": "On todays plate -egg yolk mixed with avocado and banana -slices of tomato (…",
 "url": "https://www.tiktok.com/@soniamazri/video/7468434664848592174",
+"video": {
+"checked_at": "2026-11-28T15:44:49+00:00",
+"ingredients": [
+"egg yolk",
+"avocado",
+"banana",
+"tomato"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7468701782764424494": {
@@ -50109,6 +51056,18 @@
 "time_basis": "",
 "title": "I think he loved it",
 "url": "https://www.tiktok.com/@soniamazri/video/7468701782764424494",
+"video": {
+"checked_at": "2026-11-28T15:44:41+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7468723300844293418": {
@@ -50157,10 +51116,15 @@
 "color": "#a08470",
 "creator": "soniamazri_",
 "date": "2025-02-07",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:50+00:00",
 "id": "tt-7468814947347107114",
-"ingredients": [],
+"ingredients": [
+"carrot",
+"beets",
+"yogurt",
+"orange"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -50170,7 +51134,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -50184,6 +51148,23 @@
 "time_basis": "",
 "title": "On todays plate -steamed carrot -beets yogurt -orange slice",
 "url": "https://www.tiktok.com/@soniamazri/video/7468814947347107114",
+"video": {
+"checked_at": "2026-11-28T15:44:45+00:00",
+"ingredients": [
+"carrot",
+"beets",
+"yogurt",
+"orange"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7469078214942412075": {
@@ -50220,6 +51201,18 @@
 "time_basis": "",
 "title": "Day 4 of baby led weaning",
 "url": "https://www.tiktok.com/@soniamazri/video/7469078214942412075",
+"video": {
+"checked_at": "2026-11-28T15:44:33+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7469181550987529518": {
@@ -50231,10 +51224,16 @@
 "color": "#a38968",
 "creator": "soniamazri_",
 "date": "2025-02-08",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:50+00:00",
 "id": "tt-7469181550987529518",
-"ingredients": [],
+"ingredients": [
+"salmon",
+"broccoli",
+"potato",
+"banana",
+"yogurt"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -50244,7 +51243,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -50259,6 +51258,24 @@
 "time_basis": "",
 "title": "On todays plate -salmon broccoli potato -banana -raspberry yogurt",
 "url": "https://www.tiktok.com/@soniamazri/video/7469181550987529518",
+"video": {
+"checked_at": "2026-11-28T15:44:37+00:00",
+"ingredients": [
+"salmon",
+"broccoli",
+"potato",
+"banana",
+"yogurt"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7469448819256790318": {
@@ -50295,6 +51312,18 @@
 "time_basis": "",
 "title": "Day 5 of baby led weaning & puree",
 "url": "https://www.tiktok.com/@soniamazri/video/7469448819256790318",
+"video": {
+"checked_at": "2026-11-28T15:44:30+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Good job.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7469836527707688238": {
@@ -50368,6 +51397,18 @@
 "time_basis": "",
 "title": "What I made for my 6 months old this week vs what he ate",
 "url": "https://www.tiktok.com/@soniamazri/video/7469864335452425515",
+"video": {
+"checked_at": "2026-11-28T15:44:20+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7470207678460038446": {
@@ -50416,10 +51457,13 @@
 "color": "#79614f",
 "creator": "soniamazri_",
 "date": "2025-02-12",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:48+00:00",
 "id": "tt-7470602971336723755",
-"ingredients": [],
+"ingredients": [
+"apple",
+"cinnamon"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -50429,7 +51473,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -50441,6 +51485,21 @@
 "time_basis": "",
 "title": "Introduced apple cinnamon to my 6 months old",
 "url": "https://www.tiktok.com/@soniamazri/video/7470602971336723755",
+"video": {
+"checked_at": "2026-11-28T15:44:16+00:00",
+"ingredients": [
+"apple",
+"cinnamon"
+],
+"kind": "video-partial",
+"narration": "Can you feel it? And pull better things? Who needs to work out tomorrow or today? But I...",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7470928154412993835": {
@@ -50452,10 +51511,13 @@
 "color": "#a38561",
 "creator": "soniamazri_",
 "date": "2025-02-13",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:48+00:00",
 "id": "tt-7470928154412993835",
-"ingredients": [],
+"ingredients": [
+"butternut squash",
+"egg"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -50465,7 +51527,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -50477,6 +51539,21 @@
 "time_basis": "",
 "title": "On todays plate -butternut squash slices -egg salad -butternut squash mashed",
 "url": "https://www.tiktok.com/@soniamazri/video/7470928154412993835",
+"video": {
+"checked_at": "2026-11-28T15:44:09+00:00",
+"ingredients": [
+"butternut squash",
+"egg"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7470949985027214635": {
@@ -50525,10 +51602,14 @@
 "color": "#8e857e",
 "creator": "soniamazri_",
 "date": "2025-02-13",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:23:48+00:00",
 "id": "tt-7471020187664370990",
-"ingredients": [],
+"ingredients": [
+"potato",
+"ground beef",
+"orange"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -50538,7 +51619,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "",
@@ -50550,6 +51631,22 @@
 "time_basis": "",
 "title": "On todays plate -potato puree with ground beef -orange -strawberry",
 "url": "https://www.tiktok.com/@soniamazri/video/7471020187664370990",
+"video": {
+"checked_at": "2026-11-28T15:44:12+00:00",
+"ingredients": [
+"potato",
+"ground beef",
+"orange"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7471318357141245230": {
@@ -50586,6 +51683,18 @@
 "time_basis": "",
 "title": "He really struggled with that strawberry",
 "url": "https://www.tiktok.com/@soniamazri/video/7471318357141245230",
+"video": {
+"checked_at": "2026-11-28T15:43:58+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7471320964999974186": {
@@ -50659,6 +51768,18 @@
 "time_basis": "",
 "title": "This spoon feeder will always be in my diaper bag",
 "url": "https://www.tiktok.com/@soniamazri/video/7471408964232826158",
+"video": {
+"checked_at": "2026-11-28T15:44:04+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If you're a mom who goes out a lot or you just hate the mess, you're gonna need this spoon feeder. You can use it to feed your baby solid food without having to use a separate plate. You can just throw it in your diaper bag and you're ready to go. It does not take a lot of space. You can literally take it anywhere you want. It also comes in a bigger size and it comes with a lid that you can use if you're not ready to feed your baby yet. This spoon feeder makes feeding an absolute breeze. And as a mom of three, I am always busy and running behind. And finding things like this that make my life a little easier makes me so happy. Don't forget to click on the orange card and get yours now.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7471767638234893610": {
@@ -50695,6 +51816,18 @@
 "time_basis": "",
 "title": "I do a mix of baby led weaning and puree and I make my baby a different puree…",
 "url": "https://www.tiktok.com/@soniamazri/video/7471767638234893610",
+"video": {
+"checked_at": "2026-11-28T15:43:54+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7472434224608431406": {
@@ -50768,6 +51901,18 @@
 "time_basis": "",
 "title": "Day 9 of baby led weaning with my 6 months old",
 "url": "https://www.tiktok.com/@soniamazri/video/7472444041284783406",
+"video": {
+"checked_at": "2026-11-28T15:43:51+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7472830712211574058": {
@@ -50804,6 +51949,18 @@
 "time_basis": "",
 "title": "Egg toast was a win",
 "url": "https://www.tiktok.com/@soniamazri/video/7472830712211574058",
+"video": {
+"checked_at": "2026-11-28T15:43:47+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Do you like orange? Yeah.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7473547494497078574": {
@@ -50877,6 +52034,18 @@
 "time_basis": "",
 "title": "I never go out without this spoon feeder and my homemade puree",
 "url": "https://www.tiktok.com/@soniamazri/video/7473665456508030254",
+"video": {
+"checked_at": "2026-11-28T15:43:44+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Look at this oh My god, isn't it great Chris? I know it's my dream. I Have goosebumps everywhere This is out of this world. What a birthday. I know that's the birthday",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7473918693978737962": {
@@ -50986,6 +52155,18 @@
 "time_basis": "",
 "title": "The way he looked when I said water",
 "url": "https://www.tiktok.com/@soniamazri/video/7474726920857537838",
+"video": {
+"checked_at": "2026-11-28T15:43:40+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7475008814429801771": {
@@ -70490,6 +71671,7 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
+"merged_into": "tt-7711843035113360671",
 "minutes": 45,
 "notes": [],
 "page_minutes": null,
@@ -70497,7 +71679,7 @@
 "recipePage": "r/tt-7692873597181758751.html",
 "recipeSourceUrl": null,
 "recipe_from": "caption",
-"status": "ok",
+"status": "merged",
 "steps": [
 "Peel the apples, core them, and cut them into thin slices.",
 "For the batter, put the eggs, sugar, cinnamon, soft butter, and yogurt in a bowl and stir briefly until combined.",
@@ -71710,6 +72892,60 @@
 "url": "https://www.tiktok.com/@soniamazri/video/7708391192144137486",
 "yield": null
 },
+"tt-7708392352867568910": {
+"account": "soniamazri",
+"account_name": "Sonia | Baby Meal Plan",
+"account_url": "https://www.tiktok.com/@soniamazri",
+"caption": "Butternut Squash Feta Pasta 🍂🧀 If fall was a pasta dish, this would be it! Creamy, cozy, and perfect for toddlers and the whole family. 🤍 Ingredients * 4 cups frozen diced butternut squash * 8 oz feta * 12 oz pasta * 8 oz cherry tomatoes, halved * ½ cup olive oil * 3 tsp minced garlic * ½ tsp garlic powder * ½ tsp oregano * Salt (1 year+ only) & pepper Directions: Add squash, tomatoes, garlic & feta to a baking dish. Drizzle with olive oil and seasonings. Bake at 400°F for 30–40 min, until squash is soft. Mash everything, then mix with cooked pasta and reserved pasta water until creamy. ❤️ Tired of wondering what to feed your toddler? MunchMind has 200+ toddler-approved recipes, personalized meal plans & grocery lists to make mealtimes easier. Find it in my bio! 🤍 #toddlerrecipes #toddlermealideas #butternutsquash #pastarecipes #familydinner ",
+"category": "pasta",
+"color": "#a28368",
+"creator": "soniamazri_",
+"date": "2026-11-22",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:41:48+00:00",
+"id": "tt-7708392352867568910",
+"ingredients": [
+"4 cups frozen diced butternut squash",
+"8 oz feta",
+"12 oz pasta",
+"8 oz cherry tomatoes, halved",
+"½ cup olive oil",
+"3 tsp minced garlic",
+"½ tsp garlic powder",
+"½ tsp oregano",
+"Salt (1 year+ only) & pepper"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 40,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7708392352867568910.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Add squash, tomatoes, garlic & feta to a baking dish.",
+"Drizzle with olive oil and seasonings.",
+"Bake at 400°F for 30–40 min, until squash is soft.",
+"Mash everything, then mix with cooked pasta and reserved pasta water until creamy."
+],
+"summary": "If fall was a pasta dish, this would be it! Creamy, cozy, and perfect for toddlers and the whole family.",
+"tags": [
+"pasta & noodles"
+],
+"thumb": "thumbs/tt-7708392352867568910.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 40 min",
+"title": "Butternut Squash Feta Pasta",
+"url": "https://www.tiktok.com/@soniamazri/video/7708392352867568910",
+"yield": null
+},
 "tt-7708592580270787853": {
 "account": "mini.tiger.zen",
 "account_name": "mini.tiger.zen",
@@ -71758,6 +72994,66 @@
 "whisper"
 ]
 },
+"yield": null
+},
+"tt-7708785645778636062": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Full recipe here! Save for later 🍎  Blended Veggie Chicken Pearl Couscous Soup * 4 chicken thighs (bone-in or boneless; skin optional) * Olive oil * Salt, black pepper, paprika, garlic powder (for seasoning the chicken) * 1 large onion, chopped * 2 large carrots, chopped * 3–4 garlic cloves, minced (or more to taste) * 1 bay leaf * 1–2 sprigs fresh rosemary (or ½–1 tsp dried) * 6–8 cups chicken bone broth (homemade preferred; start with less and add as needed) * 1- 1.5 cups pearl couscous  * Fresh lemon juice or wedges, to finish * Fresh herbs for topping (dill, parsley, or whatever you like; optional for kids) * Extra salt & pepper to taste Instructions 1. Season the 4 chicken thighs well with salt, pepper, paprika, and garlic powder. Heat olive oil in a large pot/Dutch oven over medium-high heat. Brown the thighs on both sides until nicely colored. Remove to a plate. 2. Deglaze the pan with a splash of bone broth, scraping up the browned bits. Add the bay leaf and rosemary. Add the chopped onion and carrots; cook until they start to brown and soften. Stir in the garlic and cook briefly until fragrant. Add just enough bone broth to cover the veggies and simmer, stirring occasionally, until very soft (about 25–30 minutes). 3. Remove the bay leaf and rosemary. Transfer the soft veggies (and any liquid) to a blender or food processor and blend until completely smooth. 4. Return the pot to the stove. Add more bone broth (enough for a good soup consistency, roughly 5–7 cups total depending on how thick you like it). Stir in the smooth veggie purée and bring to a boil. Add the chicken back to the pot, reduce heat, and simmer 25–35 minutes until the chicken is very tender and easily pulls apart. 5. Remove the chicken, shred or pull it into bite-sized pieces (discard bones/skin if using bone-in), and return it to the pot. Stir in the pearl couscous and cook 7–8 minutes (or according to package directions) until tender. Taste and adjust salt and pepper. 6. Serve with a squeeze of lemon and fresh herbs on top (herbs optional for kids). This gives you a rich, creamy-textured broth from the blended carrots/onion/garlic without any cream, plus the deep flavor from browning the chicken and using homemade bone broth.#momof3 #recipeideas #soupseason #pickyeater ",
+"category": "meal",
+"color": "#7f6334",
+"creator": "mountain_mothering",
+"date": "2026-11-16",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:42:09+00:00",
+"id": "tt-7708785645778636062",
+"ingredients": [
+"4 chicken thighs (bone-in or boneless; skin optional)",
+"Olive oil",
+"Salt, black pepper, paprika, garlic powder (for seasoning the chicken)",
+"1 large onion, chopped",
+"2 large carrots, chopped",
+"3–4 garlic cloves, minced (or more to taste)",
+"1 bay leaf",
+"1–2 sprigs fresh rosemary (or ½–1 tsp dried)",
+"6–8 cups chicken bone broth (homemade preferred; start with less and add as needed)",
+"1- 1.5 cups pearl couscous",
+"Fresh lemon juice or wedges, to finish",
+"Fresh herbs for topping (dill, parsley, or whatever you like; optional for kids)",
+"Extra salt & pepper to taste"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 35,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7708785645778636062.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Season the 4 chicken thighs well with salt, pepper, paprika, and garlic powder. Heat olive oil in a large pot/Dutch oven over medium-high heat. Brown the thighs on both sides until nicely colored. Remove to a plate.",
+"Deglaze the pan with a splash of bone broth, scraping up the browned bits. Add the bay leaf and rosemary. Add the chopped onion and carrots; cook until they start to brown and soften. Stir in the garlic and cook briefly until fragrant. Add just enough bone broth to cover the veggies and simmer, stirring occasionally, until very soft (about 25–30 minutes).",
+"Remove the bay leaf and rosemary. Transfer the soft veggies (and any liquid) to a blender or food processor and blend until completely smooth.",
+"Return the pot to the stove. Add more bone broth (enough for a good soup consistency, roughly 5–7 cups total depending on how thick you like it). Stir in the smooth veggie purée and bring to a boil. Add the chicken back to the pot, reduce heat, and simmer 25–35 minutes until the chicken is very tender and easily pulls apart.",
+"Remove the chicken, shred or pull it into bite-sized pieces (discard bones/skin if using bone-in), and return it to the pot. Stir in the pearl couscous and cook 7–8 minutes (or according to package directions) until tender. Taste and adjust salt and pepper.",
+"Serve with a squeeze of lemon and fresh herbs on top (herbs optional for kids). This gives you a rich, creamy-textured broth from the blended carrots/onion/garlic without any cream, plus the deep flavor from browning the chicken and using homemade bone broth."
+],
+"summary": "Full recipe here! Save for later Blended Veggie Chicken Pearl Couscous Soup * 4 chicken thighs (bone-in or boneless; skin optional) * Olive oil * Salt, black pepper, paprika, garlic powder (for seasoning the chicken) * 1…",
+"tags": [
+"veggies"
+],
+"thumb": "thumbs/tt-7708785645778636062.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 35 min",
+"title": "Season the 4 chicken thighs well with salt, pepper, paprika, and garlic powder",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7708785645778636062",
 "yield": null
 },
 "tt-7709184577419463967": {
@@ -72073,6 +73369,241 @@
 "time_basis": "says 5 min",
 "title": "Toddler-Friendly Shrimp & Potato Bites",
 "url": "https://www.tiktok.com/@busymamaeasybites/video/7709959705115839758",
+"yield": null
+},
+"tt-7710015751784123678": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Ok here’s your quick, thanksgiving breakfast recipe! Love how full they keep the kids for the morning.  Leftover Acorn Squash Cottage Cheese Muffins (Makes 6 big muffins or 12 smaller ones) Ingredients •  5 eggs •  1 cup cottage cheese  •  1 tablespoon olive oil or melted butter •  2 tablespoon honey or maple syrup •  1.5 cups all-purpose flour (almond flour works as well!)  •  2 teaspoons baking powder •  1 teaspoon salt •  1.5 cups shredded cheese (cheddar, mozzarella , or whatever you have) •  About 2 cups leftover cooked acorn squash, mashed or finely chopped (any left over veggie is so good in these! Broccoli, peppers, carrot, potatoes)  Optional extras •  A handful of cooked bacon or sausage •  Extra grated cheese on top I add chives!  Method 1.  Preheat oven to 350 Line or grease a muffin tin. 2.  In a large bowl, whisk together the eggs, oil/butter, cottage cheese, and honey/maple until mostly smooth. 3.  In a separate bowl, mix the flour, baking powder, and salt. 4.  Add the dry ingredients to the wet and gently fold until almost combined. 5.  Fold in the shredded cheese and the leftover acorn squash. 6.  Scoop the batter into the muffin tin. Sprinkle a little extra cheese on top if you like. 7.  Bake for 20 minutes, until golden and a toothpick comes out clean.#breakfastideas #momof3 #kidrecipes #pickyeater #thanskgiving",
+"category": "sweet",
+"color": "#9e764f",
+"creator": "mountain_mothering",
+"date": "2026-11-19",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:42:08+00:00",
+"id": "tt-7710015751784123678",
+"ingredients": [
+"5 eggs",
+"1 cup cottage cheese",
+"1 tablespoon olive oil or melted butter",
+"2 tablespoon honey or maple syrup",
+"1.5 cups all-purpose flour (almond flour works as well!)",
+"2 teaspoons baking powder",
+"1 teaspoon salt",
+"1.5 cups shredded cheese (cheddar, mozzarella , or whatever you have)",
+"A handful of cooked bacon or sausage",
+"Extra grated cheese on top I add chives!"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 20,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7710015751784123678.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Preheat oven to 350 Line or grease a muffin tin.",
+"In a large bowl, whisk together the eggs, oil/butter, cottage cheese, and honey/maple until mostly smooth.",
+"In a separate bowl, mix the flour, baking powder, and salt.",
+"Add the dry ingredients to the wet and gently fold until almost combined.",
+"Fold in the shredded cheese and the leftover acorn squash.",
+"Scoop the batter into the muffin tin. Sprinkle a little extra cheese on top if you like.",
+"Bake for 20 minutes, until golden and a toothpick comes out clean."
+],
+"summary": "! Love how full they keep the kids for the morning.",
+"tags": [
+"breakfast",
+"sweet",
+"veggies"
+],
+"thumb": "thumbs/tt-7710015751784123678.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 20 min",
+"title": "Ok here’s your quick, thanksgiving breakfast recipe",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7710015751784123678",
+"yield": null
+},
+"tt-7711429189177478431": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Hey there! Merry Christmas! Here’s my stocking stuffer list 🎄✨ little things that can help keep kids outside longer!  Sweet & Savory Bacon Date Brie Toast One of my favorite holiday appetizers because it only needs about 15 minutes in the oven — which is huge when you’re already cooking a million other things. It also tastes even better at room temperature, travels well if you’re going to someone else’s house, and the leftovers hold up great the next day. Bacon, dates, walnuts, and a little honey + chili flake mixed together, piled on melty brie toast. Sweet, salty, a little heat, and super easy. Who else would make this for a holiday get-together? :)  Topping •  3 slices bacon, chopped fine •  4–5 dates, chopped fine •  2–3 shallots, finely chopped •  1 cup walnuts, chopped •  2 tbsp honey •  1–2 tbsp chili flakes Sauté the shallots, then add the bacon, dates, and walnuts. Cook a few minutes until the walnuts are toasted and everything is warmed through. Stir in the honey and chili flakes. Toast •  ½ French bread or ciabatta •  Herb butter •  Brie slices Spread the bread with herb butter, top with brie, and bake at 375°F for 15–20 minutes until the brie is melted and the edges are golden. Spoon the topping over the toast and finish with chopped chives. #holidayrecipe #brie #appetizers #busymom   ",
+"category": "finger",
+"color": "#997048",
+"creator": "mountain_mothering",
+"date": "2026-11-23",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:42:08+00:00",
+"id": "tt-7711429189177478431",
+"ingredients": [
+"3 slices bacon, chopped fine",
+"4–5 dates, chopped fine",
+"2–3 shallots, finely chopped",
+"1 cup walnuts, chopped",
+"2 tbsp honey",
+"1–2 tbsp chili flakes"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 20,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7711429189177478431.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Sauté the shallots, then add the bacon, dates, and walnuts.",
+"Cook a few minutes until the walnuts are toasted and everything is warmed through.",
+"Stir in the honey and chili flakes.",
+"Toast • ½ French bread or ciabatta • Herb butter • Brie slices Spread the bread with herb butter, top with brie, and bake at 375°F for 15–20 minutes until the brie is melted and the edges are golden.",
+"Spoon the topping over the toast and finish with chopped chives."
+],
+"summary": "! Sweet & Savory Bacon Date Brie Toast One of my favorite holiday appetizers because it only needs about 15 minutes in the oven — which is huge when you’re already cooking a million other things.",
+"tags": [
+"sweet",
+"finger food",
+"dip & spread"
+],
+"thumb": "thumbs/tt-7711429189177478431.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 20 min",
+"title": "Little things that can help keep kids outside longer",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7711429189177478431",
+"yield": null
+},
+"tt-7711544834632273165": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "#MyGerberPartner 🥧🧡 My toddler can finally enjoy some of our Thanksgiving dinner this year, so I wanted to make her a special dessert that isn’t loaded with sugar! This mini pumpkin pie is made with @Gerber Pumpkin & Squash Purée and is SO easy to make! Perfect for little hands and just the right size for your toddler. 🥹 🥧 Toddler-Friendly Mini Thanksgiving Pie Made in an 8 oz baking dish Ingredients: * 1 slice whole wheat bread * ½ package @gerber Pumpkin & Squash Purée * 2 tbsp plain Greek yogurt * 1 tbsp beaten egg * 2 tbsp all-purpose flour (use a little less if you prefer a more custardy texture!) * A sprinkle of cinnamon (optional) * Olive oil or butter to grease the baking dish * Beaten egg for egg wash Instructions: 1. Preheat oven to 350°F. 2. Lightly coat an 8 oz baking dish with olive oil or butter. 3. Flatten the whole wheat bread with a rolling pin and gently press it into the baking dish to form the crust. 4. In a small bowl, mix the Gerber purée, Greek yogurt, beaten egg, flour, and cinnamon until smooth. 5. Pour the filling into the bread crust. 6. Brush the exposed bread edges with egg wash for a golden crust. 7. Bake for approximately 20–25 minutes, or until the filling is set and the egg is fully cooked. 8. Let cool completely before serving! I love simple recipes that don’t require a million ingredients, and this one was a success on our test run! Now I’m just hoping my little girl loves it just as much on Thanksgiving Day. 🤎 Save this easy toddler Thanksgiving dessert for your little one! 🦃 #MyGerberPartner #ToddlerRecipes #easyrecipe #ThanksgivingRecipes ",
+"category": "sweet",
+"color": "#a3785b",
+"creator": "busymamaeasybites",
+"date": "2026-11-24",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:41:54+00:00",
+"id": "tt-7711544834632273165",
+"ingredients": [
+"1 slice whole wheat bread",
+"½ package @gerber Pumpkin & Squash Purée",
+"2 tbsp plain Greek yogurt",
+"1 tbsp beaten egg",
+"2 tbsp all-purpose flour (use a little less if you prefer a more custardy texture!)",
+"A sprinkle of cinnamon (optional)",
+"Olive oil or butter to grease the baking dish",
+"Beaten egg for egg wash"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 25,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7711544834632273165.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Preheat oven to 350°F.",
+"Lightly coat an 8 oz baking dish with olive oil or butter.",
+"Flatten the whole wheat bread with a rolling pin and gently press it into the baking dish to form the crust.",
+"In a small bowl, mix the Gerber purée, Greek yogurt, beaten egg, flour, and cinnamon until smooth.",
+"Pour the filling into the bread crust.",
+"Brush the exposed bread edges with egg wash for a golden crust.",
+"Bake for approximately 20–25 minutes, or until the filling is set and the egg is fully cooked.",
+"Let cool completely before serving! I love simple recipes that don’t require a million ingredients, and this one was a success on our test run! Now I’m just hoping my little girl loves it just as much on Thanksgiving Day."
+],
+"summary": "My toddler can finally enjoy some of our Thanksgiving dinner this year, so I wanted to make her a special dessert that isn’t loaded with sugar! This mini pumpkin pie is made with @Gerber Pumpkin & Squash Purée and is SO …",
+"tags": [
+"dinner",
+"snack",
+"sweet"
+],
+"thumb": "thumbs/tt-7711544834632273165.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 25 min",
+"title": "My toddler can finally enjoy some of our Thanksgiving dinner this year, so I…",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7711544834632273165",
+"yield": null
+},
+"tt-7711843035113360671": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Full recipe here!  •  5 apples (I like tart varieties)  •  3 eggs •  120 g sugar (about ½ cup + 1 tbsp) •  1 tsp cinnamon & 1 teaspoon vanilla  •  150 g soft butter (about ⅔ cup / 10 tbsp) •  150 g yogurt (about ⅔ cup) •  20 ml olive oil (about 4 tsp) •  280 g flour (about 2¼ cups) •  10 g baking powder (about 2 tsp) •  2 tbsp sugar •  1 tsp cinnamon • 1/4 tsp nutmeg  •1/2 tsp clove  •  30 g sliced almonds (about ⅓ cup) Instructions 1.  Peel the apples, core them, and cut them into thin slices. 2.  For the batter, put the eggs, sugar, cinnamon, soft butter, and yogurt in a bowl and stir briefly until combined. 3.  Add the canola oil, flour, and baking powder, and beat with a hand mixer until the batter is smooth and creamy. 4.  Gently fold in the apple slices so they are evenly distributed through the batter. 5.  Pour the batter into a round baking pan and smooth the top. 6.  For the topping, mix the sugar and cinnamon and sprinkle it over the cake. Finish by scattering the sliced almonds on top. 7.  Bake in a preheated oven at 180 °C (350 °F), conventional top-and-bottom heat, for about 40–45 minutes, until golden brown. #holidayrecipe #christmasbaking #applecake #familychristmas ",
+"category": "sweet",
+"color": "#ae9767",
+"creator": "mountain_mothering",
+"date": "2026-11-24",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:42:07+00:00",
+"id": "tt-7711843035113360671",
+"ingredients": [
+"5 apples (I like tart varieties)",
+"3 eggs",
+"120 g sugar (about ½ cup + 1 tbsp)",
+"1 tsp cinnamon & 1 teaspoon vanilla",
+"150 g soft butter (about ⅔ cup / 10 tbsp)",
+"150 g yogurt (about ⅔ cup)",
+"20 ml olive oil (about 4 tsp)",
+"280 g flour (about 2¼ cups)",
+"10 g baking powder (about 2 tsp)",
+"2 tbsp sugar",
+"1 tsp cinnamon",
+"1/4 tsp nutmeg",
+"1/2 tsp clove",
+"30 g sliced almonds (about ⅓ cup)"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 45,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7711843035113360671.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Peel the apples, core them, and cut them into thin slices.",
+"For the batter, put the eggs, sugar, cinnamon, soft butter, and yogurt in a bowl and stir briefly until combined.",
+"Add the canola oil, flour, and baking powder, and beat with a hand mixer until the batter is smooth and creamy.",
+"Gently fold in the apple slices so they are evenly distributed through the batter.",
+"Pour the batter into a round baking pan and smooth the top.",
+"For the topping, mix the sugar and cinnamon and sprinkle it over the cake. Finish by scattering the sliced almonds on top.",
+"Bake in a preheated oven at 180 °C (350 °F), conventional top-and-bottom heat, for about 40–45 minutes, until golden brown."
+],
+"summary": "Full recipe here! • 5 apples (I like tart varieties) • 3 eggs • 120 g sugar (about ½ cup + 1 tbsp) • 1 tsp cinnamon & 1 teaspoon vanilla • 150 g soft butter (about ⅔ cup / 10 tbsp) • 150 g yogurt (about ⅔ cup) • 20 ml ol…",
+"tags": [
+"sweet"
+],
+"thumb": "thumbs/tt-7711843035113360671.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 45 min",
+"title": "Peel the apples, core them, and cut them into thin slices",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7711843035113360671",
 "yield": null
 },
 "wee-apple-sausage-stuffing-bites": {
@@ -77066,6 +78597,56 @@
 "url": "https://www.youtube.com/shorts/P3PpMIyj0dk",
 "yield": null
 },
+"yt-PCCm91NDHXE": {
+"account": "Mountain_Mothering",
+"account_name": "Mountain Mothering ",
+"account_url": "https://www.youtube.com/channel/UCq16tPgNuGoaISwMmnZOrBg",
+"caption": "This cake is a staple and makes the house smell amazing! Full recipe here! #merrychristmas\nFull recipe here! \n•  5 apples (I like tart varieties) \n•  3 eggs\n•  120 g sugar (about ½ cup + 1 tbsp)\n•  1 tsp cinnamon & 1 teaspoon vanilla \n•  150 g soft butter (about ⅔ cup / 10 tbsp)\n•  150 g yogurt (about ⅔ cup)\n•  20 ml olive oil (about 4 tsp)\n•  280 g flour (about 2¼ cups)\n•  10 g baking powder (about 2 tsp)\n•  2 tbsp sugar\n•  1 tsp cinnamon\n• 1/4 tsp nutmeg \n•1/2 tsp clove \n•  30 g sliced almonds (about ⅓ cup)\nInstructions\n1.  Peel the apples, core them, and cut them into thin slices.\n2.  For the batter, put the eggs, sugar, cinnamon, soft butter, and yogurt in a bowl and stir briefly until combined.\n3.  Add the canola oil, flour, and baking powder, and beat with a hand mixer until the batter is smooth and creamy.\n4.  Gently fold in the apple slices so they are evenly distributed through the batter.\n5.  Pour the batter into a round baking pan and smooth the top.\n6.  For the topping, mix the sugar and cinnamon and sprinkle it over the cake. Finish by scattering the sliced almonds on top.\n7.  Bake in a preheated oven at 180 °C (350 °F), conventional top-and-bottom heat, for about 40–45 minutes, until golden brown. #holidaybaking #applecake #momof3 #homemadefood de",
+"category": "sweet",
+"color": "#876c5f",
+"creator": "mountain_mothering",
+"date": "2026-11-24",
+"extraction": "caption",
+"fetched_at": "2026-11-28T15:42:47+00:00",
+"id": "yt-PCCm91NDHXE",
+"ingredients": [
+"5 apples (I like tart varieties)",
+"3 eggs"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 45,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipePage": "r/yt-PCCm91NDHXE.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Peel the apples, core them, and cut them into thin slices.",
+"For the batter, put the eggs, sugar, cinnamon, soft butter, and yogurt in a bowl and stir briefly until combined.",
+"Add the canola oil, flour, and baking powder, and beat with a hand mixer until the batter is smooth and creamy.",
+"Gently fold in the apple slices so they are evenly distributed through the batter.",
+"Pour the batter into a round baking pan and smooth the top.",
+"For the topping, mix the sugar and cinnamon and sprinkle it over the cake. Finish by scattering the sliced almonds on top.",
+"Bake in a preheated oven at 180 °C (350 °F), conventional top-and-bottom heat, for about 40–45 minutes, until golden brown. de"
+],
+"summary": "This cake is a staple and makes the house smell amazing! Full recipe here!",
+"tags": [
+"sweet"
+],
+"thumb": "thumbs/yt-PCCm91NDHXE.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 45 min",
+"title": "Cake",
+"url": "https://www.youtube.com/shorts/PCCm91NDHXE",
+"yield": null
+},
 "yt-PJIO2vUeT1c": {
 "account": "Mountain_Mothering",
 "account_name": "Mountain Mothering ",
@@ -79055,6 +80636,54 @@
 "time_basis": "",
 "title": "The Easy Trick to Get Kids to Try New Foods",
 "url": "https://www.youtube.com/shorts/c1Deg9kyCFY",
+"yield": null
+},
+"yt-cHHtutr0nG8": {
+"account": "Mountain_Mothering",
+"account_name": "Mountain Mothering ",
+"account_url": "https://www.youtube.com/channel/UCq16tPgNuGoaISwMmnZOrBg",
+"caption": "Have you made quiche with a potato crust? #momof3 #baking #quiche #healthyrecipes",
+"category": "meal",
+"color": "#916e43",
+"creator": "mountain_mothering",
+"date": "2026-11-23",
+"extraction": "none",
+"fetched_at": "2026-11-28T15:42:50+00:00",
+"id": "yt-cHHtutr0nG8",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "",
+"tags": [],
+"thumb": "thumbs/yt-cHHtutr0nG8.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Have you made quiche with a potato crust?",
+"url": "https://www.youtube.com/shorts/cHHtutr0nG8",
+"video": {
+"checked_at": "2026-11-28T15:43:38+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-cpLvcdekD_A": {
@@ -82098,6 +83727,54 @@
 "title": "Vegan Taquitos (Baked Not Fried!)",
 "url": "https://www.youtube.com/shorts/zOUwSnVrjY8",
 "yield": null
+},
+"yt-zXlANXhvjuk": {
+"account": "Mountain_Mothering",
+"account_name": "Mountain Mothering ",
+"account_url": "https://www.youtube.com/channel/UCq16tPgNuGoaISwMmnZOrBg",
+"caption": "Let me know if you want the recipe! #momof3 #baking #partyappetizers",
+"category": "meal",
+"color": "#73574d",
+"creator": "mountain_mothering",
+"date": "2026-11-24",
+"extraction": "none",
+"fetched_at": "2026-11-28T15:42:49+00:00",
+"id": "yt-zXlANXhvjuk",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "",
+"tags": [],
+"thumb": "thumbs/yt-zXlANXhvjuk.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Let me know if you want the recipe",
+"url": "https://www.youtube.com/shorts/zXlANXhvjuk",
+"video": {
+"checked_at": "2026-11-28T15:43:33+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
 }
 },
 "skipped": {
@@ -82632,6 +84309,7 @@
 "tt-7707037236465814814": "not a food post",
 "tt-7707357998603078942": "not a food post",
 "tt-7707925655907732766": "not a food post",
+"tt-7708615323619953933": "not a food post",
 "tt-7710486012035697951": "not a food post",
 "yt--5sP4x2l_K0": "not a food post",
 "yt--63or12q_A0": "not a food post",
@@ -82850,207 +84528,207 @@
 },
 "sources": {
 "instagram_profile https://www.instagram.com/babymealsfreezer/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/busymamaeasybites/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/kidfriendly.meals/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mini.tiger.zen/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mountain_mothering/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/soniamazri_/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/thepickyeater/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/toddler.snack.therapy/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/tuankil28/": {
-"checked_at": "2026-11-21T15:49:29+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists. No public TikTok, YouTube or blog found for this account (Oct 2026)"
 },
 "instagram_reel https://www.instagram.com/reel/DYM-EdVRv5w/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:24+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DZNgOJWxKeb/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbL8lkyxo5u/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:24+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbbXt7wpuIX/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/Dbq5xTqNN8Y/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcFDtQDv_7p/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcbRdMQoCC2/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:25+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdObMJ6SGYA/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:24+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdnIx7EugPm/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:24+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DeQGbyevSm9/": {
 "added": 0,
-"checked_at": "2026-11-21T15:49:28+00:00",
+"checked_at": "2026-11-28T15:41:24+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@babymealsfreezer": {
 "added": 0,
-"checked_at": "2026-11-21T15:50:15+00:00",
+"checked_at": "2026-11-28T15:42:04+00:00",
 "detail": "listed 31 posts (oldest 2026-03-10)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@busymamaeasybites": {
-"added": 3,
-"checked_at": "2026-11-21T15:50:04+00:00",
-"detail": "listed 73 posts (oldest 2026-04-14)",
+"added": 1,
+"checked_at": "2026-11-28T15:41:54+00:00",
+"detail": "listed 74 posts (oldest 2026-04-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mini.tiger.zen": {
-"added": 4,
-"checked_at": "2026-11-21T15:50:12+00:00",
+"added": 0,
+"checked_at": "2026-11-28T15:42:01+00:00",
 "detail": "listed 98 posts (oldest 2023-04-08)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mountain_mothering": {
-"added": 0,
-"checked_at": "2026-11-21T15:50:17+00:00",
-"detail": "listed 0 posts (oldest None)",
+"added": 4,
+"checked_at": "2026-11-28T15:42:09+00:00",
+"detail": "listed 21 posts (oldest 2026-09-23)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@pickyeaterblog": {
-"added": 1,
-"checked_at": "2026-11-21T15:50:51+00:00",
+"added": 0,
+"checked_at": "2026-11-28T15:42:41+00:00",
 "detail": "listed 608 posts (oldest 2022-01-02)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@soniamazri": {
-"added": 6,
-"checked_at": "2026-11-21T15:49:57+00:00",
-"detail": "listed 391 posts (oldest 2022-11-14)",
+"added": 1,
+"checked_at": "2026-11-28T15:41:48+00:00",
+"detail": "listed 392 posts (oldest 2022-11-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@toddler.snack.therapy": {
 "added": 0,
-"checked_at": "2026-11-21T15:50:54+00:00",
+"checked_at": "2026-11-28T15:42:45+00:00",
 "detail": "listed 34 posts (oldest 2025-09-24)",
 "status": "ok"
 },
 "website_category https://pickyeaterblog.com/category/kid-friendly-recipes/": {
-"added": 4,
-"checked_at": "2026-11-21T15:51:24+00:00",
-"detail": "listed 117 pages, considered newest 117",
+"added": 8,
+"checked_at": "2026-11-28T15:43:19+00:00",
+"detail": "listed 118 pages, considered newest 118",
 "status": "ok"
 },
 "website_category https://www.mjandhungryman.com/category/baby-kid-friendly-recipes/": {
-"added": 2,
-"checked_at": "2026-11-21T15:51:16+00:00",
+"added": 0,
+"checked_at": "2026-11-28T15:43:06+00:00",
 "detail": "listed 178 pages, considered newest 150",
 "status": "ok"
 },
 "website_sitemap https://babyfoode.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-11-21T15:51:26+00:00",
+"checked_at": "2026-11-28T15:43:21+00:00",
 "detail": "listed 116 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://weelicious.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-11-21T15:51:28+00:00",
+"checked_at": "2026-11-28T15:43:22+00:00",
 "detail": "listed 108 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://www.healthylittlefoodies.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-11-21T15:51:25+00:00",
+"checked_at": "2026-11-28T15:43:20+00:00",
 "detail": "listed 85 pages, considered newest 18",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@busymamaeasybites/shorts": {
 "added": 0,
-"checked_at": "2026-11-21T15:51:01+00:00",
+"checked_at": "2026-11-28T15:42:54+00:00",
 "detail": "listed 2 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@kidfriendlymeals/shorts": {
 "added": 0,
-"checked_at": "2026-11-21T15:51:01+00:00",
+"checked_at": "2026-11-28T15:42:54+00:00",
 "detail": "listed 8 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@mountain_mothering/shorts": {
-"added": 0,
-"checked_at": "2026-11-21T15:50:55+00:00",
-"detail": "listed 34 videos",
+"added": 3,
+"checked_at": "2026-11-28T15:42:50+00:00",
+"detail": "listed 37 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@thepickyeater/shorts": {
-"added": 1,
-"checked_at": "2026-11-21T15:51:00+00:00",
+"added": 0,
+"checked_at": "2026-11-28T15:42:53+00:00",
 "detail": "listed 292 videos",
 "status": "ok"
 }
 },
-"updated_at": "2026-11-21T15:54:15+00:00",
-"video_pending": 425
+"updated_at": "2026-11-28T15:45:43+00:00",
+"video_pending": 397
 }
