@@ -12,6 +12,38 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-11-30 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Nov 27 pass:
+  - @days.in.denver: Nov 29 Denver Christkindlmarket reel (already on the map; Days link and parking tips added. Mile High Tree and drone shows are already on the map too). Nov 27 outdoor ice skating: McGregor Skate, Denver and The Rink at Belmar, Lakewood (new events, confirmed on mcgregorsquare.com and belmarcolorado.com). Parker Ice Trail at Discovery Park (~51 min) and The Pond at Southlands, Aurora (~48 min) skipped as too far.
+  - @colorado.kids.explore: the embed returned no contextJSON on 2 tries (iPhone app and facebookexternalhit UAs). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Nov 29 Lafayette reel. Waneka Lake Park is a new pin (address and amenities confirmed on lafayetteco.gov). Brew Tea is noted on that pin, not pinned separately. Nov 28 The Lucky Shovel, Littleton indoor sand play + giveaway (new pin; hours and prices confirmed on theluckyshovel.com, Nov 7 opening per the Littleton Independent). Nov 27 free-adventures post already scrubbed.
+  - @coloradomamalife: Nov 29 ice! at Gaylord Rockies #ad (already on the map; link added). Nov 27 Holiday Lights Mini Golf at Adventure Golf & Raceway, Westminster (new event; dates, hours, and prices confirmed on adventuregolfandraceway.com and hylandhills.gov).
+  - @littleradadventure: Nov 29 Generation Wild "Give the Outdoors" printable gift certificates (no venue; skipped). Nov 28 Monarch Mountain (skipped; far). Nov 27 Loveland/Reima #ad (skipped). Nov 26 Thanksgiving post.
+  - @destinationswithdrew: Nov 28 California coast and Nov 27 Yellowstone Morning Glory Pool (no local venue; skipped).
+- Destinations with Drew Facebook (facebookexternalhit UA): og:title/og:description readable (profile only, "Colorado based" travel, 110,380 followers). Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events are a Dec 3 neighborhood meeting only. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as past toddler bedtime. Other programs are adults or ages 8+.
+- Days.in.denver beehiiv: the sitemap's newest issue is still the November newsletter (no December issue yet).
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: profile meta only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins (2)**
+- The Lucky Shovel, 2630 W Belleview Ave Ste 170, Littleton: new indoor sand-play studio with three themed sand areas and coffee for parents. Daily 9–4, from $17 per child (CKAR Nov 28) (~32 min, farther than 30 min)
+- Waneka Lake Park, 1600 Caria Dr, Lafayette: playground by the boathouse and a stroller/bike-friendly lake loop. Brew Tea café with a kids' play area nearby (CKAR Nov 29) (~30 min)
+
+**Updated events (2)**
+- Denver Christkindlmarket: added the Days Nov 29 reel and parking tips
+- ice! at Gaylord Rockies: added the CML Nov 29 #ad reel
+
+**New events (3)**
+- Now–Jan 3 nightly 5–9pm: Holiday Lights Mini Golf, Adventure Golf & Raceway, Westminster. Ages 3 and under free (CML Nov 27) (~16 min)
+- Nov 27–Jan 31: McGregor Skate, McGregor Square, Denver. Under 2 free (Days Nov 27) (~19 min)
+- Nov 20–Jan 31: The Rink at Belmar, Lakewood. $10 child / $12 adult incl. rentals (Days Nov 27) (~19 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-11-27 Mon/Wed/Fri pass)
 
 **Checked**

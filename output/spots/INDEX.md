@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-11-27  
+Updated: 2026-11-30  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 114
+Places: 116
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -1031,6 +1031,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days.in.denver Friends of Friends post (Oct 18)](https://www.instagram.com/p/Deo0h_CnK9h/)
 - [Stanley: Holidays at Stanley (Santa schedule)](https://www.stanleymarketplace.com/holidays)
 
+## Waneka Lake Park (Lafayette) (near)
+
+- **Address:** 1600 Caria Dr, Lafayette, CO 80026 (west lot by the playground and boathouse)
+- **Drive:** ~30 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~12.5 mi straight-line)
+- **Why:** Colorado Kids Are Rad Nov 29 ("Play, pedal + sip your way through Lafayette"): playground fun for the kiddos, a scenic loop that works for bikes, scooters, and strollers, and mountain views. Stop 2 in the same reel is Brew Tea, a cozy café with a little play area for kids.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-11-29; City of Lafayette Waneka shelters facility page
+- **Hours:** City park; open daily 6 AM–10 PM (per City of Lafayette disc golf page as cited by insidethetowns.com). Check lafayetteco.gov.
+- **Cost:** Free (boathouse paddleboat rentals are summer only)
+- **Toddler tip:** The playground sits next to the boathouse and the west shelter (the West shelter is closest to the playground, per the city). The city lists restrooms, water, and grills. The lake loop is stroller- and balance-bike-friendly. Warm up after at BREW Tea and Coffee Bar (802 S Public Rd, Suite B, per its joe.coffee listing), which CKAR says has a little kids' play area. It's windy and exposed in winter, so pick a calm, sunny day.
+- [CKAR: Waneka Lake Park + Brew Tea, Lafayette (Nov 29)](https://www.instagram.com/p/DgWQbqfxD5j/)
+- [City of Lafayette: Waneka West & East Park Shelters (amenities)](https://www.lafayetteco.gov/Facilities/Facility/Details/Waneka-West-East-Park-Shelters-23)
+- [BREW Tea and Coffee Bar, Lafayette (listing)](https://joe.coffee/locations/co/lafayette/brew-tea-and-coffee-bar-lafayette-43fb3ff5-d186-4578-9cd9-ab0b8ca03d46/)
+
 ## The Bookies Bookstore (FARTHER)
 
 - **Address:** 4315 E Mississippi Ave, Denver, CO 80246
@@ -1138,6 +1151,20 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Jeffco Open Space: South Valley Park](https://www.jeffco.us/1431/South-Valley-Park)
 - [AllTrails: Coyote Song and Prairie Falcon Loop](https://www.alltrails.com/trail/us/colorado/coyote-song-and-prairie-falcon-loop)
 - [Jeffco alert: Prairie Falcon Trail reopened Oct 7](https://www.jeffco.us/AlertCenter.aspx?AID=REOPENED-Prairie-Falcon-Trail-at-South-V-2116)
+
+## The Lucky Shovel (indoor sand play, Littleton) (FARTHER)
+
+- **Address:** 2630 W Belleview Ave, Suite 170, Littleton, CO 80123 (Riverside Downs Shopping Center)
+- **Drive:** ~32 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~14.6 mi straight-line)
+- **Why:** Colorado Kids Are Rad Nov 28 (Small Business Saturday): "SAND PLAY + LATTES", calling it a new Littleton gem. The Lucky Shovel's site describes a boutique indoor sand-play studio with three themed sand areas (shipwreck with gold coins, dinosaur fossil dig, gem cave) plus made-to-order espresso for grown-ups. Opened Nov 7, 2026 (Littleton Independent).
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-11-28; theluckyshovel.com; Littleton Independent Nov 25, 2026
+- **Hours:** Daily 9 AM–4 PM; closed New Year's Day, Easter, July 4, Thanksgiving, Christmas Eve and Christmas Day
+- **Cost:** Walk-in, pay at checkout by time played: $17 (30 min), $20 (60 min), $23 (90 min), $26 (120 min) per child; up to 2 adults free
+- **Toddler tip:** Good indoor pick for cold days with a ~22-month-old. Walk-ins only (first come, first served), so go right at 9 AM opening on weekends. The owner told the Littleton Independent the sand is non-toxic. One signed adult waiver is required (do it online ahead). Bring a change of clothes and expect sand in shoes.
+- [CKAR: The Lucky Shovel sand play reel (Nov 28)](https://www.instagram.com/p/DgShj79trnr/)
+- [The Lucky Shovel: hours & location](https://theluckyshovel.com/hours-location/)
+- [The Lucky Shovel: pricing](https://theluckyshovel.com/pricing/)
+- [Littleton Independent: The Lucky Shovel opens (Nov 25, 2026)](https://www.littletonindependent.net/business/the-lucky-shovel-opens-in-littleton/article_4d56a745-85c8-468f-a430-62887b29be69.html)
 
 ## Clement Park (+ Columbine Library) (FARTHER)
 

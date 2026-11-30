@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-11-27",
-    "as_of": "2026-11-27",
+    "updated": "2026-11-30",
+    "as_of": "2026-11-30",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -653,8 +653,8 @@
       "lng": -105.0064,
       "link": "https://www.christkindlmarketdenver.com/",
       "drive_note": "~21 min from the 64th & Ward base",
-      "source": "Days.in.denver November 2026 newsletter; Auraria Campus announcement",
-      "note": "German-style holiday market with vendors, food, and lawn games. It's on the Auraria Campus this year, not Civic Center Park. Weekend mornings are the easiest with a toddler."
+      "source": "Days.in.denver November 2026 newsletter; Auraria Campus announcement; Days.in.denver IG Nov 29 (https://www.instagram.com/p/DgVJEWoxeN1/)",
+      "note": "German-style holiday market with vendors, food, and lawn games. It's on the Auraria Campus this year, not Civic Center Park. Weekend mornings are the easiest with a toddler. Parking per Days: Holly, Cherry, or Elm surface lots are $10 on ParkMobile; the 5th and 7th Street garages are $15."
     },
     {
       "id": "ice-nightmare-before-christmas-gaylord-2026",
@@ -667,7 +667,7 @@
       "lng": -104.7511333,
       "link": "https://tickets.gaylordrockies.com/eventperformances.asp?evt=105",
       "drive_note": "~43 min from the 64th & Ward base (farther than 30 min)",
-      "source": "Colorado Mama Life IG Nov 1 post (https://www.instagram.com/p/DfOJ9GLz-s3/); Gaylord Rockies",
+      "source": "Colorado Mama Life IG Nov 1 post (https://www.instagram.com/p/DfOJ9GLz-s3/); Gaylord Rockies; Colorado Mama Life IG Nov 29 #ad (https://www.instagram.com/p/DgV76nKzHht/)",
       "note": "Kids 3 and under free with a paid adult. Kept at 9°F (parkas provided); no strollers or wagons inside, so bring a carrier; no restrooms inside. Kids under 4 use the children's slide only. Most visits take 20–40 minutes; arrive on time for your slot."
     },
     {
@@ -1394,6 +1394,51 @@
       "drive_note": "Eldorado Canyon ~35 min from the 64th & Ward base",
       "source": "Colorado Kids Are Rad IG Nov 27 (https://www.instagram.com/p/DgP-S9OkWOl/); cpw.state.co.us event page",
       "note": "No park pass is needed at any of the 43 state parks today. CPW visitor centers are closed Nov 26–27, so bring snacks and plan restroom stops. Eldorado's Fowler Trail is easy and stroller-friendly, but the lot fills 10 AM–2 PM, so go early or after nap."
+    },
+    {
+      "id": "holiday-lights-mini-golf-2026",
+      "title": "Holiday Lights Mini Golf at Adventure Golf & Raceway",
+      "place_id": null,
+      "date": "2026-11-06",
+      "end_date": "2027-01-03",
+      "time": "Nightly 5:00–9:00 PM (closed Thanksgiving, Christmas Eve, Christmas Day; weather permitting; sales stop 30 min before close)",
+      "place": "Adventure Golf & Raceway, 9650 N Sheridan Blvd, Westminster, CO 80031",
+      "lat": 39.8714234,
+      "lng": -105.0525501,
+      "link": "https://www.adventuregolfandraceway.com/attractions/holiday-lights-mini-golf/",
+      "drive_note": "~16 min from the 64th & Ward base",
+      "source": "Colorado Mama Life IG Nov 27 (https://www.instagram.com/p/DgRGGgpTzvi/); adventuregolfandraceway.com; Hyland Hills event listing",
+      "note": "Over 100,000 lights across all three mini-golf courses, plus hot cocoa. Toddlers 3 and under are free; ages 4+ need a ticket even just to see the lights ($16.50 adult, $12 child 4–12). Walking only, no pre-booking needed. Go right at 5 PM to be done before bedtime."
+    },
+    {
+      "id": "mcgregor-skate-2026",
+      "title": "McGregor Skate outdoor ice rink",
+      "place_id": null,
+      "date": "2026-11-27",
+      "end_date": "2027-01-31",
+      "time": "Nov 27–Jan 3: Mon–Thu 12–9 PM, Fri–Sat 11 AM–9 PM, Sun 12–6 PM (Christmas Eve 12–4, closed Christmas Day; closed Dec 2 6–9 PM for a private party). Jan 4–31: Fri–Sat 12–9, Sun 12–6. Ice cleaning breaks several times a day.",
+      "place": "McGregor Square plaza, 1901 Wazee St, Denver, CO 80202",
+      "lat": 39.7547503,
+      "lng": -104.9960085,
+      "link": "https://www.mcgregorsquare.com/events/mcgregor-skate/",
+      "drive_note": "~19 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Nov 27 (https://www.instagram.com/p/DgQCTvtBoxJ/); mcgregorsquare.com",
+      "note": "Kids under 2 skate free; adults $15 with rentals ($6 with your own skates). No skate trainers offered, so at ~22 months it's mostly holding hands or watching from the plaza. Reservations are encouraged, but walk-up spots are held. A weekday midday visit avoids the crowds."
+    },
+    {
+      "id": "rink-at-belmar-2026",
+      "title": "The Rink at Belmar",
+      "place_id": null,
+      "date": "2026-11-20",
+      "end_date": "2027-01-31",
+      "time": "Nov 20–Jan 3: Mon–Thu 4–9 PM, Fri 4–10 PM, Sat 12–10 PM, Sun 12–9 PM; winter break Dec 22–Jan 2 12–9 PM; Christmas Eve 12–4 PM, closed Christmas Day. Jan 4–31: Fri 4–10, Sat 12–10, Sun 12–7.",
+      "place": "Belmar, Lakewood, CO (downtown Lakewood shopping district)",
+      "lat": 39.7083994,
+      "lng": -105.0782328,
+      "link": "https://belmarcolorado.com/the-rink-at-belmar",
+      "drive_note": "~19 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Nov 27 (https://www.instagram.com/p/DgQCTvtBoxJ/); belmarcolorado.com",
+      "note": "One-hour tickets, rentals included: $12 adult, $10 child 12 and under, $8 with your own skates. Walk-ups are welcome, and you need a government ID to rent skates. Weekday hours start at 4 PM, so Saturday or Sunday at noon fits best around his nap."
     }
   ]
 }
