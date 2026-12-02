@@ -12,6 +12,43 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-02 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Nov 30 pass:
+  - @days.in.denver: Dec 2 Mrs. Claus' Christmas Traditions at Gaylord Rockies #ad (through Jan 3, from $14.99; listed on christmasatgaylordrockies.com). Skipped as far (~41 min). Dec 1 Stanley Marketplace hangout + December events: Santas, Stanley Bear, and Kids' Noon Year's Eve are already on the map (Days link added). Inside the Orchestra Tiny Tots holiday concert Dec 19 and Cookies with the Clauses Dec 19 are new events (confirmed on stanleymarketplace.com, insidetheorchestra.org, and wearefriendsoffriends.com). Holigays Dec 5 (Drag Santa/storytime/bingo), Night Market Dec 11–12 from 4pm, and S'mores in the Field 5–9pm were not added (evening/adult-leaning). Nov 29 Christkindlmarket was already scrubbed.
+  - @colorado.kids.explore: the embed returned a login page with no contextJSON (facebookexternalhit UA). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 1 Ralston Cove Park, Arvada, new playground (new pin; opening and features confirmed on arvadaco.gov, posted Nov 25). Nov 30 Museum of Illusions Denver expansion, grand reopening Dec 3 #ad (skipped: optical-illusion exhibits and photo ops aimed at older kids and adults, not a 22-month-old). Nov 29 Waneka Lake reel was already scrubbed.
+  - @coloradomamalife: Nov 29 (morning) free Cherry Creek family plans. Holiday Market is already on the map. CML link added, plus free carriage rides Dec 5/12/19 5–8pm (confirmed on cherrycreeknorth.com) and CML's Wednesday 5pm movies. Nov 29 ice! #ad was already scrubbed.
+  - @littleradadventure: Dec 1 Zoo Lights #ad (already on the map; link added). Dec 2 and Nov 30 Pennsylvania Wilds (skipped; out of state). Nov 30 MAC.BID Colorado Springs #ad (shopping; skipped). Nov 29 Generation Wild printable certificates (no venue; skipped Nov 30).
+  - @destinationswithdrew: Nov 30 mountains reel (no location; skipped).
+- Destinations with Drew Facebook (facebookexternalhit UA): og:title/og:description readable (profile only, "Colorado based" travel, 110,654 followers). Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events are a Dec 3 neighborhood meeting only. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as past toddler bedtime. Other programs are adults or ages 8+. A direct curl to arvadaco.gov hit a Cloudflare block; WebFetch worked.
+- Days.in.denver beehiiv: new **December newsletter** (Dec 1). Second Star to the Right storytime, Platt Park, is a new pin (Thu/Fri 10am confirmed on secondstartotherightbooks.com). Snow Days, McGregor Skate, Belmar rink, Apex Center, Paul Derda, and Wheat Ridge Rec are already on the map (newsletter link added). Skipped: Active Athletics preschool open gym, Littleton (M–F 11:30–12:30, $8; ~37 min, too far), Kids Happy Day, Evergreen (~36+ min, too far), Parker Ice Trail and The Pond at Southlands (too far, as on Nov 30), Moodswing Pickleball and 1UP Arcade Bar (not toddler-focused), and the south/east-metro indoor pool list (Lone Tree, Parker, Trails, Southridge, Eastridge, Buck, Aurora Central, Utah Pool: mostly >30 min; Montclair, GVR, and Carla Madison not pinned this pass).
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: the profile pages returned no description meta this time (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins (2)**
+- Ralston Cove Park, 9602 Brooks Dr, Arvada: new ages 2–5 nature/animal playground with a caterpillar climber, two curved slides, sensory panels, a shade canopy, and poured-in-place surfacing. Opened late Nov (CKAR Dec 1; arvadaco.gov) (~5 min)
+- Second Star to the Right Books, 1455 S Pearl St, Denver: free storytime Thu & Fri 10am (Days Dec newsletter) (~26 min)
+
+**Updated pins (4)**
+- Stanley Marketplace: added the Days Dec 1 post
+- Apex Center, Paul Derda Rec Center, Wheat Ridge Rec Center: added the Days December newsletter (indoor pools)
+
+**Updated events (7)**
+- Zoo Lights: added Little Rad Dec 1
+- Cherry Creek Holiday Market: added CML Nov 29, free carriage rides Dec 5/12/19 5–8pm, and Wednesday movies
+- Stanley weekend Santas, Stanley Kids' Noon Year's Eve: added Days Dec 1
+- Snow Days, McGregor Skate, The Rink at Belmar: added the Days December newsletter
+
+**New events (2)**
+- Sat Dec 19, 9:30 & 10:45am: Inside the Orchestra Tiny Tots, Celebrate the Holidays, The Local Drive at Stanley, Aurora. Ages 7 and under, Free–$20 (Days Dec 1) (~30 min)
+- Sat Dec 19, 12–1:30pm (ages 5 and under), 2pm, and 4–6pm sessions: Cookies with the Clauses, Friends of Friends at Stanley, Aurora. $15 per participant (Days Dec 1) (~30 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-11-30 Mon/Wed/Fri pass)
 
 **Checked**

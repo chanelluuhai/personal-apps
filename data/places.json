@@ -53,8 +53,8 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-11-30",
-    "scrub_window": "2026-11-30 Mon/Wed/Fri pass: Instagram Nov 27–29 posts via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; Colorado Kids Explore embed rate-walled again) + City of Arvada calendar (Dec list view) + Days beehiiv sitemap + Little Rad site feed + Destinations with Drew FB og meta. New pins: The Lucky Shovel indoor sand play, Littleton (CKAR Nov 28) and Waneka Lake Park, Lafayette (CKAR Nov 29). New events: Holiday Lights Mini Golf at Adventure Golf & Raceway (CML Nov 27), McGregor Skate and The Rink at Belmar (Days Nov 27). Days Nov 29 link added to Christkindlmarket; CML Nov 29 link added to ice!. Facebook/TikTok login-walled.",
+    "updated": "2026-12-02",
+    "scrub_window": "2026-12-02 Mon/Wed/Fri pass: Instagram Nov 29–Dec 2 posts via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; Colorado Kids Explore embed rate-walled again) + City of Arvada calendar (Dec list view) + Days beehiiv December newsletter + Little Rad site feed + Destinations with Drew FB og meta. New pins: Ralston Cove Park new ages 2–5 playground, Arvada (CKAR Dec 1; arvadaco.gov) and Second Star to the Right Books storytime, Denver (Days Dec newsletter). New events: Inside the Orchestra Tiny Tots holiday concert and Cookies with the Clauses at Stanley Dec 19 (Days Dec 1). Links added: Days Dec 1 on Stanley, Days Dec newsletter on Apex/Paul Derda/Wheat Ridge Rec, Snow Days, McGregor Skate and Belmar rink; Little Rad Dec 1 on Zoo Lights; CML Nov 29 + carriage rides on Cherry Creek Holiday Market. Facebook/TikTok login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
   "places": [
@@ -132,6 +132,10 @@
         {
           "label": "Colorado Mama Life free rainy-day list (Oct 19)",
           "url": "https://www.instagram.com/p/DeslcXLzTwd/"
+        },
+        {
+          "label": "Days in Denver December newsletter (indoor pools)",
+          "url": "https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter"
         }
       ],
       "hours": "Open daily; check Apex schedule for playground/pool hours",
@@ -963,6 +967,10 @@
         {
           "label": "Paul Derda Rec Center",
           "url": "https://www.broomfield.org/2664/Paul-Derda-Recreation-Center"
+        },
+        {
+          "label": "Days in Denver December newsletter (indoor pools)",
+          "url": "https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter"
         }
       ],
       "hours": "Daily; check family swim / playground schedule",
@@ -1193,6 +1201,10 @@
         {
           "label": "Days in Denver Sept newsletter",
           "url": "https://days-in-denver.beehiiv.com/p/days-in-denver-september-newsletter"
+        },
+        {
+          "label": "Days in Denver December newsletter (indoor pools)",
+          "url": "https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter"
         }
       ],
       "hours": "Cited ~12–6pm daily (verify current pool schedule)",
@@ -2242,6 +2254,10 @@
         {
           "label": "Stanley: Holidays at Stanley (Santa schedule)",
           "url": "https://www.stanleymarketplace.com/holidays"
+        },
+        {
+          "label": "Days.in.denver: Stanley hangout + December events (Dec 1)",
+          "url": "https://www.instagram.com/p/DgaH9lonFrl/"
         }
       ],
       "hours": "Marketplace hours; story times Wed/Sun",
@@ -4934,6 +4950,88 @@
       "farther_than_30min": false,
       "approx_drive_minutes": 30,
       "straight_line_miles": 12.5
+    },
+    {
+      "id": "ralston-cove-park-arvada",
+      "name": "Ralston Cove Park (new ages 2–5 playground, Arvada)",
+      "lat": 39.8045842,
+      "lng": -105.1055486,
+      "address": "9602 Brooks Dr, Arvada, CO 80004 (right off the Ralston Creek Trail)",
+      "why": "Colorado Kids Are Rad Dec 1 (\"new playground that just dropped in Arvada\"): tons of sensory stations, toddler-friendly slides and climbing, nature-inspired play elements, and no wood chips. City of Arvada says the renovated playground opened in late November (posted Nov 25, 2026).",
+      "source": "Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-01; City of Arvada Ralston Cove Park Playground Renovation page",
+      "source_accounts": [
+        "@coloradokidsarerad"
+      ],
+      "links": [
+        {
+          "label": "CKAR: new Ralston Cove Park playground, Arvada (Dec 1)",
+          "url": "https://www.instagram.com/p/Dgbag5zR3NE/"
+        },
+        {
+          "label": "City of Arvada: Ralston Cove Park playground renovation (now open)",
+          "url": "https://www.arvadaco.gov/1392/Ralston-Cove-Park-Playground-Renovation"
+        },
+        {
+          "label": "City of Arvada: Park inventory and amenities",
+          "url": "https://www.arvadaco.gov/1039/Park-Inventory-and-Amenities"
+        }
+      ],
+      "hours": "City park (open daily; check arvadaco.gov)",
+      "cost": "Free",
+      "toddler_notes": "The new structure is designed for ages 2–5, so it's a great fit for Felix. Per the city it has a caterpillar climber, two curved slides, tree-stump and log climbers, a dragonfly bridge, flower stepping pods, sensory panels, a large shade canopy, and poured-in-place surfacing (no wood chips). The city lists 2 picnic tables; restrooms aren't listed. About 5 minutes from home and right on the Ralston Creek Trail for a stroller loop.",
+      "tags": [
+        "playground",
+        "park",
+        "outdoor",
+        "free",
+        "arvada",
+        "near-home",
+        "shade"
+      ],
+      "drive_note": "~5 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~1.9 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 5,
+      "straight_line_miles": 1.9
+    },
+    {
+      "id": "second-star-to-the-right-books",
+      "name": "Second Star to the Right Books (storytime, Platt Park)",
+      "lat": 39.690304,
+      "lng": -104.980628,
+      "address": "1455 S Pearl St, Denver, CO 80210",
+      "why": "Days in Denver December newsletter (weekly favorites): a little story time magic at one of Denver's favorite independent children's bookstores. A great excuse to get out of the house and nurture little readers.",
+      "source": "Days in Denver December newsletter (beehiiv, Dec 1, 2026); secondstartotherightbooks.com hours & location page",
+      "source_accounts": [
+        "@days.in.denver"
+      ],
+      "links": [
+        {
+          "label": "Days in Denver December newsletter",
+          "url": "https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter"
+        },
+        {
+          "label": "Second Star: hours & location (storytimes Thu & Fri 10am)",
+          "url": "https://secondstartotherightbooks.com/hours-location"
+        },
+        {
+          "label": "Second Star: events calendar",
+          "url": "https://secondstartotherightbooks.com/events"
+        }
+      ],
+      "hours": "Store open daily 10 AM–6 PM; storytime Thursdays and Fridays at 10 AM",
+      "cost": "Free storytime (special ticketed events, like the Dec 12 Drag Queen Story Time, are separate)",
+      "toddler_notes": "A morning storytime that finishes before nap. Pair it with a walk along South Pearl Street. Check the events calendar for holiday-week changes.",
+      "tags": [
+        "storytime",
+        "indoor",
+        "books",
+        "free",
+        "denver"
+      ],
+      "drive_note": "~26 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~12.0 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 26,
+      "straight_line_miles": 12.0
     }
   ]
 }

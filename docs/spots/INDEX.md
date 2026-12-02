@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-11-30  
+Updated: 2026-12-02  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 116
+Places: 118
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -20,6 +20,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days in Denver Oct newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-october-newsletter)
 - [Apex Center](https://apexprd.org/facility/apex-center/)
 - [Colorado Mama Life free rainy-day list (Oct 19)](https://www.instagram.com/p/DeslcXLzTwd/)
+- [Days in Denver December newsletter (indoor pools)](https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter)
 
 ## Ralston Valley Park (near)
 
@@ -34,6 +35,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days.in.denver creek reel](https://www.instagram.com/days.in.denver/reel/C71gQk-sy4q/)
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
 - [Days in Denver May newsletter](https://days-in-denver.beehiiv.com/p/may-newsletter-7ae4c6d9c4e11cee)
+
+## Ralston Cove Park (new ages 2–5 playground, Arvada) (near)
+
+- **Address:** 9602 Brooks Dr, Arvada, CO 80004 (right off the Ralston Creek Trail)
+- **Drive:** ~5 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~1.9 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 1 ("new playground that just dropped in Arvada"): tons of sensory stations, toddler-friendly slides and climbing, nature-inspired play elements, and no wood chips. City of Arvada says the renovated playground opened in late November (posted Nov 25, 2026).
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-01; City of Arvada Ralston Cove Park Playground Renovation page
+- **Hours:** City park (open daily; check arvadaco.gov)
+- **Cost:** Free
+- **Toddler tip:** The new structure is designed for ages 2–5, so it's a great fit for Felix. Per the city it has a caterpillar climber, two curved slides, tree-stump and log climbers, a dragonfly bridge, flower stepping pods, sensory panels, a large shade canopy, and poured-in-place surfacing (no wood chips). The city lists 2 picnic tables; restrooms aren't listed. About 5 minutes from home and right on the Ralston Creek Trail for a stroller loop.
+- [CKAR: new Ralston Cove Park playground, Arvada (Dec 1)](https://www.instagram.com/p/Dgbag5zR3NE/)
+- [City of Arvada: Ralston Cove Park playground renovation (now open)](https://www.arvadaco.gov/1392/Ralston-Cove-Park-Playground-Renovation)
+- [City of Arvada: Park inventory and amenities](https://www.arvadaco.gov/1039/Park-Inventory-and-Amenities)
 
 ## Bonfire Burritos (Olde Town Arvada) (near)
 
@@ -113,6 +127,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - **Toddler tip:** Zero-depth entry great for ~20 months with close supervision.
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
 - [Days in Denver Sept newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-september-newsletter)
+- [Days in Denver December newsletter (indoor pools)](https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter)
 
 ## Fairmount Park (Golden) (near)
 
@@ -641,6 +656,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
 - [Days in Denver May newsletter](https://days-in-denver.beehiiv.com/p/may-newsletter-7ae4c6d9c4e11cee)
 - [Paul Derda Rec Center](https://www.broomfield.org/2664/Paul-Derda-Recreation-Center)
+- [Days in Denver December newsletter (indoor pools)](https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter)
 
 ## Rock Creek Farm (Broomfield) (near)
 
@@ -873,6 +889,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Westminster park page](https://www.westminsterco.gov/facilities/facility/details/Big-Dry-Creek-Park-10)
 - [Hyland Hills park page](https://www.hylandhills.gov/location/big-dry-creek-park-3/)
 
+## Second Star to the Right Books (storytime, Platt Park) (near)
+
+- **Address:** 1455 S Pearl St, Denver, CO 80210
+- **Drive:** ~26 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~12.0 mi straight-line)
+- **Why:** Days in Denver December newsletter (weekly favorites): a little story time magic at one of Denver's favorite independent children's bookstores. A great excuse to get out of the house and nurture little readers.
+- **Source:** Days in Denver December newsletter (beehiiv, Dec 1, 2026); secondstartotherightbooks.com hours & location page
+- **Hours:** Store open daily 10 AM–6 PM; storytime Thursdays and Fridays at 10 AM
+- **Cost:** Free storytime (special ticketed events, like the Dec 12 Drag Queen Story Time, are separate)
+- **Toddler tip:** A morning storytime that finishes before nap. Pair it with a walk along South Pearl Street. Check the events calendar for holiday-week changes.
+- [Days in Denver December newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter)
+- [Second Star: hours & location (storytimes Thu & Fri 10am)](https://secondstartotherightbooks.com/hours-location)
+- [Second Star: events calendar](https://secondstartotherightbooks.com/events)
+
 ## High Plains Park (Central Park / Northfield, Denver) (near)
 
 - **Address:** E 57th Ave & N Elmira Ct, Denver, CO 80238
@@ -1030,6 +1059,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days.in.denver playground reel](https://www.instagram.com/days.in.denver/reel/DeExVgtB1UU/)
 - [Days.in.denver Friends of Friends post (Oct 18)](https://www.instagram.com/p/Deo0h_CnK9h/)
 - [Stanley: Holidays at Stanley (Santa schedule)](https://www.stanleymarketplace.com/holidays)
+- [Days.in.denver: Stanley hangout + December events (Dec 1)](https://www.instagram.com/p/DgaH9lonFrl/)
 
 ## Waneka Lake Park (Lafayette) (near)
 
