@@ -12,6 +12,36 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-04 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 2 pass:
+  - @days.in.denver: Dec 4 Denver Zoo Conservation Alliance membership gift + giveaway #DZCAPartner (winner Dec 11). The zoo is already on the map (link added). Dec 3 Tennessee Pass yurt trip near Leadville (skipped; far mountain overnight). Dec 2 Mrs. Claus at Gaylord was already scrubbed.
+  - @colorado.kids.explore: the embed returned a login page with no contextJSON (facebookexternalhit UA). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 3 Zoo Lights #DZCAPartner (already on the map; link added). Dec 2 Mrs. Claus' Christmas Traditions at Gaylord Rockies #ad (skipped as far, ~41 min, same as Dec 2). Dec 1 Ralston Cove was already scrubbed.
+  - @coloradomamalife: Dec 3 free Santa Sundays at Rosetta Hall, Boulder (new event; Dec 6/13/20, 11–2, confirmed on rosettahall.com and boulderdowntown.com). Dec 2 Denver Zoo Kids Free December (ages 3–15; confirmed on denverzoo.org). Added as a link/note on the Denver Zoo pin. Felix is already free at 2 and under. Dec 1 Adventure Time Bar date night (adult; skipped). Dec 1 Ouray Hot Springs (far; skipped).
+  - @littleradadventure: Dec 2 Chaffee County winter reel (far; skipped). Dec 2 "Colorado childhood memories" list (no venue; skipped). Dec 2 Pennsylvania Wilds was already scrubbed.
+  - @destinationswithdrew: no posts since Nov 30.
+- Destinations with Drew Facebook (facebookexternalhit UA): no og:title/og:description returned this pass. Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events are a Dec 3 neighborhood meeting only. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as past toddler bedtime. Other programs are adults or ages 8+. Olde Town Arvada events: only the Dec 7 Eggnog and Cider Competition is new (adult; skipped).
+- Days.in.denver beehiiv: the sitemap's newest issue is still the December newsletter (already scrubbed Dec 2).
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: the profile pages returned no description meta (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins:** none.
+
+**Updated pins (1)**
+- Denver Zoo: added CML Dec 2 Kids Free December (denverzoo.org Winter at DZCA) and the Days Dec 4 membership giveaway
+
+**Updated events (1)**
+- Zoo Lights: added CKAR Dec 3
+
+**New events (1)**
+- Sun Dec 6, 13 & 20, 11am–2pm: Santa Sundays, free Santa visits at Rosetta Hall, 1109 Walnut St, Boulder. The note also mentions free St. Nick on the Bricks, Sat Dec 5 & 12, 11–2 (CML Dec 3) (~33 min, farther than 30 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-02 Mon/Wed/Fri pass)
 
 **Checked**

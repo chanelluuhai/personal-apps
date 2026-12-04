@@ -1,6 +1,6 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-02  
+Updated: 2026-12-04  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
 Places: 118
@@ -734,7 +734,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 
 - **Address:** 2300 Steele St, Denver, CO 80205
 - **Drive:** ~24 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~11.0 mi straight-line)
-- **Why:** Days.in.denver June feature (130th anniversary programming) and fall Boo at the Zoo — classic toddler outing with stroller paths and animal viewing. Oct 8–9: Days.in.denver, Colorado Mama Life, and Little Rad Adventure all posted Boo at the Zoo (nine candy stations, friendly cryptid characters, new Wild Fall Market). CKAR's Oct 8 playground list also names Wild Village at the zoo. Days.in.denver's Oct 9 post: new this year is a Fall Market at the start of the Boo at the Zoo trail; arrive around 5:30 while it's still light. CKAR Oct 14 reel: going early while it's still light out works best with little kids (candy stations, carved pumpkins, Fall Market). CKE Oct 16 reel: Boo at the Zoo has 9 trick-or-treat stations, Animal Ambassador encounters, costumed characters, and crafts; remaining dates Oct 23–25 and 30, 4:30–9pm; ages 2 and under free; Oct 31 is a special sensory-friendly evening; timed tickets can sell out.
+- **Why:** Days.in.denver June feature (130th anniversary programming) and fall Boo at the Zoo — classic toddler outing with stroller paths and animal viewing. Oct 8–9: Days.in.denver, Colorado Mama Life, and Little Rad Adventure all posted Boo at the Zoo (nine candy stations, friendly cryptid characters, new Wild Fall Market). CKAR's Oct 8 playground list also names Wild Village at the zoo. Days.in.denver's Oct 9 post: new this year is a Fall Market at the start of the Boo at the Zoo trail; arrive around 5:30 while it's still light. CKAR Oct 14 reel: going early while it's still light out works best with little kids (candy stations, carved pumpkins, Fall Market). CKE Oct 16 reel: Boo at the Zoo has 9 trick-or-treat stations, Animal Ambassador encounters, costumed characters, and crafts; remaining dates Oct 23–25 and 30, 4:30–9pm; ages 2 and under free; Oct 31 is a special sensory-friendly evening; timed tickets can sell out. Dec 2: Colorado Mama Life posted Kids Free December. Kids ages 3–15 get free daytime admission all December with an online reservation (denverzoo.org). Felix is already free at 2 and under, but adults still pay. Dec 4: Days.in.denver posted a DZCA family-membership gift and giveaway (#DZCAPartner; winner announced Dec 11).
 - **Source:** Days.in.denver (@days.in.denver)
 - **Hours:** Typically 9am–4pm (seasonal)
 - **Cost:** Paid (library free zoo day prizes / SCFD free days when offered)
@@ -749,6 +749,9 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Little Rad Adventure Boo at the Zoo reel (Oct 8)](https://www.instagram.com/littleradadventure/reel/DeQDLeIpGj-/)
 - [Colorado Kids Are Rad Boo at the Zoo reel (Oct 14)](https://www.instagram.com/coloradokidsarerad/reel/Defu3awRRte/)
 - [CKE Boo at the Zoo reel (Oct 16)](https://www.instagram.com/reel/Dek32kaxsr_/)
+- [Days.in.denver: DZCA membership gift + giveaway (Dec 4; winner Dec 11)](https://www.instagram.com/p/Dgh6FweR60u/)
+- [Colorado Mama Life: Kids Free December (Dec 2)](https://www.instagram.com/p/DgdzuagNzgm/)
+- [Denver Zoo: Winter at DZCA / Kids Free December](https://denverzoo.org/events/winter-at-dzca/)
 
 ## Central Park (playground) (near)
 

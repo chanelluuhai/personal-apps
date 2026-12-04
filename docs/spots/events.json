@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-02",
-    "as_of": "2026-12-02",
+    "updated": "2026-12-04",
+    "as_of": "2026-12-04",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -966,8 +966,8 @@
       "lng": -104.949,
       "link": "https://denverzoo.org/events/zoo-lights/",
       "drive_note": "~24 min from the 64th & Ward base",
-      "source": "Little Rad Adventure IG Nov 19 (https://www.instagram.com/p/Df8hudmn4oV/); denverzoo.org; Little Rad Adventure IG Dec 1 #ad (https://www.instagram.com/p/Dgavodkpi3e/)",
-      "note": "35th season: 80 acres and 3 million lights. Kids 2 and under free. Adults $29.95 and youth $22.95 on regular nights; value nights (Nov 29–Dec 2, Dec 6, 8–9, 13–16, Jan 2–3) are $25.95 adults and $18.95 youth. The $28.65–$44.95 bundle adds hot cocoa plus two train/carousel vouchers. Little Rad says to buy ahead because some nights sell out, and to dress warm."
+      "source": "Little Rad Adventure IG Nov 19 (https://www.instagram.com/p/Df8hudmn4oV/); denverzoo.org; Little Rad Adventure IG Dec 1 #ad (https://www.instagram.com/p/Dgavodkpi3e/); Colorado Kids Are Rad IG Dec 3 #DZCAPartner (https://www.instagram.com/p/DggktVsxIZj/)",
+      "note": "35th season: 80 acres and 3 million lights. Kids 2 and under free. Adults $29.95 and youth $22.95 on regular nights; value nights (Nov 29–Dec 2, Dec 6, 8–9, 13–16, Jan 2–3) are $25.95 adults and $18.95 youth. The $28.65–$44.95 bundle adds hot cocoa plus two train/carousel vouchers. Little Rad says to buy ahead because some nights sell out, and to dress warm. CKAR Dec 3: the train rides were a big hit with their boys, and the Zoo Lights Market is back."
     },
     {
       "id": "snow-days-childrens-museum-2026",
@@ -1469,6 +1469,20 @@
       "drive_note": "~30 min from the 64th & Ward base",
       "source": "Days.in.denver IG Dec 1 (https://www.instagram.com/p/DgaH9lonFrl/); stanleymarketplace.com; wearefriendsoffriends.com/cookies-and-crafts",
       "note": "$15 per participant, including a small craft and 2 cookies to decorate. Little ones decorate cookies with Santa and Mrs. Claus 12–1, then family photos 1–1:30. The noon session overlaps Felix's nap (he wakes around 2), so the 4–6 PM all-ages session with classic Christmas movies may fit better."
+    },
+    {
+      "id": "rosetta-hall-santa-sundays-2026",
+      "title": "Santa Sundays: free Santa visits at Rosetta Hall (Boulder)",
+      "date": "2026-12-06",
+      "end_date": "2026-12-20",
+      "time": "Sundays Dec 6, 13 & 20: 11:00 AM–2:00 PM",
+      "place": "Rosetta Hall, 1109 Walnut St, Boulder, CO 80302",
+      "lat": 40.016871,
+      "lng": -105.280638,
+      "link": "https://rosettahall.com/inquire-2/",
+      "drive_note": "~33 min from the 64th & Ward base (farther than 30 min; downtown Boulder)",
+      "source": "Colorado Mama Life IG Dec 3 (https://www.instagram.com/p/Dgf717SToma/); rosettahall.com; boulderdowntown.com/go/rosetta-hall",
+      "note": "Free Santa visits (bring your camera) inside the Rosetta Hall food hall. CML: write Santa a letter and stay for lunch. Vendors there include Amalfi, Chiang Mai, and Flatiron. An 11 AM arrival leaves time to get home for Felix's nap. Downtown Boulder also has free St. Nick on the Bricks at the Visitor Information Center, Sat Dec 5 & 12, 11–2 (boulderdowntown.com)."
     }
   ]
 }
