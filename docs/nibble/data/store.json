@@ -15019,6 +15019,101 @@
 },
 "yield": "4"
 },
+"mj-slow-cooker-asian-pork-tenderloin": {
+"account": "kidfriendly.meals",
+"account_name": "Min Kwon · Kidfriendly Meals",
+"account_url": "https://www.mjandhungryman.com/",
+"category": "sweet",
+"color": "#a68b71",
+"creator": "kidfriendly.meals",
+"date": "2026-12-01",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:32+00:00",
+"id": "mj-slow-cooker-asian-pork-tenderloin",
+"ingredients": [
+"2 pork tenderloins (about 1 - 1/4 inch pounds each)",
+"1/3 cup low sodium soy sauce",
+"1/4 cup honey or maple syrup",
+"2 tablespoons rice vinegar",
+"1 tablespoon sesame oil",
+"3 garlic cloves, minced",
+"1 tablespoon freshly grated ginger",
+"1/2 cup low-sodium chicken broth",
+"2 teaspoons cornstarch",
+"Cooked rice, broccoli, thinly sliced green onions, sesame seeds"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 370,
+"notes": [],
+"platform": "web",
+"recipePage": "r/mj-slow-cooker-asian-pork-tenderloin.html",
+"recipeSourceUrl": "https://www.mjandhungryman.com/slow-cooker-asian-pork-tenderloin/",
+"recipe_from": "recipe page",
+"site": "MJ and Hungryman",
+"site_url": "https://www.mjandhungryman.com/",
+"status": "ok",
+"steps": [
+"Prepare the sauce. In the bowl or measuring cup, whisk together the soy sauce, honey or maple syrup, rice vinegar, sesame oil, garlic, ginger, and chicken broth until well combined.",
+"Add the pork. Place the pork tenderloins in the slow cooker, pour the sauce over them, and turn to coat evenly.",
+"Slow cook. Cover and cook on LOW for 6–8 hours or HIGH for 4–5 hours, until the pork is tender enough to shred easily with two forks.",
+"Shred the pork. Carefully transfer the cooked pork to a cutting board or large bowl. Using two forks, shred the meat.",
+"Thicken the sauce. In a small bowl, whisk together the cornstarch and cold water to create a smooth slurry. Stir the mixture into the cooking liquid in the slow cooker. Cover and cook on HIGH for 5 minutes, or until the sauce has thickened slightly.",
+"Return the shredded pork to the slow cooker and gently toss until evenly coated in the sauce. Spoon the pork over warm rice, along with steamed broccoli, edamame, or your favorite vegetables. Drizzle with additional sauce and garnish with sliced green onions and sesame seeds, if desired."
+],
+"summary": "Slow cooker Asian pork tenderloin is coated in a sweet and savory ginger garlic sauce. An easy, flavorful dinner with just 10 minutes of prep!",
+"tags": [
+"dinner",
+"sweet"
+],
+"thumb": "thumbs/mj-slow-cooker-asian-pork-tenderloin.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 370 min total",
+"title": "Slow Cooker Asian Pork Tenderloin",
+"url": "https://www.mjandhungryman.com/slow-cooker-asian-pork-tenderloin/",
+"web": {
+"author": null,
+"cuisine": [
+"Asian"
+],
+"date": "2026-12-01",
+"description": "Slow cooker Asian pork tenderloin is coated in a sweet and savory ginger garlic sauce. An easy, flavorful dinner with just 10 minutes of prep!",
+"image": "https://www.mjandhungryman.com/wp-content/uploads/2026/11/Slow-cooker-Asian-pork-tenderloin-healthy.jpg",
+"ingredients": [
+"2 pork tenderloins (about 1 - 1/4 inch pounds each)",
+"1/3 cup low sodium soy sauce",
+"1/4 cup honey or maple syrup",
+"2 tablespoons rice vinegar",
+"1 tablespoon sesame oil",
+"3 garlic cloves, minced",
+"1 tablespoon freshly grated ginger",
+"1/2 cup low-sodium chicken broth",
+"2 teaspoons cornstarch",
+"Cooked rice, broccoli, thinly sliced green onions, sesame seeds"
+],
+"keywords": [
+"slow cooker Asian pork tenderloin"
+],
+"minutes": 370,
+"name": "Slow Cooker Asian Pork Tenderloin",
+"recipeCategory": [
+"Dinner"
+],
+"steps": [
+"Prepare the sauce. In the bowl or measuring cup, whisk together the soy sauce, honey or maple syrup, rice vinegar, sesame oil, garlic, ginger, and chicken broth until well combined.",
+"Add the pork. Place the pork tenderloins in the slow cooker, pour the sauce over them, and turn to coat evenly.",
+"Slow cook. Cover and cook on LOW for 6–8 hours or HIGH for 4–5 hours, until the pork is tender enough to shred easily with two forks.",
+"Shred the pork. Carefully transfer the cooked pork to a cutting board or large bowl. Using two forks, shred the meat.",
+"Thicken the sauce. In a small bowl, whisk together the cornstarch and cold water to create a smooth slurry. Stir the mixture into the cooking liquid in the slow cooker. Cover and cook on HIGH for 5 minutes, or until the sauce has thickened slightly.",
+"Return the shredded pork to the slow cooker and gently toss until evenly coated in the sauce. Spoon the pork over warm rice, along with steamed broccoli, edamame, or your favorite vegetables. Drizzle with additional sauce and garnish with sliced green onions and sesame seeds, if desired."
+],
+"yield": "8"
+},
+"yield": "8"
+},
 "mj-slow-cooker-bbq-chicken": {
 "account": "kidfriendly.meals",
 "account_name": "Min Kwon · Kidfriendly Meals",
@@ -19349,6 +19444,122 @@
 },
 "yield": "16"
 },
+"pe-christmas-salad": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#79563e",
+"creator": "thepickyeater",
+"date": "2026-12-04",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:41+00:00",
+"id": "pe-christmas-salad",
+"ingredients": [
+"2 cups cubed butternut squash",
+"2 tbsp olive oil",
+"1 tsp cinnamon",
+"1/4 tsp fine sea salt",
+"1/4 tsp ground black pepper",
+"4 cups chopped kale",
+"1 cup Brussels sprouts (shredded)",
+"15 ounces chickpeas (drained and rinsed)",
+"1 cup cooked quinoa",
+"1/4 cup dried cranberries",
+"1/4 cup pomegranate seeds",
+"1/4 cup pecans",
+"2 tbsp pumpkin seeds",
+"1/4 cup olive oil",
+"1/4 cup lemon juice (fresh)",
+"2 tbsp Dijon mustard",
+"1 tsp garlic powder",
+"1/4 tsp salt",
+"1/4 tsp ground black pepper"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 35,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-christmas-salad.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/christmas-salad/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat the oven to 400°F.",
+"Toss the cubed butternut squash in olive oil, salt, pepper, and cinnamon.",
+"Spread in a single layer on a baking sheet lined with parchment paper.",
+"Roast for 20 minutes or until fork tender, flipping halfway.",
+"In a food processor, shred the Brussels sprouts, pulsing until they are finely shredded.",
+"Remove the stems from the kale leaves and roughly chop.",
+"In a large bowl, add the kale, and shredded Brussels sprouts. Pour the dressing over the greens and massage into the leaves to help them become tender and less bitter.",
+"Whisk together the olive oil, Dijon mustard, garlic powder, salt and pepper. Set aside.",
+"Top the greens with chickpeas, cooked quinoa, roasted butternut squash, cranberries, pomegranate seeds, pumpkin seeds, and maple pecans. Toss to combine all the ingredients. Enjoy!"
+],
+"summary": "Salad may not be the first thing you think of during the festive season, but this Christmas salad is full of freshness, familiar ingredients, and merry colors. I bring kale, roasted butternut squash, …",
+"tags": [],
+"thumb": "thumbs/pe-christmas-salad.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 35 min total",
+"title": "Christmas Salad",
+"url": "https://pickyeaterblog.com/christmas-salad/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-04",
+"description": "Salad may not be the first thing you think of during the festive season, but this Christmas salad is full of freshness, familiar ingredients, and merry colors. I bring kale, roasted butternut squash, and juicy pomegranate seeds together and serve it with quinoa, chickpeas, and crunchy pecans. It is ready in just 35 minutes and is a great change from the heavier holiday meals.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/11/christmas-salad-12.jpg",
+"ingredients": [
+"2 cups cubed butternut squash",
+"2 tbsp olive oil",
+"1 tsp cinnamon",
+"1/4 tsp fine sea salt",
+"1/4 tsp ground black pepper",
+"4 cups chopped kale",
+"1 cup Brussels sprouts (shredded)",
+"15 ounces chickpeas (drained and rinsed)",
+"1 cup cooked quinoa",
+"1/4 cup dried cranberries",
+"1/4 cup pomegranate seeds",
+"1/4 cup pecans",
+"2 tbsp pumpkin seeds",
+"1/4 cup olive oil",
+"1/4 cup lemon juice (fresh)",
+"2 tbsp Dijon mustard",
+"1 tsp garlic powder",
+"1/4 tsp salt",
+"1/4 tsp ground black pepper"
+],
+"keywords": [
+"Christmas Salad"
+],
+"minutes": 35,
+"name": "Christmas Salad",
+"recipeCategory": [
+"Salad"
+],
+"steps": [
+"Preheat the oven to 400°F.",
+"Toss the cubed butternut squash in olive oil, salt, pepper, and cinnamon.",
+"Spread in a single layer on a baking sheet lined with parchment paper.",
+"Roast for 20 minutes or until fork tender, flipping halfway.",
+"In a food processor, shred the Brussels sprouts, pulsing until they are finely shredded.",
+"Remove the stems from the kale leaves and roughly chop.",
+"In a large bowl, add the kale, and shredded Brussels sprouts. Pour the dressing over the greens and massage into the leaves to help them become tender and less bitter.",
+"Whisk together the olive oil, Dijon mustard, garlic powder, salt and pepper. Set aside.",
+"Top the greens with chickpeas, cooked quinoa, roasted butternut squash, cranberries, pomegranate seeds, pumpkin seeds, and maple pecans. Toss to combine all the ingredients. Enjoy!"
+],
+"yield": "8"
+},
+"yield": "8"
+},
 "pe-cinnamon-sugar-muffins-filled-with-raspberry-jelly": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -19569,6 +19780,90 @@
 "Adjust the sweetness by adding sugar if needed. If you add sugar make sure to blend for 1-2 minutes to incorporate it into the milkshake.",
 "Adjust the consistency by adding more coconut milk if needed.",
 "Serve immediately. To make it an even more decadent dessert, add a scoop of ice cream on top!"
+],
+"yield": "8"
+},
+"yield": "8"
+},
+"pe-cranberry-mocktail": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#c68a7e",
+"creator": "thepickyeater",
+"date": "2026-12-02",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:42+00:00",
+"id": "pe-cranberry-mocktail",
+"ingredients": [
+"3 cups cranberry pomegranate juice (or 2 cups cranberry and 1 cup of pomegranate juice)",
+"6 cups club soda",
+"1/2 cup lime juice (or the juice of 4 limes)",
+"1/4 cup mint leaves",
+"1/4 cup cranberries (fresh or frozen)",
+"1/4 cup pomegranate seeds (or 1 pomegranate)",
+"1 lime (sliced into wedges)",
+"8 sprigs of mint"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-cranberry-mocktail.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/cranberry-mocktail/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Add cranberry and pomegranate juice to a pitcher. Add club soda. Stir to combine.",
+"Squeeze the juice of three limes. Add the lime juice to the pitcher. Stir to combine.",
+"Add 2-3 cups of ice, fresh cranberries, pomegranate seeds, and mint leaves. Stir to combine.",
+"Fill individual cups with ice. Pour in mocktail. Top with a few fresh cranberries, pomegranate seeds, wedge of lime, and a sprig of mint. Enjoy!"
+],
+"summary": "When I want the ultimate holiday drink, I make this cranberry mocktail with fresh mint. It is bright and bubbly with a festive blend of cranberry pomegranate juice, fresh lime, and mint.",
+"tags": [],
+"thumb": "thumbs/pe-cranberry-mocktail.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Cranberry Mocktail with Fresh Mint",
+"url": "https://pickyeaterblog.com/cranberry-mocktail/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-02",
+"description": "When I want the ultimate holiday drink, I make this cranberry mocktail with fresh mint. It is bright and bubbly with a festive blend of cranberry pomegranate juice, fresh lime, and mint. I mix everything with club soda for a refreshing drink that balances fruity sweetness with a little tartness. It takes just 10 minutes to prepare and is perfect for sharing with guests of all ages.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/cranberry-mocktail-11.jpg",
+"ingredients": [
+"3 cups cranberry pomegranate juice (or 2 cups cranberry and 1 cup of pomegranate juice)",
+"6 cups club soda",
+"1/2 cup lime juice (or the juice of 4 limes)",
+"1/4 cup mint leaves",
+"1/4 cup cranberries (fresh or frozen)",
+"1/4 cup pomegranate seeds (or 1 pomegranate)",
+"1 lime (sliced into wedges)",
+"8 sprigs of mint"
+],
+"keywords": [
+"cranberry mocktail"
+],
+"minutes": 10,
+"name": "Cranberry Mocktail with Fresh Mint",
+"recipeCategory": [
+"Drinks"
+],
+"steps": [
+"Add cranberry and pomegranate juice to a pitcher. Add club soda. Stir to combine.",
+"Squeeze the juice of three limes. Add the lime juice to the pitcher. Stir to combine.",
+"Add 2-3 cups of ice, fresh cranberries, pomegranate seeds, and mint leaves. Stir to combine.",
+"Fill individual cups with ice. Pour in mocktail. Top with a few fresh cranberries, pomegranate seeds, wedge of lime, and a sprig of mint. Enjoy!"
 ],
 "yield": "8"
 },
@@ -23017,6 +23312,115 @@
 },
 "yield": "10"
 },
+"pe-instant-pot-broccoli-cheddar-soup": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#e7d290",
+"creator": "thepickyeater",
+"date": "2025-01-14",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:44+00:00",
+"id": "pe-instant-pot-broccoli-cheddar-soup",
+"ingredients": [
+"2 tsp olive oil",
+"1 cup diced yellow onion",
+"3 garlic cloves (minced)",
+"1 chopped carrot",
+"4 cups broccoli florets (coarsely chopped)",
+"3 cups low sodium vegetable stock",
+"½ tsp salt",
+"¼ tsp ground black pepper",
+"¼ + ⅛ cup half-and-half",
+"4 ounces shredded reduced-fat extra-sharp cheddar cheese (divided)",
+"¼ cup fresh flat-leaf parsley leaves (optional, garnish)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 45,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-instant-pot-broccoli-cheddar-soup.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/instant-pot-broccoli-cheddar-soup/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Set the Instant Pot to the sauté function on medium heat. Add the chopped onions and the minced garlic. Sauté for 3 minutes, or until onions are soft and translucent.",
+"Add the chopped carrots and broccoli florets. Stir to combine. Sauté for 2-3 minutes.",
+"Add the vegetable stock, salt and pepper. Secure the Instant Pot lid. Set valve to sealing. Set the Instant Pot to High for 10 minutes.",
+"Allow to naturally release for 10 minutes. Then turn the valve to vent to release any remaining pressure.",
+"Transfer to a high speed blender. Blend until smooth, or leave a few chunks of broccoli if you like a chunkier texture.",
+"Return the soup to the instant pot and stir in the cream and cheese.",
+"Ladle into serving bowls. Top evenly with 1 tablespoon of cheese per bowl and chopped parsley. Enjoy!"
+],
+"summary": "There’s something truly special about my Instant Pot Broccoli Cheddar Soup recipe. It’s rich, creamy, and packed with cheesy goodness, but light on calories and made with wholesome ingredients.",
+"tags": [
+"veggies"
+],
+"thumb": "thumbs/pe-instant-pot-broccoli-cheddar-soup.webp",
+"thumb_h": 600,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 45 min total",
+"title": "Instant Pot Broccoli Cheddar Soup",
+"url": "https://pickyeaterblog.com/instant-pot-broccoli-cheddar-soup/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2025-01-14",
+"description": "There’s something truly special about my Instant Pot Broccoli Cheddar Soup recipe. It’s rich, creamy, and packed with cheesy goodness, but light on calories and made with wholesome ingredients. Vegetarian, gluten-free, and ready in just 45 minutes, it’s the ultimate comfort food you can feel good about.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2021/10/easy-healthy-instant-pot-broccoli-cheddar-soup-recipe.jpg",
+"ingredients": [
+"2 tsp olive oil",
+"1 cup diced yellow onion",
+"3 garlic cloves (minced)",
+"1 chopped carrot",
+"4 cups broccoli florets (coarsely chopped)",
+"3 cups low sodium vegetable stock",
+"½ tsp salt",
+"¼ tsp ground black pepper",
+"¼ + ⅛ cup half-and-half",
+"4 ounces shredded reduced-fat extra-sharp cheddar cheese (divided)",
+"¼ cup fresh flat-leaf parsley leaves (optional, garnish)"
+],
+"keywords": [
+"broccoli cheddar soup instant pot",
+"broccoli cheese soup instant pot",
+"broccoli soup instant pot",
+"cream of broccoli soup instant pot",
+"easy instant pot broccoli cheddar soup recipe",
+"healthy broccoli cheddar soup",
+"healthy Instant Pot Broccoli Cheddar Soup",
+"instant pot broccoli cheddar soup",
+"instant pot broccoli cheese soup",
+"instant pot cheddar broccoli soup",
+"instant pot panera broccoli cheddar soup"
+],
+"minutes": 45,
+"name": "Instant Pot Broccoli Cheddar Soup",
+"recipeCategory": [
+"Appetizer",
+"Soup"
+],
+"steps": [
+"Set the Instant Pot to the sauté function on medium heat. Add the chopped onions and the minced garlic. Sauté for 3 minutes, or until onions are soft and translucent.",
+"Add the chopped carrots and broccoli florets. Stir to combine. Sauté for 2-3 minutes.",
+"Add the vegetable stock, salt and pepper. Secure the Instant Pot lid. Set valve to sealing. Set the Instant Pot to High for 10 minutes.",
+"Allow to naturally release for 10 minutes. Then turn the valve to vent to release any remaining pressure.",
+"Transfer to a high speed blender. Blend until smooth, or leave a few chunks of broccoli if you like a chunkier texture.",
+"Return the soup to the instant pot and stir in the cream and cheese.",
+"Ladle into serving bowls. Top evenly with 1 tablespoon of cheese per bowl and chopped parsley. Enjoy!"
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-instant-pot-dal": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -24200,6 +24604,96 @@
 },
 "yield": "20"
 },
+"pe-orange-mocktail": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#c0ad9f",
+"creator": "thepickyeater",
+"date": "2026-12-02",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:43+00:00",
+"id": "pe-orange-mocktail",
+"ingredients": [
+"4 cups sparkling water",
+"2 naval oranges (juiced)",
+"4 sprigs rosemary",
+"cranberries (for garnish)",
+"1 tbsp rosemary simple syrup",
+"1 cup water",
+"1 cup granulated sugar",
+"3-4 rosemary sprigs"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-orange-mocktail.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/orange-mocktail/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"In a small saucepan, combine the water, sugar, and rosemary sprigs.",
+"Place the saucepan over medium heat and stir until the sugar has completely dissolved. Bring the mixture to a gentle simmer (do not boil).",
+"Once the sugar has dissolved, reduce the heat to low and let the rosemary steep in the syrup for about 10-15 minutes, depending on how strong you want the flavor.",
+"Remove the saucepan from the heat and allow the syrup to cool slightly. Remove the rosemary sprigs and strain the syrup into a clean, airtight container or jar.",
+"Add a tablespoon of the simple syrup with the juice of two oranges into a cocktail shaker filled with ice. Shake well.",
+"Pour flavored orange juice over ice. Add the sparkling water.",
+"Garnish with rosemary sprigs, and cranberries."
+],
+"summary": "I love serving a festive drink that everyone at the table can enjoy, and this orange mocktail is perfect for holiday gatherings. I use fresh orange juice, sparkling water, and rosemary simple syrup to…",
+"tags": [],
+"thumb": "thumbs/pe-orange-mocktail.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Orange Mocktail: A Holiday Drink",
+"url": "https://pickyeaterblog.com/orange-mocktail/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-02",
+"description": "I love serving a festive drink that everyone at the table can enjoy, and this orange mocktail is perfect for holiday gatherings. I use fresh orange juice, sparkling water, and rosemary simple syrup to create a light citrus drink with a gentle herbal sweetness. It is ready in just 10 minutes and looks stunning when finished with fresh cranberries and rosemary.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/12/orange-mocktail-10.jpg",
+"ingredients": [
+"4 cups sparkling water",
+"2 naval oranges (juiced)",
+"4 sprigs rosemary",
+"cranberries (for garnish)",
+"1 tbsp rosemary simple syrup",
+"1 cup water",
+"1 cup granulated sugar",
+"3-4 rosemary sprigs"
+],
+"keywords": [
+"orange mocktail"
+],
+"minutes": 10,
+"name": "Orange Mocktail: A Holiday Drink",
+"recipeCategory": [
+"Drinks"
+],
+"steps": [
+"In a small saucepan, combine the water, sugar, and rosemary sprigs.",
+"Place the saucepan over medium heat and stir until the sugar has completely dissolved. Bring the mixture to a gentle simmer (do not boil).",
+"Once the sugar has dissolved, reduce the heat to low and let the rosemary steep in the syrup for about 10-15 minutes, depending on how strong you want the flavor.",
+"Remove the saucepan from the heat and allow the syrup to cool slightly. Remove the rosemary sprigs and strain the syrup into a clean, airtight container or jar.",
+"Add a tablespoon of the simple syrup with the juice of two oranges into a cocktail shaker filled with ice. Shake well.",
+"Pour flavored orange juice over ice. Add the sparkling water.",
+"Garnish with rosemary sprigs, and cranberries."
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-oreo-bats-halloween-cookie": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -24963,6 +25457,102 @@
 "yield": "8"
 },
 "yield": "8"
+},
+"pe-pumpkin-spice-oatmeal": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#e0bba0",
+"creator": "thepickyeater",
+"date": "2024-12-10",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:45+00:00",
+"id": "pe-pumpkin-spice-oatmeal",
+"ingredients": [
+"1/2 cup rolled oats",
+"1 cup water",
+"1/2 cup lowfat milk (to make vegan, use unsweetened almond or soy milk)",
+"1/2 cup pureed pumpkin (make sure there is no sugar added)",
+"1/4 tsp honey",
+"1/4 tsp pumpkin pie spice (more to taste)",
+"1 pinch salt",
+"1 pinch cinnamon",
+"1/4 cup fresh or frozen blueberries",
+"1 tbsp crushed walnuts",
+"1/4 of a banana, mashed (optional)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 20,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-pumpkin-spice-oatmeal.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/pumpkin-spice-oatmeal/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Make the rolled oats according to the package: you can either make them in the microwave or on the stove. For the microwave, I combined the water, salt and oats and microwaved on high for 2 minutes (more if the oats need to get fluffier before serving)",
+"Add your blueberries, pumpkin, spices, banana, and walnuts. Stir to combine.",
+"Add the milk and stir to combine. For thinner oats, add more milk!",
+"Drizzle the honey on top. I like to actually eat mine without the honey stirred in, to get more of that delicious honey flavor in each bite. Heat one more time in the microwave to get the oatmeal as warm or hot as you like it (about 30 seconds - 1 minute)."
+],
+"summary": "I love how quick and easy my Pumpkin Spice Oatmeal is to make, it’s packed with cozy seasonal flavors and ready in under 20 minutes. Whether I make it on the stovetop or in the microwave, it’s perfect…",
+"tags": [
+"breakfast"
+],
+"thumb": "thumbs/pe-pumpkin-spice-oatmeal.webp",
+"thumb_h": 532,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 20 min total",
+"title": "Pumpkin Spice Oatmeal",
+"url": "https://pickyeaterblog.com/pumpkin-spice-oatmeal/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2024-12-10",
+"description": "I love how quick and easy my Pumpkin Spice Oatmeal is to make, it’s packed with cozy seasonal flavors and ready in under 20 minutes. Whether I make it on the stovetop or in the microwave, it’s perfect for busy mornings and can easily be made vegan and gluten-free to suit everyone.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2021/08/pumpkin-spice-oatmeal.jpg",
+"ingredients": [
+"1/2 cup rolled oats",
+"1 cup water",
+"1/2 cup lowfat milk (to make vegan, use unsweetened almond or soy milk)",
+"1/2 cup pureed pumpkin (make sure there is no sugar added)",
+"1/4 tsp honey",
+"1/4 tsp pumpkin pie spice (more to taste)",
+"1 pinch salt",
+"1 pinch cinnamon",
+"1/4 cup fresh or frozen blueberries",
+"1 tbsp crushed walnuts",
+"1/4 of a banana, mashed (optional)"
+],
+"keywords": [
+"Cinnamon and Spice Oatmeal",
+"gluten free pumpkin pie oatmeal",
+"healthy oatmeal recipe",
+"pumpkin pie oatmeal",
+"pumpkin spice oatmeal"
+],
+"minutes": 20,
+"name": "Pumpkin Spice Oatmeal",
+"recipeCategory": [
+"Breakfast"
+],
+"steps": [
+"Make the rolled oats according to the package: you can either make them in the microwave or on the stove. For the microwave, I combined the water, salt and oats and microwaved on high for 2 minutes (more if the oats need to get fluffier before serving)",
+"Add your blueberries, pumpkin, spices, banana, and walnuts. Stir to combine.",
+"Add the milk and stir to combine. For thinner oats, add more milk!",
+"Drizzle the honey on top. I like to actually eat mine without the honey stirred in, to get more of that delicious honey flavor in each bite. Heat one more time in the microwave to get the oatmeal as warm or hot as you like it (about 30 seconds - 1 minute)."
+],
+"yield": "1"
+},
+"yield": "1"
 },
 "pe-quick-healthy-indian-mixed-vegetable-sabji": {
 "account": "thepickyeater",
@@ -26097,6 +26687,108 @@
 "yield": "4"
 },
 "yield": "4"
+},
+"pe-sweet-potato-casserole-without-eggs": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#c69380",
+"creator": "thepickyeater",
+"date": "2024-11-25",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:47+00:00",
+"id": "pe-sweet-potato-casserole-without-eggs",
+"ingredients": [
+"3½ lbs sweet potatoes (about 5 medium, peeled and cut into 1-inch chunks)",
+"2 tbsp maple syrup",
+"¼ cup golden raisins",
+"¼ tsp ground nutmeg",
+"⅛ tsp ground ginger",
+"½ tsp salt",
+"1 tsp ground cinnamon (divided)",
+"1 tbsp packed brown sugar",
+"⅓ cup chopped pecans"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 40,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-sweet-potato-casserole-without-eggs.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/sweet-potato-casserole-without-eggs/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Chop potatoes into cubes, cover potatoes with water, and boil in a large pot until soft when pierced with a fork. Drain, and return to the pot.",
+"Preheat oven to 400° F. Spray a baking dish with cooking spray. Mash the sweet potatoes, then add the maple syrup, raisins, nutmeg, ginger, salt, and a 1/2 tsp of cinnamon.",
+"Whip with an electric mixer or an immersion blender until smooth (if you don't have one, you can do this step by hand—it'll just take a little muscle!).",
+"Mix the brown sugar, pecans, and remaining 1/2 tsp cinnamon in a bowl.",
+"Spread the sweet potato mixture in the prepared baking dish. Sprinkle pecan mixture over the potatoes. Bake until hot and beginning to brown around the edges, about 15-20 minutes."
+],
+"summary": "When the holidays roll around, I’m all about dishes that bring everyone together. My Sweet Potato Casserole Without Eggs is creamy, perfectly spiced, and topped with a crunchy nutty layer, pure comfor…",
+"tags": [
+"sweet"
+],
+"thumb": "thumbs/pe-sweet-potato-casserole-without-eggs.webp",
+"thumb_h": 600,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 40 min total",
+"title": "Sweet Potato Casserole Without Eggs",
+"url": "https://pickyeaterblog.com/sweet-potato-casserole-without-eggs/",
+"web": {
+"author": null,
+"cuisine": [
+"American",
+"Vegan"
+],
+"date": "2024-11-25",
+"description": "When the holidays roll around, I’m all about dishes that bring everyone together. My Sweet Potato Casserole Without Eggs is creamy, perfectly spiced, and topped with a crunchy nutty layer, pure comfort in every bite. It’s easy to make and ready in under an hour, making it a holiday lifesaver.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2021/10/classic-easy-vegan-sweet-potato-casserole-recipe.jpg",
+"ingredients": [
+"3½ lbs sweet potatoes (about 5 medium, peeled and cut into 1-inch chunks)",
+"2 tbsp maple syrup",
+"¼ cup golden raisins",
+"¼ tsp ground nutmeg",
+"⅛ tsp ground ginger",
+"½ tsp salt",
+"1 tsp ground cinnamon (divided)",
+"1 tbsp packed brown sugar",
+"⅓ cup chopped pecans"
+],
+"keywords": [
+"best vegan sweet potato casserole",
+"dairy free sweet potato casserole",
+"easy vegan sweet potato casserole",
+"eggless sweet potato casserole",
+"healthy sweet potato casserole",
+"healthy sweet potato casserole recipe",
+"healthy vegan sweet potato casserole",
+"non dairy sweet potato casserole",
+"plant based sweet potato casserole",
+"sweet potato casserole with no eggs",
+"sweet potato casserole without eggs",
+"Thanksgiving sweet potato casserole"
+],
+"minutes": 40,
+"name": "Sweet Potato Casserole Without Eggs",
+"recipeCategory": [
+"Side Dish"
+],
+"steps": [
+"Chop potatoes into cubes, cover potatoes with water, and boil in a large pot until soft when pierced with a fork. Drain, and return to the pot.",
+"Preheat oven to 400° F. Spray a baking dish with cooking spray. Mash the sweet potatoes, then add the maple syrup, raisins, nutmeg, ginger, salt, and a 1/2 tsp of cinnamon.",
+"Whip with an electric mixer or an immersion blender until smooth (if you don't have one, you can do this step by hand—it'll just take a little muscle!).",
+"Mix the brown sugar, pecans, and remaining 1/2 tsp cinnamon in a bowl.",
+"Spread the sweet potato mixture in the prepared baking dish. Sprinkle pecan mixture over the potatoes. Bake until hot and beginning to brown around the edges, about 15-20 minutes."
+],
+"yield": "12"
+},
+"yield": "12"
 },
 "pe-sweet-potato-tacos-with-a-spicy-yogurt-sauce": {
 "account": "thepickyeater",
@@ -27297,6 +27989,103 @@
 "Pour into a square baking dish and cover with the topping mix.",
 "Bake for 15-20 minutes, until the sauce is bubbling and the topping is slightly browning.",
 "Serve!"
+],
+"yield": "8"
+},
+"yield": "8"
+},
+"pe-vegan-buttermilk-biscuits": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#bdaa7e",
+"creator": "thepickyeater",
+"date": "2026-12-05",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:38+00:00",
+"id": "pe-vegan-buttermilk-biscuits",
+"ingredients": [
+"1 1/2 cups all-purpose flour",
+"3 tbsp organic cane sugar",
+"2 1/2 tsp baking powder",
+"1/4 tsp kosher salt",
+"6 tbsp vegan butter (cold cut into cubes)",
+"2/3 cup unsweetened soy milk",
+"1 tbsp apple cider vinegar (or lemon juice)"
+],
+"kind": "creator",
+"mealPrep": true,
+"mealPrep_basis": [
+"batch"
+],
+"minutes": 25,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-buttermilk-biscuits.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-buttermilk-biscuits/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat the oven to 500° Fahrenheit and line a baking sheet with parchment paper.",
+"Whisk together the soy milk and apple cider vinegar. Set the milk aside for 10 minutes to allow time to curdle and become buttermilk.",
+"Sift together the flour, baking powder, cane sugar, and salt into a large mixing bowl.",
+"Using a pastry cutter, cut the cold cubed butter into the flour until it resembles a crumbly mixture.",
+"Make a well in the center of the flour mixture. Pour the vegan buttermilk into the center. Fold the milk into the flour until it is just combined. Don't overmix!",
+"Lightly flour your counter or work surface. Remove the dough from the bowl and place onto the floured workstation. Lightly flour the top of the dough and your hands. Gently flatten the dough until it's about 10 inches wide and 3/4 of an inch thick.",
+"Using a 2 1/2-inch biscuit cutter, cut circles of the dough moving straight up and down. Do not twist!",
+"Place the biscuits on a baking sheet lined with parchment paper. If you have extra dough, carefully flatten it out, and cut out additional circles, until most of the dough has been used.",
+"Bake for 8-10 minutes at 500° F or until lightly browned on top. Serve warm!"
+],
+"summary": "There is nothing better than these vegan buttermilk biscuits fresh from the oven. They are packed with flaky layers thanks to vegan butter, soy milk, and lemon juice.",
+"tags": [
+"breakfast",
+"dinner"
+],
+"thumb": "thumbs/pe-vegan-buttermilk-biscuits.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 25 min total",
+"title": "Vegan Buttermilk Biscuits",
+"url": "https://pickyeaterblog.com/vegan-buttermilk-biscuits/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-05",
+"description": "There is nothing better than these vegan buttermilk biscuits fresh from the oven. They are packed with flaky layers thanks to vegan butter, soy milk, and lemon juice. It only takes me 25 minutes to bake a batch that is light, buttery, and perfect for breakfast or dinner.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/vegan-buttermilk-biscuits-FI.jpg",
+"ingredients": [
+"1 1/2 cups all-purpose flour",
+"3 tbsp organic cane sugar",
+"2 1/2 tsp baking powder",
+"1/4 tsp kosher salt",
+"6 tbsp vegan butter (cold cut into cubes)",
+"2/3 cup unsweetened soy milk",
+"1 tbsp apple cider vinegar (or lemon juice)"
+],
+"keywords": [
+"vegan buttermilk biscuits"
+],
+"minutes": 25,
+"name": "Vegan Buttermilk Biscuits",
+"recipeCategory": [
+"Bread"
+],
+"steps": [
+"Preheat the oven to 500° Fahrenheit and line a baking sheet with parchment paper.",
+"Whisk together the soy milk and apple cider vinegar. Set the milk aside for 10 minutes to allow time to curdle and become buttermilk.",
+"Sift together the flour, baking powder, cane sugar, and salt into a large mixing bowl.",
+"Using a pastry cutter, cut the cold cubed butter into the flour until it resembles a crumbly mixture.",
+"Make a well in the center of the flour mixture. Pour the vegan buttermilk into the center. Fold the milk into the flour until it is just combined. Don't overmix!",
+"Lightly flour your counter or work surface. Remove the dough from the bowl and place onto the floured workstation. Lightly flour the top of the dough and your hands. Gently flatten the dough until it's about 10 inches wide and 3/4 of an inch thick.",
+"Using a 2 1/2-inch biscuit cutter, cut circles of the dough moving straight up and down. Do not twist!",
+"Place the biscuits on a baking sheet lined with parchment paper. If you have extra dough, carefully flatten it out, and cut out additional circles, until most of the dough has been used.",
+"Bake for 8-10 minutes at 500° F or until lightly browned on top. Serve warm!"
 ],
 "yield": "8"
 },
@@ -29668,6 +30457,226 @@
 },
 "yield": "6"
 },
+"pe-vegan-melted-snowman-truffles": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#bdb1a9",
+"creator": "thepickyeater",
+"date": "2026-12-01",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:37+00:00",
+"id": "pe-vegan-melted-snowman-truffles",
+"ingredients": [
+"1 cup almond flour (blanched)",
+"1/3 cup almond butter (unsalted)",
+"1 cup unsweetened shredded coconut",
+"2 tbsp maple syrup",
+"1 tsp vanilla extract",
+"vegan baking white chocolate",
+"vegan buttercream (colored black)",
+"carrot sprinkles",
+"mini Oreos",
+"mini candy Santa hats",
+"coated chocolate candies"
+],
+"kind": "creator",
+"mealPrep": true,
+"mealPrep_basis": [
+"batch"
+],
+"minutes": 20,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-melted-snowman-truffles.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-melted-snowman-truffles/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Combine the almond flour, coconut shreds, almond butter, maple syrup, and vanilla extract in a food processor. Process until thoroughly combined and the ingredients form a ball. The dough will be crumbly but stick together when rolled into a ball.",
+"Scoop one tablespoon of dough using a small cookie scoop. Roll into 12-14 balls.",
+"Add the vegan white chocolate to a microwave-safe mixing bowl and microwave in 30-second increments, stirring between intervals until the chocolate is melted.",
+"Dip the balls into the melted chocolate, rolling them around to cover them entirely. Place extra melted choclate around the bottom of the ball to resemble melted snow.",
+"Add your choice of hats-Mini Oreos, mini candy Santa hats, or candy-coated chocolates. Place on the truffle before the chocolate has set so that it will stick. Use an orange sprinkle and place it in the center of the snowman’s face for the nose.",
+"Using a small piping tip, pipe the eyes and mouth.",
+"Allow to set for 10-20 minutes. Enjoy!"
+],
+"summary": "Holiday desserts get extra cheerful with these melted snowman truffles made with almond flour, shredded coconut, and vegan white chocolate. I can whip up a batch in just 20 minutes, making them perfec…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-melted-snowman-truffles.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 20 min total",
+"title": "Vegan Melted Snowman Truffles",
+"url": "https://pickyeaterblog.com/vegan-melted-snowman-truffles/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-01",
+"description": "Holiday desserts get extra cheerful with these melted snowman truffles made with almond flour, shredded coconut, and vegan white chocolate. I can whip up a batch in just 20 minutes, making them perfect for parties, quick treats, thoughtful gifts, and festive platters. Each bite is sweet and creamy with a fun appearance.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/12/snowman-truffles-9.jpg",
+"ingredients": [
+"1 cup almond flour (blanched)",
+"1/3 cup almond butter (unsalted)",
+"1 cup unsweetened shredded coconut",
+"2 tbsp maple syrup",
+"1 tsp vanilla extract",
+"vegan baking white chocolate",
+"vegan buttercream (colored black)",
+"carrot sprinkles",
+"mini Oreos",
+"mini candy Santa hats",
+"coated chocolate candies"
+],
+"keywords": [
+"melted snowman truffles",
+"snowman truffles"
+],
+"minutes": 20,
+"name": "Vegan Melted Snowman Truffles",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Combine the almond flour, coconut shreds, almond butter, maple syrup, and vanilla extract in a food processor. Process until thoroughly combined and the ingredients form a ball. The dough will be crumbly but stick together when rolled into a ball.",
+"Scoop one tablespoon of dough using a small cookie scoop. Roll into 12-14 balls.",
+"Add the vegan white chocolate to a microwave-safe mixing bowl and microwave in 30-second increments, stirring between intervals until the chocolate is melted.",
+"Dip the balls into the melted chocolate, rolling them around to cover them entirely. Place extra melted choclate around the bottom of the ball to resemble melted snow.",
+"Add your choice of hats-Mini Oreos, mini candy Santa hats, or candy-coated chocolates. Place on the truffle before the chocolate has set so that it will stick. Use an orange sprinkle and place it in the center of the snowman’s face for the nose.",
+"Using a small piping tip, pipe the eyes and mouth.",
+"Allow to set for 10-20 minutes. Enjoy!"
+],
+"yield": "14"
+},
+"yield": "14"
+},
+"pe-vegan-mushroom-pasta": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "pasta",
+"color": "#d2bb92",
+"creator": "thepickyeater",
+"date": "2024-12-27",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:48+00:00",
+"id": "pe-vegan-mushroom-pasta",
+"ingredients": [
+"1 tbsp olive oil",
+"2 tbsp vegan butter",
+"½ yellow onion (diced)",
+"3 cloves garlic (crushed)",
+"7 oz mushrooms (sliced)",
+"2½ tbsp all-purpose flour (or gluten free flour)",
+"1½ cups unsweetened soy milk",
+"½ cup vegan parmesan cheese (grated)",
+"4 cups cooked pasta of choice (gluten free if preferred)",
+"Salt and pepper (to taste)",
+"Fresh parsley (for a garnish)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 28,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-mushroom-pasta.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-mushroom-pasta/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Prepare pasta according to package directions.",
+"Melt the olive oil and vegan butter in a large skillet, add the onion and sauté until translucent.",
+"Add the garlic and mushrooms, continue to sauté until the mushrooms are cooked through.",
+"Stir through the flour, reduce heat and cook for 2 minutes, continuing to stir.",
+"Pour half of the soy milk in, stirring continuously to incorporate well.",
+"Add remaining soy milk, increase heat and stir to combine.",
+"Bring to a boil, reduce heat and continue to stir until the sauce thickens.",
+"Mix through the vegan parmesan cheese reserving ¼ to sprinkle on top when serving.",
+"Season with salt and pepper to taste.",
+"Add the cooked pasta to the sauce and stir though.",
+"Serve immediately, topped with grated vegan cheese and chopped parsley."
+],
+"summary": "My Vegan Mushroom Pasta recipe is the perfect balance of healthy and comforting. It’s creamy, hearty, and irresistibly satisfying, with a rich, velvety sauce and tender mushrooms that feel indulgent y…",
+"tags": [
+"pasta & noodles"
+],
+"thumb": "thumbs/pe-vegan-mushroom-pasta.webp",
+"thumb_h": 600,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 28 min total",
+"title": "Vegan Mushroom Pasta",
+"url": "https://pickyeaterblog.com/vegan-mushroom-pasta/",
+"web": {
+"author": null,
+"cuisine": [
+"American",
+"Vegan"
+],
+"date": "2024-12-27",
+"description": "My Vegan Mushroom Pasta recipe is the perfect balance of healthy and comforting. It’s creamy, hearty, and irresistibly satisfying, with a rich, velvety sauce and tender mushrooms that feel indulgent yet wholesome. Ready in just 30 minutes, it’s the perfect dish to share with loved ones or enjoy as a cozy meal for yourself.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2022/11/vegan-mushroom-pasta.jpg",
+"ingredients": [
+"1 tbsp olive oil",
+"2 tbsp vegan butter",
+"½ yellow onion (diced)",
+"3 cloves garlic (crushed)",
+"7 oz mushrooms (sliced)",
+"2½ tbsp all-purpose flour (or gluten free flour)",
+"1½ cups unsweetened soy milk",
+"½ cup vegan parmesan cheese (grated)",
+"4 cups cooked pasta of choice (gluten free if preferred)",
+"Salt and pepper (to taste)",
+"Fresh parsley (for a garnish)"
+],
+"keywords": [
+"creamy mushroom pasta vegan",
+"creamy mushroom vegan pasta",
+"dairy free mushroom pasta",
+"mushroom pasta recipe",
+"mushroom pasta sauce recipe",
+"mushroom sauce for pasta",
+"vegan creamy mushroom pasta",
+"vegan mushroom creamy pasta",
+"vegan mushroom pasta",
+"vegan mushroom pasta recipe",
+"vegan mushroom stroganoff",
+"vegan mushroom stroganoff recipe"
+],
+"minutes": 28,
+"name": "Vegan Mushroom Pasta",
+"recipeCategory": [
+"Main Course"
+],
+"steps": [
+"Prepare pasta according to package directions.",
+"Melt the olive oil and vegan butter in a large skillet, add the onion and sauté until translucent.",
+"Add the garlic and mushrooms, continue to sauté until the mushrooms are cooked through.",
+"Stir through the flour, reduce heat and cook for 2 minutes, continuing to stir.",
+"Pour half of the soy milk in, stirring continuously to incorporate well.",
+"Add remaining soy milk, increase heat and stir to combine.",
+"Bring to a boil, reduce heat and continue to stir until the sauce thickens.",
+"Mix through the vegan parmesan cheese reserving ¼ to sprinkle on top when serving.",
+"Season with salt and pepper to taste.",
+"Add the cooked pasta to the sauce and stir though.",
+"Serve immediately, topped with grated vegan cheese and chopped parsley."
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-vegan-orzo-salad": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -30006,6 +31015,115 @@
 "Add the pecan halves around the edge of the pie for decoration (optional).",
 "Bake for 30-35 minutes or until the crust is golden brown and the filling is bubbling. After about 15 minutes cover the edges of the pie crust with aluminum foil to avoid the edges from burning.",
 "Remove from the oven and allow to cool at room temperature for 1 hour. Then transfer to the refrigerator to chill for 2-3 hours before slicing and serving."
+],
+"yield": "8"
+},
+"yield": "8"
+},
+"pe-vegan-peppermint-bark": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#ba8678",
+"creator": "thepickyeater",
+"date": "2026-12-01",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:36+00:00",
+"id": "pe-vegan-peppermint-bark",
+"ingredients": [
+"1 cup vegan chocolate chips",
+"1/2 tsp peppermint extract",
+"1 cup vegan white chocolate chips",
+"2 candy canes (crushed)",
+"1/2 cup refined coconut oil",
+"1/2 cup cacao powder",
+"3 tbsp maple syrup"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 65,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-peppermint-bark.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-peppermint-bark/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Line a baking sheet with parchment paper",
+"In a medium glass mixing bowl add the dark chocolate chips. Microwave on high for 30 second increments, stirring with a spatula in between each increment until the chocolate is melted.",
+"Add the peppermint extract to the melted dark chocolate.",
+"Pour the melted chocolate onto the prepared baking sheet. Using a spatula to evenly spread the chocolate. Place the tray in the refrigerator to chill for 10 minutes or until firm to the touch.",
+"Crush two candy canes by placing them in a large ziplock bag, and using a mallet or heavy spoon to break them into pieces.",
+"While the dark chocolate layer is chilling, melt the vegan white chocolate chips in a medium size glass mixing bowl. Microwave on high in 30 second increments until the chocolate is melted, stirring with a spatula between each increment.",
+"Reserve 1 tablespoon of the crushed candy canes. Pour the rest into the melted white chocolate.",
+"Remove the dark chocolate layer from the fridge. Make sure it is firm and solid. Pour the melted white chocolate over the top of the dark chocolate. Smooth over in an even layer with the spatula.",
+"Add the remaining 1 tablespoon of crushed candy cane to the top of the white chocolate layer. Chill for an additional 10 minutes.",
+"Once the layers are solid and firm, break apart the large chocolate bar into small pieces using your hands.",
+"Warm coconut oil over medium heat until it melts.",
+"Add the cacao powder and maple syrup. Heat on low and stirring continuously until combined, about 2 minutes. Remove from the heat. Stir in the peppermint extract.",
+"Pour the melted chocolate into a 9 inch rectangular glass baking dish lined with parchment paper.",
+"Top with the crushed candy canes. Refrigerate for 1 hour.",
+"Remove the peppermint bark from the glass container running a knife along the edge, and using a spatula break it free from the bottom of the container. If you have trouble removing it from the glass container, microwave for 10 seconds to loosen it slightly.",
+"Break into bite sized pieces with your hands."
+],
+"summary": "Vegan dark chocolate, creamy white chocolate, and crushed candy canes make this vegan peppermint bark one of my favorite holiday treats to set out when the Christmas baking begins. The peppermint flav…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-peppermint-bark.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 65 min total",
+"title": "Vegan Peppermint Bark Recipe",
+"url": "https://pickyeaterblog.com/vegan-peppermint-bark/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-01",
+"description": "Vegan dark chocolate, creamy white chocolate, and crushed candy canes make this vegan peppermint bark one of my favorite holiday treats to set out when the Christmas baking begins. The peppermint flavor runs through both chocolate layers, while the candy cane pieces add little pops of crunch.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/12/vegan-peppermint-bark-2-2.jpg",
+"ingredients": [
+"1 cup vegan chocolate chips",
+"1/2 tsp peppermint extract",
+"1 cup vegan white chocolate chips",
+"2 candy canes (crushed)",
+"1/2 cup refined coconut oil",
+"1/2 cup cacao powder",
+"3 tbsp maple syrup"
+],
+"keywords": [
+"vegan peppermint bark"
+],
+"minutes": 65,
+"name": "Vegan Peppermint Bark Recipe",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Line a baking sheet with parchment paper",
+"In a medium glass mixing bowl add the dark chocolate chips. Microwave on high for 30 second increments, stirring with a spatula in between each increment until the chocolate is melted.",
+"Add the peppermint extract to the melted dark chocolate.",
+"Pour the melted chocolate onto the prepared baking sheet. Using a spatula to evenly spread the chocolate. Place the tray in the refrigerator to chill for 10 minutes or until firm to the touch.",
+"Crush two candy canes by placing them in a large ziplock bag, and using a mallet or heavy spoon to break them into pieces.",
+"While the dark chocolate layer is chilling, melt the vegan white chocolate chips in a medium size glass mixing bowl. Microwave on high in 30 second increments until the chocolate is melted, stirring with a spatula between each increment.",
+"Reserve 1 tablespoon of the crushed candy canes. Pour the rest into the melted white chocolate.",
+"Remove the dark chocolate layer from the fridge. Make sure it is firm and solid. Pour the melted white chocolate over the top of the dark chocolate. Smooth over in an even layer with the spatula.",
+"Add the remaining 1 tablespoon of crushed candy cane to the top of the white chocolate layer. Chill for an additional 10 minutes.",
+"Once the layers are solid and firm, break apart the large chocolate bar into small pieces using your hands.",
+"Warm coconut oil over medium heat until it melts.",
+"Add the cacao powder and maple syrup. Heat on low and stirring continuously until combined, about 2 minutes. Remove from the heat. Stir in the peppermint extract.",
+"Pour the melted chocolate into a 9 inch rectangular glass baking dish lined with parchment paper.",
+"Top with the crushed candy canes. Refrigerate for 1 hour.",
+"Remove the peppermint bark from the glass container running a knife along the edge, and using a spatula break it free from the bottom of the container. If you have trouble removing it from the glass container, microwave for 10 seconds to loosen it slightly.",
+"Break into bite sized pieces with your hands."
 ],
 "yield": "8"
 },
@@ -31290,6 +32408,99 @@
 "yield": "9"
 },
 "yield": "9"
+},
+"pe-vegan-pumpkin-pudding": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#7c6e56",
+"creator": "thepickyeater",
+"date": "2026-12-05",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-05T15:51:39+00:00",
+"id": "pe-vegan-pumpkin-pudding",
+"ingredients": [
+"1/2 cup brown sugar",
+"3 tbsp cornstarch",
+"1 1/2 cups dairy-free milk",
+"1 1/2 cups pumpkin puree",
+"1 1/4 tsp pumpkin pie spice (see notes for substitute)",
+"1 tsp vanilla extract",
+"coconut whipped cream",
+"cinnamon"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 130,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-pumpkin-pudding.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-pumpkin-pudding/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"In a medium saucepan, whisk together the brown sugar and the cornstarch. You may need to use the back of a spoon to break up any clumps.",
+"Slowly whisk in the dairy-free milk until the sugar and the cornstarch have dissolved.",
+"Add the pumpkin puree, whisking until combined.",
+"Transfer the saucepan to the stovetop, and heat over medium-high whisking continuously until the liquid thickens (5-7 minutes). The pudding is done when it coats a spoon.",
+"Remove from the heat. Add the pumpkin pie spice and vanilla extract. Whisk together until combined.",
+"Spoon the pudding into 4 small ramekins or jars. Cover with plastic wrap and chill in the refrigerator to cool for 1-2 hours.",
+"Top with your favorite vegan whipped cream, and dust with ground cinnamon."
+],
+"summary": "I make this vegan pumpkin pudding whenever I want all the warm and familiar pumpkin pie flavors in a quick dessert with significantly less hands-on time. I use pumpkin puree, brown sugar, and pumpkin …",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-pumpkin-pudding.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 130 min total",
+"title": "Vegan Pumpkin Pudding",
+"url": "https://pickyeaterblog.com/vegan-pumpkin-pudding/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-05",
+"description": "I make this vegan pumpkin pudding whenever I want all the warm and familiar pumpkin pie flavors in a quick dessert with significantly less hands-on time. I use pumpkin puree, brown sugar, and pumpkin pie spice to create a creamy custard that tastes like Thanksgiving in every spoonful.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2022/10/vegan-pumpkin-pudding-1.jpg",
+"ingredients": [
+"1/2 cup brown sugar",
+"3 tbsp cornstarch",
+"1 1/2 cups dairy-free milk",
+"1 1/2 cups pumpkin puree",
+"1 1/4 tsp pumpkin pie spice (see notes for substitute)",
+"1 tsp vanilla extract",
+"coconut whipped cream",
+"cinnamon"
+],
+"keywords": [
+"vegan pumpkin pudding"
+],
+"minutes": 130,
+"name": "Vegan Pumpkin Pudding",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"In a medium saucepan, whisk together the brown sugar and the cornstarch. You may need to use the back of a spoon to break up any clumps.",
+"Slowly whisk in the dairy-free milk until the sugar and the cornstarch have dissolved.",
+"Add the pumpkin puree, whisking until combined.",
+"Transfer the saucepan to the stovetop, and heat over medium-high whisking continuously until the liquid thickens (5-7 minutes). The pudding is done when it coats a spoon.",
+"Remove from the heat. Add the pumpkin pie spice and vanilla extract. Whisk together until combined.",
+"Spoon the pudding into 4 small ramekins or jars. Cover with plastic wrap and chill in the refrigerator to cool for 1-2 hours.",
+"Top with your favorite vegan whipped cream, and dust with ground cinnamon."
+],
+"yield": "4"
+},
+"yield": "4"
 },
 "pe-vegan-pumpkin-risotto": {
 "account": "thepickyeater",
@@ -48448,6 +49659,18 @@
 "time_basis": "quick",
 "title": "Easy quick meal for broccoli lovers",
 "url": "https://www.tiktok.com/@soniamazri/video/7436562922673016110",
+"video": {
+"checked_at": "2026-12-05T15:55:25+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7436916242893557038": {
@@ -48455,37 +49678,68 @@
 "account_name": "Sonia | Baby Meal Plan",
 "account_url": "https://www.tiktok.com/@soniamazri",
 "caption": "In love with this easy brownie cake recipe 👌 #easyrecipe #brownie #fastrecipe ",
-"category": "sweet",
+"category": "finger",
 "color": "#7d645d",
 "creator": "soniamazri_",
 "date": "2024-11-13",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:23:58+00:00",
 "id": "tt-7436916242893557038",
-"ingredients": [],
+"ingredients": [
+"3 eggs",
+"cocoa",
+"chocolate"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
-"minutes": null,
+"minutes": 20,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7436916242893557038.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"If you have pancake mix, you have to try this delicious brownie.",
+"All you need is 3 eggs, half cup vegetable oil, 3rd cup sugar, blend all together then add 2 3rd cup pancake mix, 4th cup cocoa powder and 2 3rd cup chocolate chip.",
+"Mix all together then bake at 350 degrees Fahrenheit for 15-20 minutes."
+],
 "summary": "",
 "tags": [
-"sweet"
+"sweet",
+"finger food",
+"veggies"
 ],
 "thumb": "thumbs/tt-7436916242893557038.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "quick",
+"time_basis": "says 20 min",
 "title": "In love with this easy brownie cake recipe",
 "url": "https://www.tiktok.com/@soniamazri/video/7436916242893557038",
+"video": {
+"checked_at": "2026-12-05T15:55:30+00:00",
+"ingredients": [
+"3 eggs",
+"cocoa",
+"chocolate"
+],
+"kind": "video",
+"narration": "If you have pancake mix, you have to try this delicious brownie. All you need is 3 eggs, half cup vegetable oil, 3rd cup sugar, blend all together then add 2 3rd cup pancake mix, 4th cup cocoa powder and 2 3rd cup chocolate chip. Mix all together then bake at 350 degrees Fahrenheit for 15-20 minutes.",
+"onscreen": [],
+"steps": [
+"If you have pancake mix, you have to try this delicious brownie.",
+"All you need is 3 eggs, half cup vegetable oil, 3rd cup sugar, blend all together then add 2 3rd cup pancake mix, 4th cup cocoa powder and 2 3rd cup chocolate chip.",
+"Mix all together then bake at 350 degrees Fahrenheit for 15-20 minutes."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7437181306405915950": {
@@ -48571,14 +49825,18 @@
 "account_name": "mini.tiger.zen",
 "account_url": "https://www.tiktok.com/@mini.tiger.zen",
 "caption": "Made this dinner in 5 min! ✌🏼 I love adding Super Seeds Trio (365 by @Whole Foods Market ) to anything and everything these days – it’s a mix of black chia seeds, flaxseeds, and hemp seeds, which are great source of omega-3, magnesium, and fiber.  The oven in the video is actually an airfryer from @From Our Place – it can be used to air fry, bake, roast, toast and reheat. With Black Friday Sale, its now at $149, comment for the link to access this sale, or you can access this sale via link on my bio!  #Ourplace #Blw #toddlermeals #toddlerdinner #nycmom #toddlerfood #toddlersnacks #해외육아 #뉴욕맘 #미국육아 #미국맘  Easy toddler meals idea Baby led weaning recipes Easy dinner recipe",
-"category": "meal",
+"category": "pasta",
 "color": "#8a7160",
 "creator": "mini.tiger.zen",
 "date": "2024-11-21",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:24:29+00:00",
 "id": "tt-7439726230665989419",
-"ingredients": [],
+"ingredients": [
+"pasta",
+"bread",
+"cheese"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -48588,12 +49846,13 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "I love adding Super Seeds Trio (365 by @Whole Foods Market ) to anything and everything these days – it’s a mix of black chia seeds, flaxseeds, and hemp seeds, which are great source of omega-3, magnesium, and fiber. The…",
 "tags": [
-"dinner"
+"dinner",
+"pasta & noodles"
 ],
 "thumb": "thumbs/tt-7439726230665989419.webp",
 "thumb_h": 711,
@@ -48602,6 +49861,22 @@
 "time_basis": "says 5 min",
 "title": "Made this dinner in 5 min",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7439726230665989419",
+"video": {
+"checked_at": "2026-12-05T15:55:08+00:00",
+"ingredients": [
+"pasta",
+"bread",
+"cheese"
+],
+"kind": "video-partial",
+"narration": "I'm a full-time working mom working from home and some days I just lose track of time and on those days dinner for my toddler looks like this Through some broccolis and leftover pasta sauce on a bread with cheese and toasted for three minutes I like to sprinkle super seeds, teriyo and everything just an easy way to add omega-3 and with that dinner is served",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7440150044634008878": {
@@ -48609,7 +49884,7 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "Homemade lunchables! 🍱 Want more simple and healthy meal ideas for your kids? Follow for easy recipes and tips! #veganfoodie #proteinforkids #glutenfreebaking #nutritionmyths #healthykids #nutritionbenefits #healthyhabitsforkids #healthyrecipes #veganbaking #glutenfreeliving #familymeals #lunchboxideasforkids #kidfriendlymeals #nutritionhacks #nutritionist #plantbaseddiet #wellnessforkids #nutritiontips",
-"category": "meal",
+"category": "sweet",
 "color": "#8b7b70",
 "creator": "thepickyeater",
 "date": "2024-11-22",
@@ -48637,14 +49912,29 @@
 "steps": [],
 "strict_food": true,
 "summary": "Homemade lunchables! Want more simple and healthy meal ideas for your kids?",
-"tags": [],
+"tags": [
+"lunch",
+"sweet"
+],
 "thumb": "thumbs/tt-7440150044634008878.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "quick",
+"time_basis": "quick",
 "title": "Want more simple and healthy meal ideas for your kids?",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7440150044634008878",
+"video": {
+"checked_at": "2026-12-05T15:55:04+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "The adult Lunchable has been my go-to lunch for the past five years. As a dietitian, I get asked about easy and quick lunches for busy professionals, so let's break it down. First, start with a protein like store-bought chicken salad, crackers for a fun crunch, healthy fat-like cashews, two servings of any vegetables, a fruit for added fiber and vitamins, and a sweet treat like chocolate. I'm a board certified health coach and I can say that this is actually a great option for lunch. It's super well balanced. It's got protein, healthy fats, fruits and vegetables, overall a really great meal. Want more simple and healthy meal ideas for your kids? Follow for more easy recipes and tips.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7441263237930306858": {
@@ -48705,10 +49995,14 @@
 "color": "#8e7869",
 "creator": "thepickyeater",
 "date": "2024-11-26",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:21:05+00:00",
 "id": "tt-7441634303496195374",
-"ingredients": [],
+"ingredients": [
+"kale",
+"spinach",
+"carrots"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -48717,13 +50011,19 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7441634303496195374.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"They also include leafy greens such as kale or spinach and a mix of a variety of vegetables including carrots, celery, onions, and more."
+],
 "strict_food": true,
 "summary": "",
-"tags": [],
+"tags": [
+"lunch",
+"veggies"
+],
 "thumb": "thumbs/tt-7441634303496195374.webp",
 "thumb_h": 711,
 "thumb_w": 400,
@@ -48731,6 +50031,24 @@
 "time_basis": "",
 "title": "Longevity Soup",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7441634303496195374",
+"video": {
+"checked_at": "2026-12-05T15:54:50+00:00",
+"ingredients": [
+"kale",
+"spinach",
+"carrots"
+],
+"kind": "video",
+"narration": "Did you know that the longest living family ate a specific soup every day for lunch? This family is from what's called the Blue Zone, a region known for their high life expectancy and healthy lifestyle. The Blue Zone eats mostly plant-based. That's why their go-to soup includes beans like cannellini beans or chickpeas. They also include leafy greens such as kale or spinach and a mix of a variety of vegetables including carrots, celery, onions, and more. They finish it off with fresh herbs like parsley and garlic for flavor and then a drizzle of olive oil for healthy fats. This soup isn't just healthy, it's super easy to make. The best part, it's proof that you don't need anything fancy to live a long and healthy life. Just wholesome natural food. If you're looking to transition to a balanced plant-based diet for your family, follow me for more nutrition tips on how to help you reach your goals.",
+"onscreen": [],
+"steps": [
+"They also include leafy greens such as kale or spinach and a mix of a variety of vegetables including carrots, celery, onions, and more."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7442005404789361963": {
@@ -48890,6 +50208,18 @@
 "time_basis": "",
 "title": "Kid Friendly Immunity Juice",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7444231872835489067",
+"video": {
+"checked_at": "2026-12-05T15:54:44+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "board certified health coach and a mom of two kids and let me tell you this juice is an amazing option. I love that this juice is super high in vitamin A vitamin C and it's anti-inflammatory thanks to the ginger, turmeric, the carrots and the other fruits and vegetables that are included in it. Sometimes I'll make a juice like this for my kids but most of the time I actually use the whole fruit or veggie and I make a smoothie for my kids using the exact same ingredients. That way not only are they getting all the nutrients they're also getting the fiber and the little bit of protein that comes along with those fruits and veggies in their whole food form. Strengthen your kids immune system with easy healthy recipes. Follow me for more meal ideas.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7444974078055681322": {
@@ -49015,6 +50345,18 @@
 "time_basis": "",
 "title": "Fast easy Breakfast",
 "url": "https://www.tiktok.com/@soniamazri/video/7446152521053195563",
+"video": {
+"checked_at": "2026-12-05T15:54:27+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7446458365875899694": {
@@ -49102,16 +50444,23 @@
 "color": "#a99a90",
 "creator": "thepickyeater",
 "date": "2024-12-13",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:21:03+00:00",
 "id": "tt-7447942774189526318",
-"ingredients": [],
+"ingredients": [
+"rice",
+"honey",
+"maple syrup",
+"cinnamon",
+"pumpkin"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": true,
 "mealPrep_basis": [
 "meal prep",
-"lunch box"
+"lunch box",
+"all week"
 ],
 "minutes": null,
 "mirror": {
@@ -49123,10 +50472,13 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7447942774189526318.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"And on top of the toast, I'll put a variety of dairy-free toppings like dairy-free cream cheese, sliced tomatoes, some fresh greens or hummus, with avocado and a little bit of chili flakes, or a little bit of dairy-free yogurt with fruit or kiwis or even nut butter with fruit on top."
+],
 "strict_food": true,
 "summary": "Save this for your next meal prep! SNACK IDEA 1 Rice cakes or whole wheat english muffins Toppings of choice: vegan cream cheese and cucumbers, nut butter and fruit, hummus and avocado SNACK IDEA 2 Nuts of choice Coconut…",
 "tags": [
@@ -49142,6 +50494,26 @@
 "time_basis": "",
 "title": "3 Nutritious Lunch Box Ideas Including Diary",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7447942774189526318",
+"video": {
+"checked_at": "2026-12-05T15:54:23+00:00",
+"ingredients": [
+"rice",
+"honey",
+"maple syrup",
+"cinnamon",
+"pumpkin"
+],
+"kind": "video",
+"narration": "I like to make my kids little mini toasts. I'll use either rice cakes or whole grain English muffins. And on top of the toast, I'll put a variety of dairy-free toppings like dairy-free cream cheese, sliced tomatoes, some fresh greens or hummus, with avocado and a little bit of chili flakes, or a little bit of dairy-free yogurt with fruit or kiwis or even nut butter with fruit on top. All of these have healthy fats, a little bit of protein and some fiber to keep my kids feeling full and satisfied. The second snack is just simple homemade toasted nuts. I'll take any of our favorite nuts, here we have pecans, but I'll use walnuts or even mixed nuts and I'll toss it with a little bit of honey or maple syrup and warm spices like cinnamon, nutmeg, even pumpkin pie spice for a healthy snack that's loaded with healthy fats, fiber and a little bit of protein too. For the third snack, I make healthy grain bowls. This is great for meal prep because I can make it once and store it all week and then just pull it out whenever my kids are hungry. Here we have some whole grains, some edamame, a little bit of veggies with the shredded cabbage and the most delicious tahini dressing ever. Dairy free, high in fiber, high in protein and totally delicious. Want to make healthy eating easy? Follow for more nutritious tips and ideas.",
+"onscreen": [],
+"steps": [
+"And on top of the toast, I'll put a variety of dairy-free toppings like dairy-free cream cheese, sliced tomatoes, some fresh greens or hummus, with avocado and a little bit of chili flakes, or a little bit of dairy-free yogurt with fruit or kiwis or even nut butter with fruit on top."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7449056699865894190": {
@@ -49149,38 +50521,69 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "Packing lunch boxes that win at school 🍓 Follow for more tips to make healthy food choices effortlessly! #nutritionhacks #nutritionist #kidshealthysnacks #veganfamilymeals #nutritionmyths #plantbasedkids #kidssupplements #proteinforkids #glutenfreebaking #plantbasedmeals #healthykidsmeals #veganlunchbox #healthyhabitsforkids #lunchboxideas #nutritiontips #veganbaking #nutritionbenefits #kidsnutrition",
-"category": "meal",
+"category": "sweet",
 "color": "#927563",
 "creator": "thepickyeater",
 "date": "2024-12-16",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:21:02+00:00",
 "id": "tt-7449056699865894190",
-"ingredients": [],
+"ingredients": [
+"peanut butter",
+"salt",
+"flour"
+],
 "kind": "creator",
 "links": [],
-"mealPrep": false,
-"mealPrep_basis": [],
-"minutes": null,
+"mealPrep": true,
+"mealPrep_basis": [
+"freeze",
+"lunchbox"
+],
+"minutes": 2,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7449056699865894190.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"I love these freeze dried organic berries from Trader Joe's.",
+"I try to make sure that I add in foods that they can eat with their hands because usually they're at recess or something when they're eating their snacks."
+],
 "strict_food": true,
 "summary": "Follow for more tips to make healthy food choices effortlessly!",
 "tags": [
-"lunch"
+"lunch",
+"snack"
 ],
 "thumb": "thumbs/tt-7449056699865894190.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "quick",
+"time_basis": "says 2 min",
 "title": "Packing lunch boxes that win at school",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7449056699865894190",
+"video": {
+"checked_at": "2026-12-05T15:54:14+00:00",
+"ingredients": [
+"peanut butter",
+"salt",
+"flour"
+],
+"kind": "video",
+"narration": "Parents, let me show you how to make a healthy lunchbox in under two minutes with almost zero prep. I love these freeze dried organic berries from Trader Joe's. I put them in my kids' lunch and they love it and they're getting all natural berries without any prep. If you know me, you know I'm a huge fan of these pecans. They are a great snack, high in protein, high in fiber and my kids love them. But always try to pack high protein options for them in their lunch. Some things that I love that are high protein and prepackaged with all natural ingredients are these Scout peanut butter protein bars. They have 10 grams of protein, all natural ingredients. And then I'll pack these cerebelli bars because you get a dose of veggies and fruits in them as well. And then I always pack seeds or nuts. These are sunflower seeds and they are high in protein as well. I try to make sure that I add in foods that they can eat with their hands because usually they're at recess or something when they're eating their snacks. One that I love are these sea snacks. They are made with alvo and sea salt, all natural ingredients and they're high in iodine and other nutrients. I love giving them some crunchy snacks. They really enjoy that still are nutrient dense. Two that I love are these chickpea crisps and they're made with just chickpea flour, sea salt and other all natural ingredients. And then I also love these organic lentil crackers. They're high in protein, high in fiber and again, all natural organic ingredients. So I'll make sure to pack crunchy snacks like that in their lunchbox as well. This is the best. Follow for more healthy food tips.",
+"onscreen": [],
+"steps": [
+"I love these freeze dried organic berries from Trader Joe's.",
+"I try to make sure that I add in foods that they can eat with their hands because usually they're at recess or something when they're eating their snacks."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7449427083622698286": {
@@ -49378,7 +50781,7 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "DIY Happy Meals 🍟 Want to make healthy eating easy? Follow for nutritious tips and ideas! #nutritionhacks #nutritionist #kidshealthysnacks #veganfamilymeals #nutritionmyths #plantbasedkids #kidssupplements #proteinforkids #glutenfreebaking #plantbasedmeals #healthykidsmeals #veganlunchbox #healthyhabitsforkids #lunchboxideas #nutritiontips #veganbaking #nutritionbenefits #kidsnutrition",
-"category": "meal",
+"category": "sweet",
 "color": "#997177",
 "creator": "thepickyeater",
 "date": "2024-12-27",
@@ -49406,7 +50809,13 @@
 "steps": [],
 "strict_food": true,
 "summary": "Want to make healthy eating easy? Follow for nutritious tips and ideas!",
-"tags": [],
+"tags": [
+"dinner",
+"snack",
+"sweet",
+"veggies",
+"dip & spread"
+],
 "thumb": "thumbs/tt-7453137954005929262.webp",
 "thumb_h": 711,
 "thumb_w": 400,
@@ -49414,6 +50823,18 @@
 "time_basis": "",
 "title": "DIY Happy Meals",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7453137954005929262",
+"video": {
+"checked_at": "2026-12-05T15:53:45+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If your kids love happy meals but you don't always want to get McDonald's, try making them at home. This is such a fun dinner if you want to switch things up a few nights this summer or it could be used as the food at a birthday party. I'm a board certified health coach and I love this idea. It's so cute and creative and I'm sure any kid would love to get a happy meal at home. The only things that I would probably do differently is that I might include a little bit more nutrient dense options like maybe some plant-based nuggets or some homemade french fries or even sweet potato fries and then I would include some sort of a veggie on the side or some sort of plant protein like some roasted edamame or chickpea snacks or even some hummus and some veggie sticks. Then it would be a complete meal and would be totally nutritious while still being super fun at the same time. Want to make healthy eating easy? Follow for more tips and ideas.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7454622272423251243": {
@@ -49421,30 +50842,46 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "Sweet potato & avocado chocolate pudding for toddlers 🤔 Follow for more tips like this to get the whole family to eat healthier, even if you have picky eaters! #nutritionhacks #nutritionist #kidshealthysnacks #veganfamilymeals #nutritionmyths #plantbasedkids #kidssupplements #proteinforkids #glutenfreebaking #plantbasedmeals #healthykidsmeals #veganlunchbox #healthyhabitsforkids #lunchboxideas #nutritiontips #veganbaking #nutritionbenefits #kidsnutrition",
-"category": "sweet",
+"category": "pasta",
 "color": "#90827f",
 "creator": "thepickyeater",
 "date": "2024-12-31",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:20:59+00:00",
 "id": "tt-7454622272423251243",
-"ingredients": [],
+"ingredients": [
+"sweet potato",
+"avocado",
+"chocolate"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
 "minutes": null,
+"mirror": {
+"caption": "Hidden Veggie Dessert For Kids!\nFollow for more tips like this to get the whole family to eat healthier!\n\n#kidssleepingtips #nutritionhacks #nutritionist #kidshealthysnacks #veganfamilymeals #nutritionmyths #plantbasedkids #kidssupplements #proteinforkids #glutenfreebaking #plantbasedmeals #healthykidsmeals #veganlunchbox #healthyhabitsforkids #lunchboxideas #nutritiontips #veganbaking #nutritionbenefits #kidsnutrition",
+"id": "yt-DTlRNgW0lEc",
+"platform": "youtube",
+"url": "https://www.youtube.com/shorts/DTlRNgW0lEc"
+},
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7454622272423251243.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"My other favorite way to sneak veggies into my kid's food is in pasta sauce because you can literally throw any vegetable in there, just cook it down, puree it, and no one will be able to tell."
+],
 "strict_food": true,
 "summary": "Follow for more tips like this to get the whole family to eat healthier, even if you have picky eaters!",
 "tags": [
+"snack",
 "sweet",
+"finger food",
+"pasta & noodles",
 "veggies"
 ],
 "thumb": "thumbs/tt-7454622272423251243.webp",
@@ -49454,6 +50891,24 @@
 "time_basis": "",
 "title": "Sweet potato & avocado chocolate pudding for toddlers",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7454622272423251243",
+"video": {
+"checked_at": "2026-12-05T15:53:39+00:00",
+"ingredients": [
+"sweet potato",
+"avocado",
+"chocolate"
+],
+"kind": "video",
+"narration": "Okay, so hiding veggies in your toddler's food to make them more likely to eat them is sometimes a good idea. I wouldn't do it all the time, but if your toddler is totally against vegetables, it is a great way to get them to eat their veggies. When it comes to sneaking in veggies into your kid's food, I think dessert is actually a great way to do it because most dessert isn't even healthy. So if you're adding in veggies like sweet potatoes or avocados like this video did, then that's a great way to get some extra nutrients into your kid's diet. My other favorite way to sneak veggies into my kid's food is in pasta sauce because you can literally throw any vegetable in there, just cook it down, puree it, and no one will be able to tell. But even if your toddler or your child is totally against eating vegetables, I wouldn't recommend only hiding vegetables in their food. I'd recommend doing that and continuing to show them veggies on their plate alongside the foods that they like just so that they continue to get exposed to it and maybe we'll take a couple of bites here and there so they get used to the taste and texture of whole vegetables. Follow for more tips like this to get your whole family to eat healthier even if you have picky eaters.",
+"onscreen": [],
+"steps": [
+"My other favorite way to sneak veggies into my kid's food is in pasta sauce because you can literally throw any vegetable in there, just cook it down, puree it, and no one will be able to tell."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7455364419372076331": {
@@ -49640,6 +51095,18 @@
 "time_basis": "",
 "title": "Want easy vegan recipes that are nutritious and family-approved?",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7457219850386083115",
+"video": {
+"checked_at": "2026-12-05T15:53:30+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "The largest study to date on our gut health found that people who ate 30 or more different plants per week had a significantly more diverse gut microbiome than those who ate 10 or fewer. Eating a variety of plants not only supports a healthy microbiome but also boosts your energy, improves digestion, and strengthens your immune system. When you include more plant-based foods, you're giving your body a wide range of vitamins, minerals, and fiber that help it function at its best. It's a simple yet powerful way to nourish yourself and protect your health for the long term. Easy vegan recipes that are nutritious and family-approved? Call me for more.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7457962024686030126": {
@@ -49651,10 +51118,17 @@
 "color": "#7d665f",
 "creator": "thepickyeater",
 "date": "2025-01-09",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:20:58+00:00",
 "id": "tt-7457962024686030126",
-"ingredients": [],
+"ingredients": [
+"yogurt",
+"lemon",
+"salt",
+"pepper",
+"spinach",
+"blueberries"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49670,13 +51144,14 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
 "summary": "Follow for more high-protein, healthy meal inspiration the whole family will love!",
 "tags": [
-"lunch"
+"lunch",
+"veggies"
 ],
 "thumb": "thumbs/tt-7457962024686030126.webp",
 "thumb_h": 711,
@@ -49685,6 +51160,25 @@
 "time_basis": "",
 "title": "What My Kids Are Having For Lunch",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7457962024686030126",
+"video": {
+"checked_at": "2026-12-05T15:53:23+00:00",
+"ingredients": [
+"yogurt",
+"lemon",
+"salt",
+"pepper",
+"spinach",
+"blueberries"
+],
+"kind": "video-partial",
+"narration": "Here is what my kids are having for lunch. First, I make a salad dressing using some vegan yogurt, lemon, and fresh herbs, some salt, pepper. Then I chop up the veggies, onion, tomato, cucumbers, and some nuts that I love, avocado for healthy fats. And then I add it together in a bowl with spinach, blueberries, and then toss it all. Follow for more simple recipes that the whole family will love.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7458333103942077739": {
@@ -49692,14 +51186,17 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "Broccoli Over Chocolate?! 🤯 Want to make healthy eating easy? Follow for nutritious tips and ideas! #nutritionhacks #nutritionist #kidshealthysnacks #veganfamilymeals #nutritionmyths #plantbasedkids #kidssupplements #proteinforkids #glutenfreebaking #plantbasedmeals #healthykidsmeals #veganlunchbox #healthyhabitsforkids #lunchboxideas #nutritiontips #veganbaking #nutritionbenefits #kidsnutrition",
-"category": "meal",
+"category": "finger",
 "color": "#d2ac76",
 "creator": "thepickyeater",
 "date": "2025-01-10",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:20:57+00:00",
 "id": "tt-7458333103942077739",
-"ingredients": [],
+"ingredients": [
+"broccoli",
+"chocolate"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49708,13 +51205,18 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7458333103942077739.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"And you can also change how you cook it, roasting, sauteing, steaming.",
+"My kids love it when I pair veggies with a dip."
+],
 "strict_food": true,
 "summary": "Want to make healthy eating easy? Follow for nutritious tips and ideas!",
 "tags": [
+"finger food",
 "veggies"
 ],
 "thumb": "thumbs/tt-7458333103942077739.webp",
@@ -49724,6 +51226,24 @@
 "time_basis": "",
 "title": "Broccoli Over Chocolate?",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7458333103942077739",
+"video": {
+"checked_at": "2026-12-05T15:53:16+00:00",
+"ingredients": [
+"broccoli",
+"chocolate"
+],
+"kind": "video",
+"narration": "Wow, I am seriously amazed as a board certified health coach is a game changer to see a kid choose broccoli over candy. It proves that with the right approach, kids can actually crave healthy foods. But here's the ultimate food psychology hack. Instead of forcing kids to eat their veggies or tricking them, turn it into a game. Research shows that when kids think they have more control over their food choices, they're more likely to make healthy choices about their food. So let them choose their veggies or get them involved in the kitchen or turn their veggies into fun shapes by saying, these broccolis look like little trees. Anything to get them more involved and feel like they have more control. The trick is to make healthy food exciting and irresistible. And you can also change how you cook it, roasting, sauteing, steaming. There's tons of different ways to make veggies and other healthy foods taste great. My kids love it when I pair veggies with a dip. That works wonders. And when kids enjoy the process, the food becomes a reward not a chore. Want to make healthy eating easy? Follow for more tips and ideas.",
+"onscreen": [],
+"steps": [
+"And you can also change how you cook it, roasting, sauteing, steaming.",
+"My kids love it when I pair veggies with a dip."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7458486016073141535": {
@@ -49735,10 +51255,14 @@
 "color": "#d0ab7c",
 "creator": "mini.tiger.zen",
 "date": "2025-01-11",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:28+00:00",
 "id": "tt-7458486016073141535",
-"ingredients": [],
+"ingredients": [
+"tangerine",
+"rice flour",
+"egg"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49747,10 +51271,13 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7458486016073141535.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"Mix them all together and microwave for 3 minutes"
+],
 "summary": "Is it just my 19 mo toddler or do all toddlers become picky eaters at this age?! Anyways, wanted to try this fun Korean style rice cake recipe for Zen’s Christmas eve treat.",
 "tags": [
 "snack",
@@ -49763,6 +51290,24 @@
 "time_basis": "says 3 min",
 "title": "Anyways, wanted to try this fun Korean style rice cake recipe for Zen’s…",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7458486016073141535",
+"video": {
+"checked_at": "2026-12-05T15:53:07+00:00",
+"ingredients": [
+"tangerine",
+"rice flour",
+"egg"
+],
+"kind": "video",
+"narration": "I made super easy Korean style baby dessert for my super picky toddler. It's a tangerine rice cake, just 3 ingredients with no added sugar, all you need are tangerine, some rice flour, and an egg. Mix them all together and microwave for 3 minutes and you're done. Hope you're little one enjoyed this fun chewy treat as much as mine did.",
+"onscreen": [],
+"steps": [
+"Mix them all together and microwave for 3 minutes"
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7459446412711955758": {
@@ -49774,10 +51319,15 @@
 "color": "#937d73",
 "creator": "thepickyeater",
 "date": "2025-01-13",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:20:57+00:00",
 "id": "tt-7459446412711955758",
-"ingredients": [],
+"ingredients": [
+"oats",
+"bananas",
+"yogurt",
+"milk"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49792,10 +51342,14 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7459446412711955758.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"For these banana oats, I combine oats, plus a protein powder, spices, bananas, a little bit of vegan yogurt, and some almond milk.",
+"Stir it all together, put it in a mason jar in the fridge, top with cinnamon and bananas, and enjoy."
+],
 "strict_food": true,
 "summary": "Looking for healthy eating tips that don’t break the bank? Follow for budget-friendly nutrition advice!",
 "tags": [
@@ -49808,6 +51362,26 @@
 "time_basis": "says 5 min",
 "title": "5 Minutes Healthy Breakfast",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7459446412711955758",
+"video": {
+"checked_at": "2026-12-05T15:53:03+00:00",
+"ingredients": [
+"oats",
+"bananas",
+"yogurt",
+"milk"
+],
+"kind": "video",
+"narration": "Here is my healthy breakfast that's ready in under five minutes. For these banana oats, I combine oats, plus a protein powder, spices, bananas, a little bit of vegan yogurt, and some almond milk. Stir it all together, put it in a mason jar in the fridge, top with cinnamon and bananas, and enjoy. Follow for more healthy eating tips.",
+"onscreen": [],
+"steps": [
+"For these banana oats, I combine oats, plus a protein powder, spices, bananas, a little bit of vegan yogurt, and some almond milk.",
+"Stir it all together, put it in a mason jar in the fridge, top with cinnamon and bananas, and enjoy."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7459835176953318702": {
@@ -49881,6 +51455,18 @@
 "time_basis": "",
 "title": "I’m excited to use @nutribullet baby steamer to start introducing solids to…",
 "url": "https://www.tiktok.com/@soniamazri/video/7459907683748039979",
+"video": {
+"checked_at": "2026-12-05T15:52:58+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7460559628368203050": {
@@ -49892,10 +51478,16 @@
 "color": "#817778",
 "creator": "thepickyeater",
 "date": "2025-01-16",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:20:56+00:00",
 "id": "tt-7460559628368203050",
-"ingredients": [],
+"ingredients": [
+"blueberries",
+"oats",
+"raisins",
+"chia seeds",
+"milk"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49910,22 +51502,46 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7460559628368203050.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"My kids love avocado toast."
+],
 "strict_food": true,
 "summary": "Looking for delicious meal ideas everyone can enjoy? Follow for picky eater-approved recipes!",
 "tags": [
-"breakfast"
+"breakfast",
+"veggies"
 ],
 "thumb": "thumbs/tt-7460559628368203050.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "quick",
+"time_basis": "quick",
 "title": "Kid Breakfast Prep (Easy + Healthy)",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7460559628368203050",
+"video": {
+"checked_at": "2026-12-05T15:52:40+00:00",
+"ingredients": [
+"blueberries",
+"oats",
+"raisins",
+"chia seeds",
+"milk"
+],
+"kind": "video",
+"narration": "If you need something quick and easy, here are three breakfasts I've prepared for my kids this week. My kids love avocado toast. This one I talked with some carrots and a mom made tahini and some sesame seeds. Smoothies are always a win in my house. This one I made with blueberries, some oats, some raisins, cashews, some chia seeds, and almond milk just blended all together. It was delicious. My kids also love oatmeal. I like switching up the toppings so you can do berries, nuts, nut butters, fruits, all kinds of stuff. My kids love it. Follow for more simple recipes that the whole family will love.",
+"onscreen": [],
+"steps": [
+"My kids love avocado toast."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7460560138907176238": {
@@ -49937,10 +51553,16 @@
 "color": "#8a867f",
 "creator": "mini.tiger.zen",
 "date": "2025-01-16",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:24:28+00:00",
 "id": "tt-7460560138907176238",
-"ingredients": [],
+"ingredients": [
+"greek yogurt",
+"flax seeds",
+"chia seeds",
+"hemp seeds",
+"strawberries"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49950,7 +51572,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "2-3 spoons of non-fat Greek yogurt - With flax seeds, chia seeds, hemp seeds, and sunflower seeds - Along with @ikigai_fruits that are naturally sweet & delicious Flax seeds, chia seeds, hemp seeds, and sunflower seeds a…",
@@ -49965,6 +51587,24 @@
 "time_basis": "quick",
 "title": "Our go-to snack that’s super quick & easy yet delicious & nutritious",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7460560138907176238",
+"video": {
+"checked_at": "2026-12-05T15:52:47+00:00",
+"ingredients": [
+"greek yogurt",
+"flax seeds",
+"chia seeds",
+"hemp seeds",
+"strawberries"
+],
+"kind": "video-partial",
+"narration": "I'm a full-time working mom working from home, and one of the things I love about this setup is being able to prepare snacks for my toddler throughout the day. Our go-to snack is a yogurt bowl packed with nutrient-dense ingredients. I start with plain non-fat Greek yogurt, then add flax seeds, chia seeds, hemp seeds, and sunflower seeds, which are excellent sources of unsaturated healthy fats. And the key is to add high-quality fruits. I'm using premium strawberries and kiwis from Ikegai fruits that are naturally sweet and delicious so that there is no need for added sugar. My picky two-year-old enjoys every bite of this yogurt fruit bowl. It's a simple treat that I can make between meetings, yet wholesome enough to keep us energized and happy throughout the day.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7460649345591872814": {
@@ -50001,6 +51641,18 @@
 "time_basis": "",
 "title": "We’re starting solids soon",
 "url": "https://www.tiktok.com/@soniamazri/video/7460649345591872814",
+"video": {
+"checked_at": "2026-12-05T15:52:52+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7461057073862823210": {
@@ -50039,6 +51691,18 @@
 "time_basis": "",
 "title": "First taste of sweet potato",
 "url": "https://www.tiktok.com/@soniamazri/video/7461057073862823210",
+"video": {
+"checked_at": "2026-12-05T15:52:32+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7462415177112112430": {
@@ -73606,6 +75270,389 @@
 "url": "https://www.tiktok.com/@mountain_mothering/video/7711843035113360671",
 "yield": null
 },
+"tt-7713732021889010957": {
+"account": "soniamazri",
+"account_name": "Sonia | Baby Meal Plan",
+"account_url": "https://www.tiktok.com/@soniamazri",
+"caption": "Creamy Red Lentil Tomato Pasta 🍝 A picky-toddler-friendly pasta with hidden red lentils for extra iron, protein & fiber! 🤍 Ingredients: 8 oz pasta, ⅓ cup red lentils, 1½ cups marinara, 1½ cups broth, 1 tbsp olive oil, ½ onion, 1 carrot, 2 garlic cloves, ½ tsp each garlic powder, onion powder, paprika & oregano, ¼ cup Parmesan, 2 tbsp heavy cream. Directions: Sauté onion & carrot 4–5 min, add garlic for 30 sec. Add lentils, marinara, broth & seasonings. Cover and simmer 15–20 min, stirring and adding broth if needed until soft. Blend smooth, stir in Parmesan & cream, then toss with cooked pasta. Find the full recipe inside MunchMind App ❤️ MunchMind has 200+ toddler-approved recipes, personalized meal plans, grocery lists & Ask MunchMind to help you find meals using ingredients you already have! Take the guesswork out of mealtime! 🤍 Find it in my bio ✨ #toddlerpasta #pickyeaterrecipes #toddlermeals #hiddenlentils #familydinner",
+"category": "pasta",
+"color": "#986e47",
+"creator": "soniamazri_",
+"date": "2026-11-30",
+"extraction": "caption",
+"fetched_at": "2026-12-05T15:49:59+00:00",
+"id": "tt-7713732021889010957",
+"ingredients": [
+"8 oz pasta",
+"⅓ cup red lentils",
+"1½ cups marinara",
+"1½ cups broth",
+"1 tbsp olive oil",
+"½ onion",
+"1 carrot",
+"2 garlic cloves",
+"½ tsp each garlic powder",
+"onion powder",
+"paprika & oregano",
+"¼ cup Parmesan",
+"2 tbsp heavy cream."
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 20,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7713732021889010957.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Sauté onion & carrot 4–5 min, add garlic for 30 sec.",
+"Add lentils, marinara, broth & seasonings.",
+"Cover and simmer 15–20 min, stirring and adding broth if needed until soft.",
+"Blend smooth, stir in Parmesan & cream, then toss with cooked pasta."
+],
+"summary": "A picky-toddler-friendly pasta with hidden red lentils for extra iron, protein & fiber! Ingredients: 8 oz pasta, ⅓ cup red lentils, 1½ cups marinara, 1½ cups broth, 1 tbsp olive oil, ½ onion, 1 carrot, 2 garlic cloves, ½…",
+"tags": [
+"pasta & noodles",
+"veggies"
+],
+"thumb": "thumbs/tt-7713732021889010957.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 20 min",
+"title": "Creamy Red Lentil Tomato Pasta",
+"url": "https://www.tiktok.com/@soniamazri/video/7713732021889010957",
+"yield": null
+},
+"tt-7713771211972513037": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Easy Beef & Rice Egg Pockets 🥚🍚 If you have leftover rice, you need to try this easy toddler meal! Made with simple ingredients, packed with protein, and perfect for little hands. My toddler loves dipping these in ketchup! Ingredients: * Finely chopped beef or ground beef * Diced onion * 2 eggs, beaten * Cooked rice * Olive oil * Ketchup for dipping Directions: 1. Heat a little olive oil in a pancake pan with round sections over medium heat. 2. Add the beef and diced onions to each section and cook until the beef is almost fully cooked. 3. Pour the beaten eggs over the beef and onions. 4. Add a spoonful of cooked rice to each section. 5. Once the egg starts to set, gently fold it in half to create a little pocket. 6. Cook both sides until the beef and egg are fully cooked through. Serve with ketchup and enjoy! Such a simple, delicious way to use up leftover rice and make a balanced little meal for your toddler. Honestly, I’d eat these too! 🤭 Save this for your next easy toddler lunch or dinner! #toddlerrecipes #easyrecipe #toddlermealideas #toddlerlunch #toddlerfood",
+"category": "finger",
+"color": "#8a7b68",
+"creator": "busymamaeasybites",
+"date": "2026-11-30",
+"extraction": "caption",
+"fetched_at": "2026-12-05T15:50:09+00:00",
+"id": "tt-7713771211972513037",
+"ingredients": [
+"Finely chopped beef or ground beef",
+"Diced onion",
+"2 eggs, beaten",
+"Cooked rice",
+"Olive oil",
+"Ketchup for dipping"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7713771211972513037.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Heat a little olive oil in a pancake pan with round sections over medium heat.",
+"Add the beef and diced onions to each section and cook until the beef is almost fully cooked.",
+"Pour the beaten eggs over the beef and onions.",
+"Add a spoonful of cooked rice to each section.",
+"Once the egg starts to set, gently fold it in half to create a little pocket.",
+"Cook both sides until the beef and egg are fully cooked through. Serve with ketchup and enjoy! Such a simple, delicious way to use up leftover rice and make a balanced little meal for your toddler. Honestly, I’d eat these too!"
+],
+"summary": "Save this for your next easy toddler lunch or dinner!",
+"tags": [
+"lunch",
+"dinner",
+"finger food"
+],
+"thumb": "thumbs/tt-7713771211972513037.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Easy Beef & Rice Egg Pockets",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7713771211972513037",
+"yield": null
+},
+"tt-7714029275493534989": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Finding our go-to food spots in Chicago: PHO EDITION 🍜 Since moving to Chicago from Atlanta, my husband and I have been on a mission to find our new favorite spots for all the foods we love! It was a rainy day in Chicago, and nothing sounded better than a hot bowl of pho. After doing a little Reddit research, we decided to try Nhà Hàng Vietnam in Argyle, and we were pleasantly surprised! Our food came out within 5 minutes of ordering, which is a HUGE plus when dining out with a toddler. 😂 We went with our usual Vietnamese food order: 🍜 Combination pho 🍤 Shrimp spring rolls 🥖 Grilled pork bánh mì Everything hit the spot, and the service was great! Give this place a try next time you’re in Chicago, and follow along as we find our new go-to food spots in the city! 🤍 📍 Nhà Hàng Vietnam | Argyle, Chicago #ChicagoFoodie #ChicagoEats #ChicagoRestaurants #chicagofoodscene #ChicagoMom",
+"category": "meal",
+"color": "#95865e",
+"creator": "busymamaeasybites",
+"date": "2026-11-30",
+"extraction": "none",
+"fetched_at": "2026-12-05T15:50:08+00:00",
+"id": "tt-7714029275493534989",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 5,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "Finding our go-to food spots in Chicago: PHO EDITION Since moving to Chicago from Atlanta, my husband and I have been on a mission to find our new favorite spots for all the foods we love! It was a rainy day in Chicago, …",
+"tags": [
+"seafood"
+],
+"thumb": "thumbs/tt-7714029275493534989.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 5 min",
+"title": "It was a rainy day in Chicago, and nothing sounded better than a hot bowl of pho",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7714029275493534989",
+"video": {
+"checked_at": "2026-12-05T15:52:29+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "My husband and I are on a mission to find our go-to food spots in Chicago, and today we're on the hunt for some good pho. We stopped by Nha Hung Vietnam in Argyle and were pleasantly surprised. The service was great, the food came out super fast, and the pho definitely hit the spot. We'd recommend giving this place a try. Follow along as we find more of our go-to spots in Chicago.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7714152802926267661": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Toddler Soft Turkey Patties 🥕🤍 An easy, protein-packed toddler meal made with ground turkey, tofu, and veggies! The secret ingredient is silken tofu, which keeps the patties soft and moist, making them easier for little ones to chew. Ingredients: * ½ lb ground turkey * ¼ block silken tofu @Pulmuone USA  * ½ small carrot, finely diced * ¼ small onion (or less), finely diced * 1 egg * 2 tbsp all-purpose flour * Garlic powder to taste * Olive oil for cooking Directions: 1. Add ground turkey to a mixing bowl. 2. Add the drained silken tofu and remaining ingredients. 3. Mix until everything is well combined. 4. Heat olive oil in a pan over medium-low heat. 5. Scoop the mixture into small, flattened patties. 6. Cook for 4–5 minutes on each side until golden brown and fully cooked (165°F internally). Serve with rice or your little one’s favorite dipping sauce! Simple, nutritious, and great for meal prepping. Save this recipe for your next toddler meal and follow along for more easy toddler-friendly recipes! 🫶🏻 #EasyRecipe #ToddlerMeals #ToddlerRecipes #ToddlerFoodIdeas #BusyMamaEasyBites",
+"category": "meal",
+"color": "#96826d",
+"creator": "busymamaeasybites",
+"date": "2026-12-01",
+"extraction": "caption",
+"fetched_at": "2026-12-05T15:50:08+00:00",
+"id": "tt-7714152802926267661",
+"ingredients": [
+"½ lb ground turkey",
+"¼ block silken tofu @Pulmuone USA",
+"½ small carrot, finely diced",
+"¼ small onion (or less), finely diced",
+"1 egg",
+"2 tbsp all-purpose flour",
+"Garlic powder to taste",
+"Olive oil for cooking"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 5,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7714152802926267661.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Add ground turkey to a mixing bowl.",
+"Add the drained silken tofu and remaining ingredients.",
+"Mix until everything is well combined.",
+"Heat olive oil in a pan over medium-low heat.",
+"Scoop the mixture into small, flattened patties."
+],
+"summary": "An easy, protein-packed toddler meal made with ground turkey, tofu, and veggies! The secret ingredient is silken tofu, which keeps the patties soft and moist, making them easier for little ones to chew.",
+"tags": [
+"veggies"
+],
+"thumb": "thumbs/tt-7714152802926267661.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 5 min",
+"title": "Toddler Soft Turkey Patties",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7714152802926267661",
+"yield": null
+},
+"tt-7715056407652863246": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Tell me why everything in Chicago is so expensive?! 😂 I’m officially starting my journey of making things from scratch, one recipe at a time, starting with a loaf of bread! I used my new Hauswirt M5 Max Stand Mixer from @Hauswirt to make this easy cottage cheese bread. No yeast, no kneading, and no waiting for the dough to rise! 🍞 Easy Homemade Cottage Cheese Bread Ingredients: * 2 cups @King Arthur Baking Unbleached Bread Flour * 1 cup @Trader Joe's Small Curd Cottage Cheese * 2 eggs * ¼ cup @Horizon Organic Whole Milk * 2 tbsp melted unsalted butter * 3 tsp baking powder * Extra melted butter for brushing (optional) Directions: 1. Preheat oven to 350°F. 2. Add cottage cheese, eggs, milk, and melted butter to your stand mixer. 3. Using the paddle attachment, mix until combined. 4. Add bread flour and baking powder. Mix on low speed until just combined. 5. Transfer into a greased loaf pan. 6. Bake for 40–50 minutes or until a toothpick comes out clean. 7. Brush with melted butter for a softer crust and let cool before slicing. Shop the Hauswirt M5 Max Stand Mixer through the product link on this video! 🛒 Follow along as I learn to make more everyday staples from scratch for my little family! 🤍 #EasyRecipe #HomemadeBread #CottageCheeseBread #Hauswirt ",
+"category": "meal",
+"color": "#99826e",
+"creator": "busymamaeasybites",
+"date": "2026-12-03",
+"extraction": "caption",
+"fetched_at": "2026-12-05T15:50:07+00:00",
+"id": "tt-7715056407652863246",
+"ingredients": [
+"2 cups @King Arthur Baking Unbleached Bread Flour",
+"1 cup @Trader Joe's Small Curd Cottage Cheese",
+"2 eggs",
+"¼ cup @Horizon Organic Whole Milk",
+"2 tbsp melted unsalted butter",
+"3 tsp baking powder",
+"Extra melted butter for brushing (optional)"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 50,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7715056407652863246.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Preheat oven to 350°F.",
+"Add cottage cheese, eggs, milk, and melted butter to your stand mixer.",
+"Using the paddle attachment, mix until combined.",
+"Add bread flour and baking powder. Mix on low speed until just combined.",
+"Transfer into a greased loaf pan.",
+"Bake for 40–50 minutes or until a toothpick comes out clean."
+],
+"summary": "Tell me why everything in Chicago is so expensive?! I’m officially starting my journey of making things from scratch, one recipe at a time, starting with a loaf of bread!",
+"tags": [],
+"thumb": "thumbs/tt-7715056407652863246.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 50 min",
+"title": "I’m officially starting my journey of making things from scratch, one recipe…",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7715056407652863246",
+"yield": null
+},
+"tt-7715108762465488142": {
+"account": "pickyeaterblog",
+"account_name": "Anjali",
+"account_url": "https://www.tiktok.com/@pickyeaterblog",
+"caption": "Before you give up on a vegetable, look at what's actually on the plate. How you cook it, how you season it, and the texture are all things you can change before dinner turns into another fight. For the average picky eater. Not medical advice.",
+"category": "finger",
+"color": "#755c50",
+"creator": "thepickyeater",
+"date": "2026-12-03",
+"extraction": "none",
+"fetched_at": "2026-12-05T15:50:57+00:00",
+"id": "tt-7715108762465488142",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"mirror": {
+"caption": "Before You Blame the Broccoli\nBefore you give up on a vegetable, look at what's actually on the plate. How you cook it, how you season it, and the texture are all things you can change before dinner turns into another fight.\n\nFor the average picky eater. Not medical advice.",
+"id": "yt-ymRZJzkE-8c",
+"platform": "youtube",
+"url": "https://www.youtube.com/shorts/ymRZJzkE-8c"
+},
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"strict_food": true,
+"summary": "Before you give up on a vegetable, look at what's actually on the plate. How you cook it, how you season it, and the texture are all things you can change before dinner turns into another fight.",
+"tags": [
+"dinner",
+"snack",
+"finger food",
+"veggies"
+],
+"thumb": "thumbs/tt-7715108762465488142.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "How you cook it, how you season it, and the texture are all things you can…",
+"url": "https://www.tiktok.com/@pickyeaterblog/video/7715108762465488142",
+"video": {
+"checked_at": "2026-12-05T15:52:11+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Before you decide that your kid hates broccoli, make sure that the broccoli actually tastes good. Because a lot of the time, the problem isn't your kid. It's soggy, under-seasoned veggies that nobody would wanna eat. So first, make sure that you're roasting them, seasoning them properly, and giving them a really good texture. Then ask yourself honestly, would I wanna eat this? If you wouldn't, then why would your kid? Once you know that it tastes good, the only reason for them to say no is that it's new and they're not used to the flavor yet. And getting used to new food takes way more tries than most advice tells you. Feeding therapists say 10 to 30, but for a stubborn kid, it could take hundreds. Just looking at it on the plate doesn't count either because their taste buds only change when the food actually goes into their mouths. So whether it's broccoli or another food they don't wanna try, just let them know they have to take three bites and then they can decide. If you want the exact words I use to get my kid to try new food, go to the link in my bio.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7715575569290775822": {
+"account": "pickyeaterblog",
+"account_name": "Anjali",
+"account_url": "https://www.tiktok.com/@pickyeaterblog",
+"caption": "A new food can show up in a tiny amount, right next to foods they already know, with a dip they like. How you make it matters too. Same veggie, roasted, seasoned a different way, or with the sauce on the side. Then keep serving it. You can bring it back without making the whole plate new. If you want the exact words I use to get my kids to try new food, go to the link in my bio.",
+"category": "finger",
+"color": "#755d52",
+"creator": "thepickyeater",
+"date": "2026-12-04",
+"extraction": "none",
+"fetched_at": "2026-12-05T15:50:56+00:00",
+"id": "tt-7715575569290775822",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"strict_food": true,
+"summary": "A new food can show up in a tiny amount, right next to foods they already know, with a dip they like. How you make it matters too.",
+"tags": [
+"snack",
+"finger food",
+"veggies"
+],
+"thumb": "thumbs/tt-7715575569290775822.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "A new food can show up in a tiny amount, right next to foods they already…",
+"url": "https://www.tiktok.com/@pickyeaterblog/video/7715575569290775822",
+"video": {
+"checked_at": "2026-12-05T15:52:03+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If your kid won't touch anything new on their plate, here's how to build a plate next time so that they actually give it a shot. First, we wanna start with a tiny portion of the new food. You don't need a pile of it, just enough to try. Second, put it right next to foods that they already eat so the plate isn't all new. Third, add a dip that they already know and put the sauce on the side. And most importantly, make sure that the veggie actually tastes good. Try roasting it instead of steaming it and season it a lot. That's what I call the learning plate. The new food is there because you want them to try it and the old food is there because it makes them feel comfortable. The dip is there because what kid doesn't like dipping their food and the sauce is there because sauces just make everything taste better. In our house, my kids have to take three bites of any new food and then they can decide if they like it. And if they don't go for it this time, bring it back again. Serve the same new food with a different comfortable food, a different sauce and a different dip. And if you want the exact words I used to get my kids to try new food, go to the link in my bio.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
 "wee-apple-sausage-stuffing-bites": {
 "account": "",
 "account_name": "Weelicious",
@@ -75588,7 +77635,7 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
-"minutes": null,
+"minutes": 5,
 "notes": [],
 "page_minutes": null,
 "platform": "youtube",
@@ -75600,15 +77647,28 @@
 "tags": [
 "snack",
 "finger food",
+"veggies",
 "dip & spread"
 ],
 "thumb": "thumbs/yt-3xChYdwpH5M.webp",
 "thumb_h": 225,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "quick",
+"time_basis": "says 5 min",
 "title": "A Greek Version of a 7 Layer Dip",
 "url": "https://www.youtube.com/shorts/3xChYdwpH5M",
+"video": {
+"checked_at": "2026-12-05T15:54:58+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "This is your sign to invite your besties over and make this seven layer Greek dip. It takes less than five minutes to make, looks way fancier than it is, and everyone always asks me for the recipe. Just layer the ingredients on a board or in a casserole dish. I make a vegan version without dairy, but you do you. I pair this with the veggie pita crackers from Simple Mills, they are the best. I'm a nutritionist, and I think that this is an awesome idea. I mean, this is basically like a healthy version of a bean dip with a Mediterranean twist, right? We've got hummus, which has protein and healthy fats in it, then a bunch of veggies. I love that she keeps it vegan with a vegan feta and a drizzle of olive oil for healthy fats. And I personally use Simple Mills chips as well. Wanna shop smarter for healthy foods? Follow for more grocery chips and meal ideas.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-3xtYbDQ5V90": {
@@ -76698,7 +78758,7 @@
 "account_name": "Anjali Shah",
 "account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
 "caption": "Hidden Veggie Dessert For Kids!\nFollow for more tips like this to get the whole family to eat healthier!\n\n#kidssleepingtips #nutritionhacks #nutritionist #kidshealthysnacks #veganfamilymeals #nutritionmyths #plantbasedkids #kidssupplements #proteinforkids #glutenfreebaking #plantbasedmeals #healthykidsmeals #veganlunchbox #healthyhabitsforkids #lunchboxideas #nutritiontips #veganbaking #nutritionbenefits #kidsnutrition",
-"category": "sweet",
+"category": "pasta",
 "color": "#4f4642",
 "creator": "thepickyeater",
 "date": "2024-12-17",
@@ -76710,18 +78770,21 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
+"merged_into": "tt-7454622272423251243",
 "minutes": null,
 "notes": [],
 "page_minutes": null,
 "platform": "youtube",
 "recipeSourceUrl": null,
 "recipe_from": "caption",
-"status": "ok",
+"status": "merged",
 "steps": [],
 "summary": "Follow for more tips like this to get the whole family to eat healthier!",
 "tags": [
 "snack",
 "sweet",
+"finger food",
+"pasta & noodles",
 "veggies"
 ],
 "thumb": "thumbs/yt-DTlRNgW0lEc.webp",
@@ -76731,6 +78794,18 @@
 "time_basis": "",
 "title": "Hidden Veggie Dessert For Kids",
 "url": "https://www.youtube.com/shorts/DTlRNgW0lEc",
+"video": {
+"checked_at": "2026-12-05T15:54:01+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Okay, so hiding veggies in your toddler's food to make them more likely to eat them is sometimes a good idea. I wouldn't do it all the time, but if your toddler is totally against vegetables, it is a great way to get them to eat their veggies. When it comes to sneaking in veggies into your kid's food, I think dessert is actually a great way to do it because most dessert isn't even healthy. So if you're adding in veggies like sweet potatoes or avocados like this video did, then that's a great way to get some extra nutrients into your kid's diet. My other favorite way to sneak veggies into my kid's food is in pasta sauce because you can literally throw any vegetable in there, just cook it down, puree it, and no one will be able to tell. But even if your toddler or your child is totally against eating vegetables, I wouldn't recommend only hiding vegetables in their food. I'd recommend doing that and continuing to show them veggies on their plate alongside the foods that they like just so that they continue to get exposed to it and maybe we'll take a couple of bites here and there so they get used to the taste and texture of whole vegetables. Follow for more tips like this to get your whole family to eat healthier even if you have picky eaters.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-DjLoqUV6pts": {
@@ -77226,10 +79301,14 @@
 "color": "#6a5b4b",
 "creator": "thepickyeater",
 "date": "2024-12-23",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:16:19+00:00",
 "id": "yt-GB0PdnwNPdc",
-"ingredients": [],
+"ingredients": [
+"tomatoes",
+"avocado",
+"lentils"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -77239,12 +79318,13 @@
 "page_minutes": null,
 "platform": "youtube",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "Follow for simple and nutritious recipes that the whole family will love!",
 "tags": [
-"lunch"
+"lunch",
+"veggies"
 ],
 "thumb": "thumbs/yt-GB0PdnwNPdc.webp",
 "thumb_h": 225,
@@ -77253,6 +79333,22 @@
 "time_basis": "says 5 min",
 "title": "Easy 5 Minute Lunch That I Eat All The Time",
 "url": "https://www.youtube.com/shorts/GB0PdnwNPdc",
+"video": {
+"checked_at": "2026-12-05T15:53:52+00:00",
+"ingredients": [
+"tomatoes",
+"avocado",
+"lentils"
+],
+"kind": "video-partial",
+"narration": "I'm a board certified health coach and this is what I make for lunch. I love making chopped salads because it's an easy way to get a bunch of veggies in with minimal effort. For this salad, I'm using chopped cucumbers, onions, tomatoes, fresh herbs, avocado, lentils and a little bit of feta but you could also use vegan feta if you wanted. Follow for more simple recipes that the whole family will love.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-Gu_FfXMz0nQ": {
@@ -77665,10 +79761,16 @@
 "color": "#4f4338",
 "creator": "thepickyeater",
 "date": "2024-12-04",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:16:44+00:00",
 "id": "yt-IovhjtTh_tw",
-"ingredients": [],
+"ingredients": [
+"tofu",
+"salt",
+"water",
+"milk",
+"eggs"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -77677,12 +79779,25 @@
 "notes": [],
 "page_minutes": null,
 "platform": "youtube",
+"recipePage": "r/yt-IovhjtTh_tw.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"First, add silken tofu to a blender.",
+"Sprinkle mushroom seasoning, black salt, agar powder, and blend till super smooth.",
+"Heat until boiling.",
+"Add water and boil till softened.",
+"Scoop a hole.",
+"Add into the blender with nuch, mushroom seasoning, tapioca starch, agar and turmeric.",
+"Add some oil and oat milk.",
+"Then heat till boiling.",
+"So overall, this is very creative and a very cool idea."
+],
 "summary": "Want to shop smarter for healthy, high-protein foods? Follow for more grocery tips and meal ideas!",
-"tags": [],
+"tags": [
+"veggies"
+],
 "thumb": "thumbs/yt-IovhjtTh_tw.webp",
 "thumb_h": 225,
 "thumb_w": 400,
@@ -77690,6 +79805,34 @@
 "time_basis": "",
 "title": "How To Make Vegan Boiled Eggs",
 "url": "https://www.youtube.com/shorts/IovhjtTh_tw",
+"video": {
+"checked_at": "2026-12-05T15:54:38+00:00",
+"ingredients": [
+"tofu",
+"salt",
+"water",
+"milk",
+"eggs"
+],
+"kind": "video",
+"narration": "Let's make some vegan hard-boiled eggs. First, add silken tofu to a blender. Sprinkle mushroom seasoning, black salt, agar powder, and blend till super smooth. Heat until boiling. Then spoon into egg mole. Refrigerate the set. For the yolk, we need raw cashews and carrot. Add water and boil till softened. Spoon into a blender. Retrieve the egg whites. Scoop a hole. Add into the blender with nuch, mushroom seasoning, tapioca starch, agar and turmeric. Add some oil and oat milk. Blend. Then heat till boiling. Spoon into egg whites. Leave the set and pop them out of the mold. Hi, my name is Anjali. I'm a board certified health coach and I think this is an awesome idea and it's so creative. You get tons of nutrition from the ingredients she's adding into these vegan eggs. You got the tofu, which is high in protein, the nuts, which have healthy fats, and some veggies too. And then the spices probably just make it taste really good. So overall, this is very creative and a very cool idea. Want to show up smarter for healthy, high protein vegan foods? Follow for more grocery tips and meal ideas.",
+"onscreen": [],
+"steps": [
+"First, add silken tofu to a blender.",
+"Sprinkle mushroom seasoning, black salt, agar powder, and blend till super smooth.",
+"Heat until boiling.",
+"Add water and boil till softened.",
+"Scoop a hole.",
+"Add into the blender with nuch, mushroom seasoning, tapioca starch, agar and turmeric.",
+"Add some oil and oat milk.",
+"Then heat till boiling.",
+"So overall, this is very creative and a very cool idea."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-JEd-snovssA": {
@@ -80218,14 +82361,28 @@
 "status": "ok",
 "steps": [],
 "summary": "Follow me for more healthy and protein-packed meal ideas the whole family will love!",
-"tags": [],
+"tags": [
+"veggies"
+],
 "thumb": "thumbs/yt-Zhl4872A-JI.webp",
 "thumb_h": 225,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "quick",
+"time_basis": "quick",
 "title": "The Best High Protein Vegan Meal",
 "url": "https://www.youtube.com/shorts/Zhl4872A-JI",
+"video": {
+"checked_at": "2026-12-05T15:55:20+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "This is a vegan personal trainer that are high in plant protein. This is episode 3, quick red lentil and chickpea bowl containing over 40 grams of plant protein per serve. Lentils are an amazing nutritional powerhouse and they contain around 18 grams of plant protein per cup. Not only that, but they're also re-high in fiber, iron, potassium, folate and more. When paired with chickpeas or served with bread or quinoa, you'll be eating a meal containing all 9 essential amino acids, which are essential for muscle tissue growth and repair if you're a strength trainer. I'm a vegan health coach and I absolutely love this recipe. In fact, I make something really similar to it pretty often at home. What I love about it is that it is really just packed with nutrients, fiber and protein from the lentils, the chickpeas, the spices, its anti-inflammatory. It's a great meal overall. The only thing that I do differently for this recipe is that I actually just throw in a bunch of frozen organic baby spinach into the pot while I'm cooking the lentils and the chickpeas together. It gives you some extra veggies and a healthy dose of greens. Follow me for more healthy and protein-packed meal ideas the whole family will love.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-_Mqck9BwiW0": {
@@ -83655,6 +85812,60 @@
 "url": "https://www.youtube.com/shorts/yle_KzWmoXg",
 "yield": null
 },
+"yt-ymRZJzkE-8c": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah",
+"account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
+"caption": "Before You Blame the Broccoli\nBefore you give up on a vegetable, look at what's actually on the plate. How you cook it, how you season it, and the texture are all things you can change before dinner turns into another fight.\n\nFor the average picky eater. Not medical advice.",
+"category": "finger",
+"color": "#3b2f29",
+"creator": "thepickyeater",
+"date": "2026-12-03",
+"extraction": "none",
+"fetched_at": "2026-12-05T15:51:14+00:00",
+"id": "yt-ymRZJzkE-8c",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"merged_into": "tt-7715108762465488142",
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "merged",
+"steps": [],
+"summary": "Before you give up on a vegetable, look at what's actually on the plate. How you cook it, how you season it, and the texture are all things you can change before dinner turns into another fight.",
+"tags": [
+"dinner",
+"snack",
+"finger food",
+"veggies"
+],
+"thumb": "thumbs/yt-ymRZJzkE-8c.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Before You Blame the Broccoli",
+"url": "https://www.youtube.com/shorts/ymRZJzkE-8c",
+"video": {
+"checked_at": "2026-12-05T15:52:21+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Before you decide that your kid hates broccoli, make sure that the broccoli actually tastes good. Because a lot of the time, the problem isn't your kid. It's soggy, under-seasoned veggies that nobody would wanna eat. So first, make sure that you're roasting them, seasoning them properly, and giving them a really good texture. Then ask yourself honestly, would I wanna eat this? If you wouldn't, then why would your kid? Once you know that it tastes good, the only reason for them to say no is that it's new and they're not used to the flavor yet. And getting used to new food takes way more tries than most advice tells you. Feeding therapists say 10 to 30, but for a stubborn kid, it could take hundreds. Just looking at it on the plate doesn't count either because their taste buds only change when the food actually goes into their mouths. So whether it's broccoli or another food they don't wanna try, just let them know they have to take three bites and then they can decide. If you want the exact words I use to get my kid to try new food, go to the link in my bio.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
 "yt-yofBVBK4NyE": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah",
@@ -84311,6 +86522,11 @@
 "tt-7707925655907732766": "not a food post",
 "tt-7708615323619953933": "not a food post",
 "tt-7710486012035697951": "not a food post",
+"tt-7713458756310289694": "not a food post",
+"tt-7713808407978937614": "not a food post",
+"tt-7714373927195200781": "not a food post",
+"tt-7714873029091675422": "not a food post",
+"tt-7715174489369185550": "not a food post",
 "yt--5sP4x2l_K0": "not a food post",
 "yt--63or12q_A0": "not a food post",
 "yt--W0uEvpIAUU": "not a food post",
@@ -84394,6 +86610,7 @@
 "yt-PknFQSU0Tz0": "not a food post",
 "yt-Q-FXwKrfHbw": "not a food post",
 "yt-Q0JPSZHui5Q": "not a food post",
+"yt-QFryT5Csse8": "not a food post",
 "yt-QS3a6dYsryc": "not a food post",
 "yt-R-NM5JQTR8k": "not a food post",
 "yt-RHEM0v4OI4o": "not a food post",
@@ -84494,6 +86711,7 @@
 "yt-rojaNfD-0p4": "not a food post",
 "yt-rx-cx6W0WZs": "not a food post",
 "yt-s8eb1yzMu0E": "not a food post",
+"yt-smraO8uhUac": "not a food post",
 "yt-t4StWH63mYk": "not a food post",
 "yt-tUdWifiytWA": "not a food post",
 "yt-tYY_oit-7fg": "not a food post",
@@ -84528,207 +86746,206 @@
 },
 "sources": {
 "instagram_profile https://www.instagram.com/babymealsfreezer/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/busymamaeasybites/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/kidfriendly.meals/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mini.tiger.zen/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mountain_mothering/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/soniamazri_/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/thepickyeater/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/toddler.snack.therapy/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/tuankil28/": {
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists. No public TikTok, YouTube or blog found for this account (Oct 2026)"
 },
 "instagram_reel https://www.instagram.com/reel/DYM-EdVRv5w/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:24+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DZNgOJWxKeb/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbL8lkyxo5u/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:24+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbbXt7wpuIX/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/Dbq5xTqNN8Y/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcFDtQDv_7p/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcbRdMQoCC2/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:25+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdObMJ6SGYA/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:24+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdnIx7EugPm/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:24+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DeQGbyevSm9/": {
 "added": 0,
-"checked_at": "2026-11-28T15:41:24+00:00",
+"checked_at": "2026-12-05T15:49:35+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@babymealsfreezer": {
 "added": 0,
-"checked_at": "2026-11-28T15:42:04+00:00",
+"checked_at": "2026-12-05T15:50:20+00:00",
 "detail": "listed 31 posts (oldest 2026-03-10)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@busymamaeasybites": {
-"added": 1,
-"checked_at": "2026-11-28T15:41:54+00:00",
-"detail": "listed 74 posts (oldest 2026-04-14)",
+"added": 4,
+"checked_at": "2026-12-05T15:50:09+00:00",
+"detail": "listed 79 posts (oldest 2026-04-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mini.tiger.zen": {
 "added": 0,
-"checked_at": "2026-11-28T15:42:01+00:00",
-"detail": "listed 98 posts (oldest 2023-04-08)",
+"checked_at": "2026-12-05T15:50:17+00:00",
+"detail": "listed 101 posts (oldest 2023-04-08)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mountain_mothering": {
-"added": 4,
-"checked_at": "2026-11-28T15:42:09+00:00",
+"added": 0,
+"checked_at": "2026-12-05T15:50:23+00:00",
 "detail": "listed 21 posts (oldest 2026-09-23)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@pickyeaterblog": {
-"added": 0,
-"checked_at": "2026-11-28T15:42:41+00:00",
-"detail": "listed 608 posts (oldest 2022-01-02)",
+"added": 2,
+"checked_at": "2026-12-05T15:50:57+00:00",
+"detail": "listed 611 posts (oldest 2022-01-02)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@soniamazri": {
 "added": 1,
-"checked_at": "2026-11-28T15:41:48+00:00",
-"detail": "listed 392 posts (oldest 2022-11-14)",
+"checked_at": "2026-12-05T15:49:59+00:00",
+"detail": "listed 393 posts (oldest 2022-11-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@toddler.snack.therapy": {
-"added": 0,
-"checked_at": "2026-11-28T15:42:45+00:00",
-"detail": "listed 34 posts (oldest 2025-09-24)",
-"status": "ok"
+"checked_at": "2026-12-05T15:51:03+00:00",
+"error": "ERROR: toddler.snack.therapy: Unable to download JSON metadata: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1029) (caused by SSLError('[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1029)')); p",
+"status": "failed"
 },
 "website_category https://pickyeaterblog.com/category/kid-friendly-recipes/": {
-"added": 8,
-"checked_at": "2026-11-28T15:43:19+00:00",
-"detail": "listed 118 pages, considered newest 118",
+"added": 11,
+"checked_at": "2026-12-05T15:51:48+00:00",
+"detail": "listed 115 pages, considered newest 115",
 "status": "ok"
 },
 "website_category https://www.mjandhungryman.com/category/baby-kid-friendly-recipes/": {
-"added": 0,
-"checked_at": "2026-11-28T15:43:06+00:00",
+"added": 1,
+"checked_at": "2026-12-05T15:51:32+00:00",
 "detail": "listed 178 pages, considered newest 150",
 "status": "ok"
 },
 "website_sitemap https://babyfoode.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-11-28T15:43:21+00:00",
+"checked_at": "2026-12-05T15:51:50+00:00",
 "detail": "listed 116 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://weelicious.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-11-28T15:43:22+00:00",
+"checked_at": "2026-12-05T15:51:50+00:00",
 "detail": "listed 108 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://www.healthylittlefoodies.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-11-28T15:43:20+00:00",
+"checked_at": "2026-12-05T15:51:49+00:00",
 "detail": "listed 85 pages, considered newest 18",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@busymamaeasybites/shorts": {
 "added": 0,
-"checked_at": "2026-11-28T15:42:54+00:00",
+"checked_at": "2026-12-05T15:51:18+00:00",
 "detail": "listed 2 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@kidfriendlymeals/shorts": {
 "added": 0,
-"checked_at": "2026-11-28T15:42:54+00:00",
+"checked_at": "2026-12-05T15:51:17+00:00",
 "detail": "listed 8 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@mountain_mothering/shorts": {
-"added": 3,
-"checked_at": "2026-11-28T15:42:50+00:00",
+"added": 0,
+"checked_at": "2026-12-05T15:51:04+00:00",
 "detail": "listed 37 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@thepickyeater/shorts": {
-"added": 0,
-"checked_at": "2026-11-28T15:42:53+00:00",
-"detail": "listed 292 videos",
+"added": 1,
+"checked_at": "2026-12-05T15:51:17+00:00",
+"detail": "listed 295 videos",
 "status": "ok"
 }
 },
-"updated_at": "2026-11-28T15:45:43+00:00",
-"video_pending": 397
+"updated_at": "2026-12-05T15:55:42+00:00",
+"video_pending": 371
 }
