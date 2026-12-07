@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-04",
-    "as_of": "2026-12-04",
+    "updated": "2026-12-07",
+    "as_of": "2026-12-07",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -667,8 +667,8 @@
       "lng": -104.7511333,
       "link": "https://tickets.gaylordrockies.com/eventperformances.asp?evt=105",
       "drive_note": "~43 min from the 64th & Ward base (farther than 30 min)",
-      "source": "Colorado Mama Life IG Nov 1 post (https://www.instagram.com/p/DfOJ9GLz-s3/); Gaylord Rockies; Colorado Mama Life IG Nov 29 #ad (https://www.instagram.com/p/DgV76nKzHht/)",
-      "note": "Kids 3 and under free with a paid adult. Kept at 9°F (parkas provided); no strollers or wagons inside, so bring a carrier; no restrooms inside. Kids under 4 use the children's slide only. Most visits take 20–40 minutes; arrive on time for your slot."
+      "source": "Colorado Mama Life IG Nov 1 post (https://www.instagram.com/p/DfOJ9GLz-s3/); Gaylord Rockies; Colorado Mama Life IG Nov 29 #ad (https://www.instagram.com/p/DgV76nKzHht/); Days.in.denver IG Dec 6 #ad Gaylord Rockies stay (https://www.instagram.com/p/DgnHzpMxC0b/); Destinations with Drew IG Dec 5 (https://www.instagram.com/p/DglfJTIhWvo/)",
+      "note": "Kids 3 and under free with a paid adult. Kept at 9°F (parkas provided); no strollers or wagons inside, so bring a carrier; no restrooms inside. Kids under 4 use the children's slide only. Most visits take 20–40 minutes; arrive on time for your slot. Destinations with Drew (Dec 5): it's 9°F inside, so bring gloves, a hat, and warm layers on top of the provided parka. Weekday or early-morning slots are best, and parking is extra."
     },
     {
       "id": "littleton-candlelight-walk-2026",
@@ -1483,6 +1483,34 @@
       "drive_note": "~33 min from the 64th & Ward base (farther than 30 min; downtown Boulder)",
       "source": "Colorado Mama Life IG Dec 3 (https://www.instagram.com/p/Dgf717SToma/); rosettahall.com; boulderdowntown.com/go/rosetta-hall",
       "note": "Free Santa visits (bring your camera) inside the Rosetta Hall food hall. CML: write Santa a letter and stay for lunch. Vendors there include Amalfi, Chiang Mai, and Flatiron. An 11 AM arrival leaves time to get home for Felix's nap. Downtown Boulder also has free St. Nick on the Bricks at the Visitor Information Center, Sat Dec 5 & 12, 11–2 (boulderdowntown.com)."
+    },
+    {
+      "id": "brighton-festival-of-lights-parade-2026",
+      "title": "Brighton Festival of Lights Parade",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "5:00–7:00 PM (Anythink Brighton photo op + cookies 4–6 PM)",
+      "place": "Downtown Brighton (Main St & Denver St to Bridge St)",
+      "lat": 39.98579,
+      "lng": -104.82067,
+      "link": "https://www.brightonco.gov/470/Festival-of-Lights-Parade",
+      "drive_note": "~33 min from the 64th & Ward base (farther than 30 min)",
+      "source": "Little Rad Adventure IG Dec 6 holiday events (Dec 12: Brighton) (https://www.instagram.com/p/DgnEY0hprSl/); brightonco.gov; Anythink Libraries",
+      "note": "Free 31st annual nighttime parade with up to 65 lighted entries. It starts at 5pm, earlier than most light parades. Anythink Brighton has a free photo op, cookies, and restrooms from 4 to 6pm on the way to the route."
+    },
+    {
+      "id": "boulder-lights-of-december-parade-2026",
+      "title": "Lights of December Parade (Downtown Boulder)",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "6:00–7:30 PM",
+      "place": "Downtown Boulder, from 15th & Walnut to Broadway, Spruce, and 15th; reviewing stand at Broadway & Pearl",
+      "lat": 40.01826,
+      "lng": -105.27926,
+      "link": "https://boulderdowntown.com/light-up-the-holidays/events/lights-of-december-parade",
+      "drive_note": "~34 min from the 64th & Ward base (farther than 30 min; downtown Boulder)",
+      "source": "Little Rad Adventure IG Dec 6 holiday events (Dec 12: Boulder) (https://www.instagram.com/p/DgnEY0hprSl/); boulderdowntown.com",
+      "note": "Free evening parade with floats, marching bands, lit fire engines, and carolers. Santa is the grand finale. It starts at 6pm, so plan for a late night. Rosetta Hall's Santa Sundays (Dec 13) is the daytime option."
     }
   ]
 }

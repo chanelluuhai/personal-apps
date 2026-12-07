@@ -53,8 +53,8 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-12-04",
-    "scrub_window": "2026-12-04 Mon/Wed/Fri pass: Instagram Dec 2–4 posts via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; Colorado Kids Explore embed login-walled again) + City of Arvada calendar (Dec list view) + Olde Town Arvada events + Days beehiiv sitemap + Little Rad site feed + Destinations with Drew FB og meta (empty this pass). New event: Santa Sundays free Santa visits at Rosetta Hall, Boulder, Dec 6/13/20 (CML Dec 3; rosettahall.com). Links added: CML Kids Free December + Days DZCA membership giveaway on Denver Zoo; CKAR Dec 3 on Zoo Lights. No new pins. Facebook/TikTok login-walled.",
+    "updated": "2026-12-07",
+    "scrub_window": "2026-12-07 Mon/Wed/Fri pass: Instagram posts from Dec 3–6 via public profile embeds (Days, CKAR, CML, Little Rad, and Destinations with Drew; the Colorado Kids Explore embed was login-walled again), plus the City of Arvada calendar (December list view), Olde Town Arvada events, the Days beehiiv sitemap, the Little Rad site feed, and the Destinations with Drew FB og meta. New pins: Denargo Market Playground, RiNo (CKAR Dec 4) and Sharkey's Fun Zone at Downtown Aquarium (CKAR Dec 5). New events: Brighton Festival of Lights Parade and Boulder Lights of December Parade on Dec 12 (Little Rad Dec 6). Links added: CKAR's free indoor list on 6 pins; Days and DwD links on ice!. Facebook and TikTok captions were login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
   "places": [
@@ -949,11 +949,12 @@
       "lat": 39.9225,
       "lng": -105.0365,
       "address": "13201 Lowell Blvd, Broomfield, CO 80020",
-      "why": "Days.in.denver May favorite: indoor playground FREE for kids 3 and under; family swim with zero-entry pool, toddler slides, water features, lazy river.",
+      "why": "Days.in.denver May favorite: indoor playground FREE for kids 3 and under; family swim with zero-entry pool, toddler slides, water features, lazy river. Dec 5: CKAR listed it among 15 free indoor outings and notes the indoor playground is free for ages 3 and under.",
       "source": "Days.in.denver (@days.in.denver)",
       "source_accounts": [
         "@days.in.denver",
-        "Facebook: Days.in.denver"
+        "Facebook: Days.in.denver",
+        "@coloradokidsarerad"
       ],
       "links": [
         {
@@ -971,6 +972,10 @@
         {
           "label": "Days in Denver December newsletter (indoor pools)",
           "url": "https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter"
+        },
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
         }
       ],
       "hours": "Daily; check family swim / playground schedule",
@@ -1769,6 +1774,10 @@
         {
           "label": "Anythink Nature Library",
           "url": "https://www.anythinklibraries.org/anythink-nature-library/"
+        },
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
         }
       ],
       "hours": "Mon–Thu 9am–8pm, Fri–Sat 9am–5pm, Sun closed",
@@ -3073,7 +3082,8 @@
       "why": "Colorado Mama Life Oct 5 reel: a playdate inside the nature center and out on the trail. The center has live animals and an interactive water table model of the 1965 flood; South Platte Park trails and lakes are right outside.",
       "source": "Colorado Mama Life (@coloradomamalife) — Instagram reel 2026-10-05; ssprd.org",
       "source_accounts": [
-        "@coloradomamalife"
+        "@coloradomamalife",
+        "@coloradokidsarerad"
       ],
       "links": [
         {
@@ -3087,6 +3097,10 @@
         {
           "label": "Instagram @coloradomamalife",
           "url": "https://www.instagram.com/coloradomamalife/"
+        },
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
         }
       ],
       "hours": "Nature center Tue–Fri 12–4:30pm, Sat–Sun 9:30am–4:30pm, closed Mon; trails sunrise–sunset",
@@ -3770,6 +3784,10 @@
         {
           "label": "CKAR Morrison Nature Center reel (Nov 24)",
           "url": "https://www.instagram.com/p/DgJedEsRY-Z/"
+        },
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
         }
       ],
       "hours": "Grounds sunrise–sunset; check nature center building hours",
@@ -4566,6 +4584,10 @@
         {
           "label": "Directions and hours",
           "url": "https://www.arvadaco.gov/1255/Directions-and-Hours"
+        },
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
         }
       ],
       "hours": "Winter hours Sep 15–May 15: Thu–Sat 9 AM–1 PM (closed Sun–Wed). Summer: Wed–Fri 9–1, Sat 9–4. Park grounds open daily.",
@@ -4611,6 +4633,10 @@
         {
           "label": "USFWS: Visit us (hours, rules)",
           "url": "https://www.fws.gov/refuge/rocky-mountain-arsenal/visit-us"
+        },
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
         }
       ],
       "hours": "Refuge sunrise–sunset (fall/winter/spring). Visitor Center Wed–Sun 9 AM–4 PM, closed federal holidays. Refuge closed Thanksgiving, Christmas, New Year's Day.",
@@ -5044,6 +5070,83 @@
       "farther_than_30min": false,
       "approx_drive_minutes": 26,
       "straight_line_miles": 12.0
+    },
+    {
+      "id": "denargo-market-playground",
+      "name": "Denargo Market Playground (RiNo)",
+      "lat": 39.76518,
+      "lng": -104.99125,
+      "address": "Arkins Ct & 29th St, Denargo Market, Denver, CO 80216",
+      "why": "Colorado Kids Are Rad Dec 4 (\"this Denver playground goes hard\"): slides of all sizes, tons of climbing, and a very tall structure. It's part of the 4-acre Denargo Market park space that opened in Sep 2025 with a riverfront walk, a new playground, and a big climbable rhino (\"Rhingo\") (Axios Denver).",
+      "source": "Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-04; Axios Denver, Sep 4, 2025",
+      "source_accounts": [
+        "@coloradokidsarerad"
+      ],
+      "links": [
+        {
+          "label": "CKAR: Denargo Market Playground (Dec 4)",
+          "url": "https://www.instagram.com/p/DgjI_EzR0OV/"
+        },
+        {
+          "label": "Axios Denver: Denargo Market opens 4 acres of park space (Sep 2025)",
+          "url": "https://www.axios.com/local/denver/2025/09/04/denargo-market-opens-park-rino"
+        },
+        {
+          "label": "Denargo Market",
+          "url": "https://www.denargomarket.com/"
+        }
+      ],
+      "hours": "Public park (hours not posted)",
+      "cost": "Free",
+      "toddler_notes": "CKAR says the structure is tall, aimed at bigger kids, so plan to spot Felix closely on the high parts. Rhingo the climbable rhino and the riverfront walk are close by. Reviews mention street parking on Arkins Ct, and that the area around the park can be messy; the Crossroads shelter is across the street (Axios).",
+      "tags": [
+        "playground",
+        "park",
+        "outdoor",
+        "free"
+      ],
+      "drive_note": "~19 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~8.5 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 19,
+      "straight_line_miles": 8.5
+    },
+    {
+      "id": "downtown-aquarium-sharkeys-fun-zone",
+      "name": "Sharkey's Fun Zone at Downtown Aquarium",
+      "lat": 39.75177,
+      "lng": -105.013873,
+      "address": "Downtown Aquarium, 700 Water St, Denver, CO 80211",
+      "why": "Colorado Kids Are Rad Dec 5 put it on a list of 15 free kid-friendly indoor outings around Denver. Sharkey's Fun Zone is the aquarium's ocean-themed kids' play area, where kids climb on a whale, shark, octopus, and eel over soft rubber flooring. The aquarium site says it may be closed at times for birthday parties, so call ahead.",
+      "source": "Colorado Kids Are Rad (@coloradokidsarerad) Instagram post 2026-12-05; Downtown Aquarium (aquariumrestaurants.com)",
+      "source_accounts": [
+        "@coloradokidsarerad"
+      ],
+      "links": [
+        {
+          "label": "CKAR: 15 free indoor outings around Denver (Dec 5)",
+          "url": "https://www.instagram.com/p/DgkmYOBRnwq/"
+        },
+        {
+          "label": "Downtown Aquarium: Exhibits (Sharkey Fun Zone note)",
+          "url": "https://www.aquariumrestaurants.com/downtownaquariumdenver/exhibits.asp"
+        },
+        {
+          "label": "Downtown Aquarium: Visitor info / hours",
+          "url": "https://www.aquariumrestaurants.com/downtownaquariumdenver/visitorinfo.asp"
+        }
+      ],
+      "hours": "Aquarium exhibit hours are Sun–Thu 10am–8pm and Fri–Sat 10am–9pm, opening at 9am on Dec 12–13, 19–24, and Dec 26–Jan 3. The Fun Zone may close for birthday parties (Saturday mornings are party times), so call 303-561-4450.",
+      "cost": "Free per CKAR; the aquarium exhibit itself is paid",
+      "toddler_notes": "Soft rubber floors and low sea-creature climbers make it a good winter energy burn. It's next to the restaurant, so you can play and then eat. Saturday mornings are birthday-party slots, so a weekday is safest. The aquarium's train and carousel cost extra.",
+      "tags": [
+        "indoor",
+        "playground",
+        "free"
+      ],
+      "drive_note": "~19 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~7.9 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 19,
+      "straight_line_miles": 7.9
     }
   ]
 }

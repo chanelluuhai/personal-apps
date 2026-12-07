@@ -12,6 +12,39 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-07 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 4 pass:
+  - @days.in.denver: Dec 6 two nights at Gaylord Rockies #ad (ice! is already on the map; link added). Dec 5 Melting Pot igloo dinner, downtown Littleton (skipped: an evening dinner out, ~35+ min). Dec 4 DZCA giveaway and Dec 3 Tennessee Pass yurt were already scrubbed.
+  - @colorado.kids.explore: the embed again returned a login page with no contextJSON, and the IG og meta was empty. Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 4 Denargo Market Playground, RiNo (new pin; Sep 2025 opening confirmed by Axios Denver). Dec 5 list of 15 free indoor outings. From that list, Sharkey's Fun Zone at Downtown Aquarium is a new pin; the aquarium site confirms the Fun Zone and its birthday-party closures. The CKAR link was added to Majestic View, Paul Derda (indoor playground free for ages 3 and under), Morrison NC, RMA/Pat Schroeder, Anythink Nature Library, and Carson NC. Skipped: LINC Greeley and Gunbarrel Library (far); Barr Lake (state park pass; not pinned); Bass Pro Denver (Cabela's Thornton Santa is already on the map); Living Spaces (play area ages 4+, as on Nov 6); REI Flagship, Anythink Huron St, and fast-food playgrounds (not pinned this pass). Dec 6 "factory reset" reel (no venue). Dec 3 Zoo Lights was already scrubbed.
+  - @coloradomamalife: Dec 6 Palenque Cocina y Agaveria, downtown Littleton: kids eat free on Wednesdays, with crafts 5–7pm (skipped: restaurant ~35 min, evening). Dec 4 Colorado Gives Day / A Little Help volunteering (no venue). Dec 3 Rosetta Hall was already scrubbed.
+  - @littleradadventure: Dec 6 Parade of Lights recap (Dec 4–5, past) + Colorado holiday dates list. Dec 12: Brighton Festival of Lights (new event; brightonco.gov) and Boulder Lights of December (new event; boulderdowntown.com). Golden Dec 12 is already on the map. Longmont is ~44 min, too far. The rest are mountain or far towns.
+  - @destinationswithdrew: Dec 5 ice! at Gaylord Rockies (already on the map; link and tips added).
+- Destinations with Drew Facebook (facebookexternalhit UA): og:title/og:description readable (profile only, "Colorado based", 112,204 followers). Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events are the Dec 3 neighborhood meeting only. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as before. Other programs are for adults or ages 8+. Olde Town Arvada: only the Dec 7 Eggnog and Cider Competition (adult; skipped).
+- Days.in.denver beehiiv: the newest issue in the sitemap is still the December newsletter (scrubbed Dec 2).
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: profile meta only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Drive times via public OSRM from the 64th & Ward base.
+
+**New pins (2)**
+- Denargo Market Playground, Arkins Ct & 29th St, Denver (RiNo): tall climbing structure with slides of all sizes, next to Rhingo the climbable rhino and a riverfront walk (CKAR Dec 4) (~19 min)
+- Sharkey's Fun Zone at Downtown Aquarium, 700 Water St, Denver: free ocean-themed indoor play area per CKAR. It may close for birthday parties, so call 303-561-4450 first (CKAR Dec 5) (~19 min)
+
+**Updated pins (6)**
+- Majestic View, Paul Derda, Morrison Nature Center, Rocky Mountain Arsenal, Anythink Nature Library, Carson Nature Center: added the CKAR Dec 5 free-indoor-outings post
+
+**Updated events (1)**
+- ice! at Gaylord Rockies: added Days Dec 6 #ad and Destinations with Drew Dec 5 (tips)
+
+**New events (2)**
+- Sat Dec 12, 5–7pm: Brighton Festival of Lights Parade, downtown Brighton. Free; Anythink Brighton cookies + photo op 4–6pm (Little Rad Dec 6) (~33 min, farther than 30 min)
+- Sat Dec 12, 6–7:30pm: Lights of December Parade, downtown Boulder. Free; Santa finale (Little Rad Dec 6) (~34 min, farther than 30 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-04 Mon/Wed/Fri pass)
 
 **Checked**

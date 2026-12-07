@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-04  
+Updated: 2026-12-07  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 118
+Places: 120
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -115,6 +115,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [CKAR: free nature center (Nov 10)](https://www.instagram.com/p/DflWu_dRs3V/)
 - [City of Arvada calendar (Nature Playdate, Storytime)](https://www.arvadaco.gov/calendar.aspx)
 - [Directions and hours](https://www.arvadaco.gov/1255/Directions-and-Hours)
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 
 ## Wheat Ridge Recreation Center Pool (near)
 
@@ -506,6 +507,32 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Broomfield Open Space: North Midway Park](https://ospt.broomfield.org/parks/north-midway-park)
 - [Broomfield: Midway Park facility](https://www.broomfield.org/facilities/facility/details/Midway-Park-38)
 
+## Denargo Market Playground (RiNo) (near)
+
+- **Address:** Arkins Ct & 29th St, Denargo Market, Denver, CO 80216
+- **Drive:** ~19 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~8.5 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 4 ("this Denver playground goes hard"): slides of all sizes, tons of climbing, and a very tall structure. It's part of the 4-acre Denargo Market park space that opened in Sep 2025 with a riverfront walk, a new playground, and a big climbable rhino ("Rhingo") (Axios Denver).
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-04; Axios Denver, Sep 4, 2025
+- **Hours:** Public park (hours not posted)
+- **Cost:** Free
+- **Toddler tip:** CKAR says the structure is tall, aimed at bigger kids, so plan to spot Felix closely on the high parts. Rhingo the climbable rhino and the riverfront walk are close by. Reviews mention street parking on Arkins Ct, and that the area around the park can be messy; the Crossroads shelter is across the street (Axios).
+- [CKAR: Denargo Market Playground (Dec 4)](https://www.instagram.com/p/DgjI_EzR0OV/)
+- [Axios Denver: Denargo Market opens 4 acres of park space (Sep 2025)](https://www.axios.com/local/denver/2025/09/04/denargo-market-opens-park-rino)
+- [Denargo Market](https://www.denargomarket.com/)
+
+## Sharkey's Fun Zone at Downtown Aquarium (near)
+
+- **Address:** Downtown Aquarium, 700 Water St, Denver, CO 80211
+- **Drive:** ~19 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~7.9 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 5 put it on a list of 15 free kid-friendly indoor outings around Denver. Sharkey's Fun Zone is the aquarium's ocean-themed kids' play area, where kids climb on a whale, shark, octopus, and eel over soft rubber flooring. The aquarium site says it may be closed at times for birthday parties, so call ahead.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram post 2026-12-05; Downtown Aquarium (aquariumrestaurants.com)
+- **Hours:** Aquarium exhibit hours are Sun–Thu 10am–8pm and Fri–Sat 10am–9pm, opening at 9am on Dec 12–13, 19–24, and Dec 26–Jan 3. The Fun Zone may close for birthday parties (Saturday mornings are party times), so call 303-561-4450.
+- **Cost:** Free per CKAR; the aquarium exhibit itself is paid
+- **Toddler tip:** Soft rubber floors and low sea-creature climbers make it a good winter energy burn. It's next to the restaurant, so you can play and then eat. Saturday mornings are birthday-party slots, so a weekday is safest. The aquarium's train and carousel cost extra.
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
+- [Downtown Aquarium: Exhibits (Sharkey Fun Zone note)](https://www.aquariumrestaurants.com/downtownaquariumdenver/exhibits.asp)
+- [Downtown Aquarium: Visitor info / hours](https://www.aquariumrestaurants.com/downtownaquariumdenver/visitorinfo.asp)
+
 ## Joseph P. Martinez Park (near)
 
 - **Address:** 900 N Raleigh St, Denver, CO 80204
@@ -648,7 +675,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 
 - **Address:** 13201 Lowell Blvd, Broomfield, CO 80020
 - **Drive:** ~23 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~9.4 mi straight-line)
-- **Why:** Days.in.denver May favorite: indoor playground FREE for kids 3 and under; family swim with zero-entry pool, toddler slides, water features, lazy river.
+- **Why:** Days.in.denver May favorite: indoor playground FREE for kids 3 and under; family swim with zero-entry pool, toddler slides, water features, lazy river. Dec 5: CKAR listed it among 15 free indoor outings and notes the indoor playground is free for ages 3 and under.
 - **Source:** Days.in.denver (@days.in.denver)
 - **Hours:** Daily; check family swim / playground schedule
 - **Cost:** Admission fees apply; indoor playground free for 3 & under (per Days.in.denver)
@@ -657,6 +684,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days in Denver May newsletter](https://days-in-denver.beehiiv.com/p/may-newsletter-7ae4c6d9c4e11cee)
 - [Paul Derda Rec Center](https://www.broomfield.org/2664/Paul-Derda-Recreation-Center)
 - [Days in Denver December newsletter (indoor pools)](https://days-in-denver.beehiiv.com/p/days-in-denver-december-newsletter)
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 
 ## Rock Creek Farm (Broomfield) (near)
 
@@ -981,6 +1009,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [CKAR: 5 free Colorado adventures (Nov 27)](https://www.instagram.com/p/DgP-S9OkWOl/)
 - [USFWS: Rocky Mountain Arsenal](https://www.fws.gov/refuge/rocky-mountain-arsenal)
 - [USFWS: Visit us (hours, rules)](https://www.fws.gov/refuge/rocky-mountain-arsenal/visit-us)
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 
 ## Bates-Logan Park (near)
 
@@ -1144,6 +1173,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Aurora — Morrison Nature Center](https://www.auroragov.org/things_to_do/parks__open_space___trails/nature___open_space/nature_centers/morrison_nature_center)
 - [Colorado Mama Life Morrison Nature Center reel (Oct 18)](https://www.instagram.com/coloradomamalife/reel/DeqDv8ST6Aw/)
 - [CKAR Morrison Nature Center reel (Nov 24)](https://www.instagram.com/p/DgJedEsRY-Z/)
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 
 ## Little Monkey Bizness (Westminster) (FARTHER)
 
@@ -1306,6 +1336,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Anythink Libraries](https://www.anythinklibraries.org/)
 - [CKAR free-ish day: Anythink Nature + Barr Lake (Nov 5)](https://www.instagram.com/p/DfYe7_Ax-xM/)
 - [Anythink Nature Library](https://www.anythinklibraries.org/anythink-nature-library/)
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 
 ## Eloise May Library (Arapahoe Libraries) (FARTHER)
 
@@ -1415,6 +1446,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Colorado Mama Life Carson reel (Oct 5)](https://www.instagram.com/coloradomamalife/reel/DeHjDTgzPBY/)
 - [South Suburban — Carson Nature Center](https://www.ssprd.org/nature)
 - [Instagram @coloradomamalife](https://www.instagram.com/coloradomamalife/)
+- [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 
 ## NoBo Library + Playground (North Boulder) (FARTHER)
 
