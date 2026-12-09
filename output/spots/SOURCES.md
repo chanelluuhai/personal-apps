@@ -12,6 +12,34 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-09 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 7 pass:
+  - @days.in.denver: Dec 9 Zoo Lights #DZCAPartner (already on the map; link and wagon/blanket tip added). Dec 7 Christmas carol karaoke in the Neighborhood Christmas Tree Co. lot at Aspen Grove, Littleton, Fri Dec 11 & 18, 6:30–8pm (new event; dates, times, free admission, and the lot's hours confirmed on aspengrovecenter.com and visitlittleton.org; ~35 min, farther than 30 min). Dec 6 Gaylord was already scrubbed.
+  - @colorado.kids.explore: the embed again returned a login page with no contextJSON (tried with both the facebookexternalhit and default UA), and the IG og:title was "Login • Instagram". Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 7 Colorado child abuse hotline PSA #ad (no venue). Dec 6 "factory reset" reel was already scrubbed (no venue).
+  - @coloradomamalife: Dec 7 Dude Wipes UGC ad (no venue). Dec 6 Palenque was already scrubbed (skipped).
+  - @littleradadventure: Dec 8 Buena Vista weekend itinerary (skipped; far mountain trip). Dec 6 holiday dates list was already scrubbed.
+  - @destinationswithdrew: no posts since Dec 5.
+- Destinations with Drew Facebook (facebookexternalhit UA): og:title/og:description readable (profile only, "Colorado based", 113,053 followers). Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events: only the Dec 3 neighborhood meeting. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as before. Other programs are for adults or ages 8+. Olde Town Arvada events page: "No events at the moment."
+- Days.in.denver beehiiv: the sitemap's newest issues are still the December newsletter (scrubbed Dec 2) and the holiday guide (not public; Cloudflare check in curl).
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: profile meta only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Closed/moved check: curl status on the first official link of 88 pins. Most non-200s were bot-block 403s. There were four 404s: Downtown Aquarium exhibits/visitor info (the page is still indexed with the Sharkey Fun Zone note; looks like a curl/fetch 404, not a closure), City of Golden parks index (Lions Park), Englewood Farm & Train (Belleview Park; seasonal, closed until Memorial Day anyway), and the Butterfly Pavilion Crawl-o-ween page (past event). These are link rot only. No closure or move found, and no pins changed.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins:** none.
+
+**Updated events (1)**
+- Zoo Lights 35 at Denver Zoo: added Days Dec 9 #DZCAPartner (bring a wagon + blankets for little ones)
+
+**New events (1)**
+- Fri Dec 11 & Fri Dec 18, 6:30–8pm: Karaoke, Carols & Cocoa, Neighborhood Christmas Tree Co. lot by BARBOX at Aspen Grove, 7301 S Santa Fe Dr, Littleton. Free outdoor holiday sing-along among the trees and lights; holiday drinks for sale (Days Dec 7) (~35 min, farther than 30 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-07 Mon/Wed/Fri pass)
 
 **Checked**

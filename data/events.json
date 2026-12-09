@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-07",
-    "as_of": "2026-12-07",
+    "updated": "2026-12-09",
+    "as_of": "2026-12-09",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -966,8 +966,8 @@
       "lng": -104.949,
       "link": "https://denverzoo.org/events/zoo-lights/",
       "drive_note": "~24 min from the 64th & Ward base",
-      "source": "Little Rad Adventure IG Nov 19 (https://www.instagram.com/p/Df8hudmn4oV/); denverzoo.org; Little Rad Adventure IG Dec 1 #ad (https://www.instagram.com/p/Dgavodkpi3e/); Colorado Kids Are Rad IG Dec 3 #DZCAPartner (https://www.instagram.com/p/DggktVsxIZj/)",
-      "note": "35th season: 80 acres and 3 million lights. Kids 2 and under free. Adults $29.95 and youth $22.95 on regular nights; value nights (Nov 29–Dec 2, Dec 6, 8–9, 13–16, Jan 2–3) are $25.95 adults and $18.95 youth. The $28.65–$44.95 bundle adds hot cocoa plus two train/carousel vouchers. Little Rad says to buy ahead because some nights sell out, and to dress warm. CKAR Dec 3: the train rides were a big hit with their boys, and the Zoo Lights Market is back."
+      "source": "Little Rad Adventure IG Nov 19 (https://www.instagram.com/p/Df8hudmn4oV/); denverzoo.org; Little Rad Adventure IG Dec 1 #ad (https://www.instagram.com/p/Dgavodkpi3e/); Colorado Kids Are Rad IG Dec 3 #DZCAPartner (https://www.instagram.com/p/DggktVsxIZj/); Days.in.denver IG Dec 9 #DZCAPartner (https://www.instagram.com/p/Dgu2IpnRfGc/)",
+      "note": "35th season: 80 acres and 3 million lights. Kids 2 and under free. Adults $29.95 and youth $22.95 on regular nights; value nights (Nov 29–Dec 2, Dec 6, 8–9, 13–16, Jan 2–3) are $25.95 adults and $18.95 youth. The $28.65–$44.95 bundle adds hot cocoa plus two train/carousel vouchers. Little Rad says to buy ahead because some nights sell out, and to dress warm. CKAR Dec 3: the train rides were a big hit with their boys, and the Zoo Lights Market is back. Days Dec 9: with little ones, bring a wagon and a couple of blankets."
     },
     {
       "id": "snow-days-childrens-museum-2026",
@@ -1511,6 +1511,20 @@
       "drive_note": "~34 min from the 64th & Ward base (farther than 30 min; downtown Boulder)",
       "source": "Little Rad Adventure IG Dec 6 holiday events (Dec 12: Boulder) (https://www.instagram.com/p/DgnEY0hprSl/); boulderdowntown.com",
       "note": "Free evening parade with floats, marching bands, lit fire engines, and carolers. Santa is the grand finale. It starts at 6pm, so plan for a late night. Rosetta Hall's Santa Sundays (Dec 13) is the daytime option."
+    },
+    {
+      "id": "aspen-grove-karaoke-carols-cocoa-2026",
+      "title": "Karaoke, Carols & Cocoa at Aspen Grove's Christmas tree lot",
+      "date": "2026-12-11",
+      "end_date": "2026-12-18",
+      "time": "Fridays Dec 11 & 18, 6:30–8:00 PM",
+      "place": "Neighborhood Christmas Tree Co. lot by BARBOX at Aspen Grove, 7301 S Santa Fe Dr, Littleton, CO 80120",
+      "lat": 39.5827775,
+      "lng": -105.026398,
+      "link": "https://aspengrovecenter.com/event/karaoke-carols-cocoa-december-4-2026/",
+      "drive_note": "~35 min from the 64th & Ward base (farther than 30 min)",
+      "source": "Days.in.denver IG Dec 7 (https://www.instagram.com/p/Dgqm9dNMTqw/); aspengrovecenter.com (event + tree lot pages: https://aspengrovecenter.com/event/neighborhood-christmas-tree-co/); visitlittleton.org",
+      "note": "A free outdoor holiday sing-along among the Christmas trees and lights. Come for one song or the whole evening. BARBOX sells holiday drinks, with non-alcoholic options. The tree lot (Mon–Fri 12–8, Sat–Sun 10–8 through Dec 24) sells s'mores kits. It's outdoors at night and runs close to toddler bedtime, so dress warm and go early."
     }
   ]
 }
