@@ -12,6 +12,37 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-11 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 9 pass:
+  - @days.in.denver: Dec 10 photo carousel. The last caption names Wallace Park as their favorite sledding spot (new pin; sledding hills confirmed by Colorado Parent; ~35 min). Other photos in the carousel mention South Pearl / Second Star to the Right, free Santa at Bass Pro, and a skating afternoon, with no new venue to pin. Dec 9 Zoo Lights was already scrubbed.
+  - @colorado.kids.explore: the embed again returned a login page with no contextJSON (facebookexternalhit and a second embed fetch), and the IG og:title was "Login • Instagram". Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 9 Little Monkey Bizness, Westminster + Parker (already pinned; CKAR link added). Dec 7 hotline PSA was already scrubbed.
+  - @coloradomamalife: Dec 10 Girls-Mas giveaway at Wolf & Honey, Brighton, Dec 19, 18+ (adult; skipped). Dec 9 hairstylist reel (no outing; skipped). Dec 8 12 free Christmas light houses in Westminster, Arvada, Thornton, Broomfield, and Commerce City (residential drive-by lights, evening; not pinned). Dec 8 Egg Harbor Cafe gluten-free brunch, Belleview Station (restaurant; skipped). Dec 7 Dude Wipes ad was already scrubbed.
+  - @littleradadventure: Dec 11 Downtown Denver Christmas itinerary (#DowntownDenverPartner). New events from it, confirmed on organizer pages: Santa at the Station, Sundays Dec 13 & 20, 11–4 (denverunionstation.com); Mistletoe Market at Dairy Block, Dec 12–13, 11–4, with free Cindy Lou Who storytime (dairyblock.com); free family photos with Santa at Larimer Lights, Sat Dec 19, 1–5 (larimersquare.com; the official Dec 12 listing is pet photos with Santa). McGregor Skate, Christkindlmarket, and the Mile High drone show are already on the map. Dec 10 Chaffee County Hallmark-town reel (skipped; ~2 hours). Dec 8 posts were already scrubbed.
+  - @destinationswithdrew: Dec 8 Golden Candlelight Walk recap and The Golden Hotel (the walk was Dec 4, already past and already on the map; hotel stay, not pinned). No newer posts.
+- Destinations with Drew Facebook (facebookexternalhit UA): og:title/og:description readable (profile only, "Colorado based", 113,511 followers). Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events: only the Dec 3 neighborhood meeting. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as before. Other programs are for adults or ages 8+. Food Trucks and Fireworks page is the Nov 6 one-time event. Olde Town Arvada events page: "No events at the moment."
+- Days.in.denver beehiiv: the sitemap's newest issues are still the December newsletter (scrubbed Dec 2) and the holiday guide.
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: no captions (generic or profile title only). Facebook (other accounts): og title only; captions login-walled; none guessed.
+- Closed/moved check: curl status on the first official link of 88 pins. Non-200s were mostly bot-block 403s, plus the same four 404s noted Dec 9 (Downtown Aquarium exhibits, City of Golden parks index, Englewood Farm & Train, Butterfly Pavilion Crawl-o-ween) and two Broomfield timeouts. Link rot only. No closure or move found.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins (1)**
+- George M. Wallace Park, Goldsmith Gulch Trail, Denver 80237: Days.in.denver's favorite sledding spot; gentle sledding hills along the creek, plus a playground (Days Dec 10; Colorado Parent) (~35 min, farther than 30 min)
+
+**Updated pins (1)**
+- Little Monkey Bizness (Westminster): added the CKAR Dec 9 indoor-play reel
+
+**New events (3)**
+- Sun Dec 13 & Sun Dec 20, 11am–4pm: Santa at the Station, free Santa and Mrs. Claus visits in the Great Hall, Denver Union Station (Little Rad Dec 11) (~19 min)
+- Sat Dec 12 & Sun Dec 13, 11am–4pm: Mistletoe Market at Dairy Block, free; Cindy Lou Who storytime at 11, 12, and 1 (Little Rad Dec 11) (~19 min)
+- Sat Dec 19, 1–5pm: Free family photos with Santa at Larimer Lights, Larimer Square (Little Rad Dec 11) (~21 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-09 Mon/Wed/Fri pass)
 
 **Checked**

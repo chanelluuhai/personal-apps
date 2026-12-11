@@ -53,8 +53,8 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-12-09",
-    "scrub_window": "2026-12-09 Mon/Wed/Fri pass: Instagram posts from Dec 6–9 via public profile embeds (Days, CKAR, CML, Little Rad, and Destinations with Drew; the Colorado Kids Explore embed was login-walled again), plus the City of Arvada calendar (December list view), Olde Town Arvada events, the Days beehiiv sitemap, the Little Rad site feed, and the Destinations with Drew FB og meta. New event: Karaoke, Carols & Cocoa at Aspen Grove, Littleton, Fri Dec 11 & 18 (Days Dec 7). Days Dec 9 link added to Zoo Lights. No new pins and no closures found. Facebook and TikTok captions were login-walled.",
+    "updated": "2026-12-11",
+    "scrub_window": "2026-12-11 Mon/Wed/Fri pass: Instagram posts from Dec 9–11 via public profile embeds (Days, CKAR, CML, Little Rad, and Destinations with Drew; the Colorado Kids Explore embed was login-walled again), plus the City of Arvada calendar (December list view), Olde Town Arvada events, the Days beehiiv sitemap, the Little Rad site feed, and the Destinations with Drew FB og meta. New pin: George M. Wallace Park sledding (Days Dec 10). New events: Santa at the Station Dec 13 & 20, Mistletoe Market at Dairy Block Dec 12–13, and free family Santa photos at Larimer Lights Dec 19 (Little Rad Dec 11). CKAR Dec 9 link added to Little Monkey Bizness. No closures found. Facebook and TikTok captions were login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
   "places": [
@@ -4395,9 +4395,10 @@
       "lng": -104.993923,
       "address": "14693 Orchard Pkwy, Westminster, CO 80023 (The Orchard Town Center)",
       "why": "Colorado Mama Life Oct 28 mom-owned playdate spots list. Indoor soft play with slides, bounce house, a crawler area, an art room, and a coffee bar. Drop-in open play, no reservation.",
-      "source": "Colorado Mama Life (@coloradomamalife) Instagram post 2026-10-28; Little Monkey Bizness website",
+      "source": "Colorado Mama Life (@coloradomamalife) Instagram post 2026-10-28; Little Monkey Bizness website; Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-09",
       "source_accounts": [
-        "@coloradomamalife"
+        "@coloradomamalife",
+        "@coloradokidsarerad"
       ],
       "links": [
         {
@@ -4411,11 +4412,15 @@
         {
           "label": "Open play rules & prices",
           "url": "https://westminster.monkeybizness.com/open-play/"
+        },
+        {
+          "label": "CKAR: Little Monkey Bizness indoor play (Dec 9)",
+          "url": "https://www.instagram.com/p/DgwIa87RANY/"
         }
       ],
       "hours": "Open play Mon 9 AM–5 PM, Tue–Thu and Sat–Sun 9 AM–1 PM, Fri 9 AM–4 PM (per website; call 303-252-9999 to confirm)",
       "cost": "9–23 months $14, ages 2–10 $17, adults $5; $12 kids on Tuesdays",
-      "toddler_notes": "Socks required for kids and adults; fill out the waiver online first. Morning-only most days, so it fits before his ~2pm nap wake-up window best as a morning outing. Same-day re-entry allowed.",
+      "toddler_notes": "Socks required for kids and adults; fill out the waiver online first. Morning-only most days, so it fits before his ~2pm nap wake-up window best as a morning outing. Same-day re-entry allowed. CKAR Dec 9 calls it one of the best indoor play spots for toddlers, with enclosed play spaces, a separate toddler play area, and a café.",
       "tags": [
         "indoor",
         "indoor-play",
@@ -5147,6 +5152,43 @@
       "farther_than_30min": false,
       "approx_drive_minutes": 19,
       "straight_line_miles": 7.9
+    },
+    {
+      "id": "george-wallace-park",
+      "name": "George M. Wallace Park (sledding, Denver Tech Center)",
+      "lat": 39.6282793,
+      "lng": -104.8903561,
+      "address": "George M. Wallace Park, along Goldsmith Gulch Trail, Denver, CO 80237 (near S Yosemite St)",
+      "why": "Days.in.denver Dec 10 photo carousel: \"this is Wallace Park, and it's our favorite spot to sled.\" Colorado Parent lists George Wallace Park among Denver's best sledding hills, with sledding hills along Goldsmith Gulch. The park also has a playground, slides, and swings.",
+      "source": "Days.in.denver (@days.in.denver) Instagram post 2026-12-10; Colorado Parent sledding-hills guide",
+      "source_accounts": [
+        "@days.in.denver"
+      ],
+      "links": [
+        {
+          "label": "Days.in.denver: photo carousel, Wallace Park sledding (Dec 10)",
+          "url": "https://www.instagram.com/p/DgxcrtIjPaL/"
+        },
+        {
+          "label": "Colorado Parent: best sledding hills in Denver",
+          "url": "https://coloradoparent.com/the-best-sledding-hills-in-denver/"
+        }
+      ],
+      "hours": "City park (daylight hours)",
+      "cost": "Free",
+      "toddler_notes": "Sledding depends on snow. Colorado Parent describes the hills as gentle and rolling along the creek, but watch for trees. There's a playground for days without snow. Street parking nearby.",
+      "tags": [
+        "park",
+        "playground",
+        "outdoor",
+        "free",
+        "seasonal",
+        "denver"
+      ],
+      "drive_note": "~35 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~18.4 mi straight-line)",
+      "farther_than_30min": true,
+      "approx_drive_minutes": 35,
+      "straight_line_miles": 18.4
     }
   ]
 }

@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-09  
+Updated: 2026-12-11  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 120
+Places: 121
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -1180,13 +1180,14 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - **Address:** 14693 Orchard Pkwy, Westminster, CO 80023 (The Orchard Town Center)
 - **Drive:** ~31 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~13.0 mi straight-line)
 - **Why:** Colorado Mama Life Oct 28 mom-owned playdate spots list. Indoor soft play with slides, bounce house, a crawler area, an art room, and a coffee bar. Drop-in open play, no reservation.
-- **Source:** Colorado Mama Life (@coloradomamalife) Instagram post 2026-10-28; Little Monkey Bizness website
+- **Source:** Colorado Mama Life (@coloradomamalife) Instagram post 2026-10-28; Little Monkey Bizness website; Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-09
 - **Hours:** Open play Mon 9 AM–5 PM, Tue–Thu and Sat–Sun 9 AM–1 PM, Fri 9 AM–4 PM (per website; call 303-252-9999 to confirm)
 - **Cost:** 9–23 months $14, ages 2–10 $17, adults $5; $12 kids on Tuesdays
-- **Toddler tip:** Socks required for kids and adults; fill out the waiver online first. Morning-only most days, so it fits before his ~2pm nap wake-up window best as a morning outing. Same-day re-entry allowed.
+- **Toddler tip:** Socks required for kids and adults; fill out the waiver online first. Morning-only most days, so it fits before his ~2pm nap wake-up window best as a morning outing. Same-day re-entry allowed. CKAR Dec 9 calls it one of the best indoor play spots for toddlers, with enclosed play spaces, a separate toddler play area, and a café.
 - [Colorado Mama Life mom-owned playdates post (Oct 28)](https://www.instagram.com/p/DfDz8UHxBwB/)
 - [Little Monkey Bizness Westminster](https://www.littlemonkeybizness.com/location/westminster)
 - [Open play rules & prices](https://westminster.monkeybizness.com/open-play/)
+- [CKAR: Little Monkey Bizness indoor play (Dec 9)](https://www.instagram.com/p/DgwIa87RANY/)
 
 ## Junkyard Social Club (Boulder) (FARTHER)
 
@@ -1408,6 +1409,18 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [CKAR: 5 free Colorado adventures (Nov 27)](https://www.instagram.com/p/DgP-S9OkWOl/)
 - [CPW: Eldorado Canyon trails](https://cpw.state.co.us/state-parks/eldorado-canyon-state-park/eldorado-canyon-state-park-activities-trails)
 - [AllTrails: Fowler Trail](https://www.alltrails.com/trail/us/colorado/fowler-trail)
+
+## George M. Wallace Park (sledding, Denver Tech Center) (FARTHER)
+
+- **Address:** George M. Wallace Park, along Goldsmith Gulch Trail, Denver, CO 80237 (near S Yosemite St)
+- **Drive:** ~35 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~18.4 mi straight-line)
+- **Why:** Days.in.denver Dec 10 photo carousel: "this is Wallace Park, and it's our favorite spot to sled." Colorado Parent lists George Wallace Park among Denver's best sledding hills, with sledding hills along Goldsmith Gulch. The park also has a playground, slides, and swings.
+- **Source:** Days.in.denver (@days.in.denver) Instagram post 2026-12-10; Colorado Parent sledding-hills guide
+- **Hours:** City park (daylight hours)
+- **Cost:** Free
+- **Toddler tip:** Sledding depends on snow. Colorado Parent describes the hills as gentle and rolling along the creek, but watch for trees. There's a playground for days without snow. Street parking nearby.
+- [Days.in.denver: photo carousel, Wallace Park sledding (Dec 10)](https://www.instagram.com/p/DgxcrtIjPaL/)
+- [Colorado Parent: best sledding hills in Denver](https://coloradoparent.com/the-best-sledding-hills-in-denver/)
 
 ## Cheyenne-Arapaho (Tsistsistas-Hinono'ei) Park (FARTHER)
 

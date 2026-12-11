@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-09",
-    "as_of": "2026-12-09",
+    "updated": "2026-12-11",
+    "as_of": "2026-12-11",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -1525,6 +1525,48 @@
       "drive_note": "~35 min from the 64th & Ward base (farther than 30 min)",
       "source": "Days.in.denver IG Dec 7 (https://www.instagram.com/p/Dgqm9dNMTqw/); aspengrovecenter.com (event + tree lot pages: https://aspengrovecenter.com/event/neighborhood-christmas-tree-co/); visitlittleton.org",
       "note": "A free outdoor holiday sing-along among the Christmas trees and lights. Come for one song or the whole evening. BARBOX sells holiday drinks, with non-alcoholic options. The tree lot (Mon–Fri 12–8, Sat–Sun 10–8 through Dec 24) sells s'mores kits. It's outdoors at night and runs close to toddler bedtime, so dress warm and go early."
+    },
+    {
+      "id": "union-station-santa-at-the-station-2026",
+      "title": "Santa at the Station: free Santa and Mrs. Claus visits",
+      "date": "2026-12-13",
+      "end_date": "2026-12-20",
+      "time": "Sundays Dec 13 & 20, 11:00 AM–4:00 PM",
+      "place": "The Great Hall, Denver Union Station, 1701 Wynkoop St, Denver, CO 80202",
+      "lat": 39.75363,
+      "lng": -105.00075,
+      "link": "https://www.denverunionstation.com/events/santa-at-the-station-2026/",
+      "drive_note": "~19 min from the 64th & Ward base",
+      "source": "Little Rad Adventure IG Dec 11 (https://www.instagram.com/p/Dg0Cyk_JeRX/); Denver Union Station",
+      "note": "Free indoor visits with Santa and Mrs. Claus in the Great Hall, first come, first served (no Express Pass this year). Santa's helpers can take a photo on your phone. Family restrooms are in the North Wing. The remaining Sundays are Dec 13 and Dec 20."
+    },
+    {
+      "id": "dairy-block-mistletoe-market-2026",
+      "title": "Mistletoe Market at Dairy Block",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "time": "Sat–Sun Dec 12–13, 11:00 AM–4:00 PM",
+      "place": "Dairy Block, 1800 Wazee St, Denver, CO 80202",
+      "lat": 39.7532187,
+      "lng": -104.9969469,
+      "link": "https://dairyblock.com/holidays-2026/",
+      "drive_note": "~19 min from the 64th & Ward base",
+      "source": "Little Rad Adventure IG Dec 11 (https://www.instagram.com/p/Dg0Cyk_JeRX/); Dairy Block Holiday on the Block",
+      "note": "Free holiday market with local vendors. For a toddler, the draw is the free Cindy Lou Who storytime of How the Grinch Stole Christmas at 11 AM, 12 PM, and 1 PM next to Crumpit Cave (first come, first served, limited space). Photos with The Mean One are $10 and run Dec 12–13, 10:30 AM–1:30 PM. Carolers sing Dec 13, 12:30–3:30 PM."
+    },
+    {
+      "id": "larimer-lights-santa-photos-2026",
+      "title": "Free family photos with Santa at Larimer Lights",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "Sat Dec 19, 1:00–5:00 PM",
+      "place": "Larimer Square, Denver, CO 80202",
+      "lat": 39.74782,
+      "lng": -104.99923,
+      "link": "https://www.larimersquare.com/larimerlights",
+      "drive_note": "~21 min from the 64th & Ward base",
+      "source": "Little Rad Adventure IG Dec 11 (https://www.instagram.com/p/Dg0Cyk_JeRX/); Larimer Square Larimer Lights",
+      "note": "Larimer Square lists complimentary family photos with Santa on Sat Dec 19, 1–5 PM, the Larimer Lights Grand Finale. Little Rad also named Dec 12, but Larimer's own Dec 12 listing is photos of pets with Santa, so Dec 19 is the family date. Larimer Lights runs Nov 27–Dec 31 with holiday lights and décor."
     }
   ]
 }
