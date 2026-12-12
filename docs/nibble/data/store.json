@@ -6948,6 +6948,108 @@
 },
 "yield": "4"
 },
+"mj-chicken-rice-soup": {
+"account": "kidfriendly.meals",
+"account_name": "Min Kwon · Kidfriendly Meals",
+"account_url": "https://www.mjandhungryman.com/",
+"category": "meal",
+"color": "#a59553",
+"creator": "kidfriendly.meals",
+"date": "2026-12-07",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:08+00:00",
+"id": "mj-chicken-rice-soup",
+"ingredients": [
+"1 tablespoon olive oil or avocado oil, divided",
+"1 small yellow onion, diced",
+"3 medium carrots, diced",
+"4 garlic cloves, minced (or 1 tablespoon)",
+"1 tablespoon freshly grated ginger",
+"1 1/2 pounds boneless, skinless chicken thighs",
+"1/4 teaspoon salt",
+"1/4 teaspoon black pepper",
+"8 cups low-sodium chicken broth (plus more asneeded)",
+"1 cup jasmine or long grain rice (rinsed)",
+"1-2 tablespoons low-sodium soy sauce",
+"freshly squeezed lemon juice, fresh cilantro or green onions, toasted sesame oil"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 40,
+"notes": [],
+"platform": "web",
+"recipePage": "r/mj-chicken-rice-soup.html",
+"recipeSourceUrl": "https://www.mjandhungryman.com/chicken-rice-soup/",
+"recipe_from": "recipe page",
+"site": "MJ and Hungryman",
+"site_url": "https://www.mjandhungryman.com/",
+"status": "ok",
+"steps": [
+"Sauté the vegetables. Heat 2 teaspoons in a large Dutch oven or stockpot over medium heat. Add the aromatics. Stir in the garlic and ginger. Cook for about 30 seconds, stirring constantly, until fragrant.",
+"Cook the chicken. Push the vegetables to the sides of the pot and add a little more oil to the center, if needed. Add the chicken thighs and season with salt and black pepper. Cook for 2–3 minutes per side, until lightly golden. The chicken doesn't need to be fully cooked at this point.",
+"Add the broth. Pour in the chicken broth and 1 tablespoon of soy sauce, scraping up any browned bits from the bottom of the pot. Bring to a gentle boil.",
+"Cook the rice. Stir in the rinsed rice. Reduce the heat to low, cover, and simmer gently for 15 minutes or so, stirring occasionally, until the rice is tender and the chicken reaches an internal temperature of 165°F. Remove from heat immediately as the rice will continue to cook and absorb the liquid.",
+"Shred the chicken. Transfer the chicken thighs to a cutting board and shred using two forks. Return the shredded chicken to the pot.",
+"Finish the soup. Stir in the toasted sesame oil and freshly squeezed lemon juice. Taste and adjust with additional lemon juice, or black pepper as needed. Add more broth if you prefer a thinner consistency.",
+"Ladle the soup into bowls and garnish with fresh cilantro or sliced green onions. Serve warm!"
+],
+"summary": "This easy one-pot chicken and rice soup is made with tender chicken, vegetables, fresh ginger, garlic, and lemon for a nourishing family meal.",
+"tags": [
+"lunch",
+"dinner",
+"one pot"
+],
+"thumb": "thumbs/mj-chicken-rice-soup.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 40 min total",
+"title": "Chicken and Rice Soup",
+"url": "https://www.mjandhungryman.com/chicken-rice-soup/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-12-07",
+"description": "This easy one-pot chicken and rice soup is made with tender chicken, vegetables, fresh ginger, garlic, and lemon for a nourishing family meal.",
+"image": "https://www.mjandhungryman.com/wp-content/uploads/2026/12/Chicken-rice-soup.jpg",
+"ingredients": [
+"1 tablespoon olive oil or avocado oil, divided",
+"1 small yellow onion, diced",
+"3 medium carrots, diced",
+"4 garlic cloves, minced (or 1 tablespoon)",
+"1 tablespoon freshly grated ginger",
+"1 1/2 pounds boneless, skinless chicken thighs",
+"1/4 teaspoon salt",
+"1/4 teaspoon black pepper",
+"8 cups low-sodium chicken broth (plus more asneeded)",
+"1 cup jasmine or long grain rice (rinsed)",
+"1-2 tablespoons low-sodium soy sauce",
+"freshly squeezed lemon juice, fresh cilantro or green onions, toasted sesame oil"
+],
+"keywords": [
+"chicken rice soup"
+],
+"minutes": 40,
+"name": "Chicken and Rice Soup",
+"recipeCategory": [
+"lunch, dinner"
+],
+"steps": [
+"Sauté the vegetables. Heat 2 teaspoons in a large Dutch oven or stockpot over medium heat. Add the aromatics. Stir in the garlic and ginger. Cook for about 30 seconds, stirring constantly, until fragrant.",
+"Cook the chicken. Push the vegetables to the sides of the pot and add a little more oil to the center, if needed. Add the chicken thighs and season with salt and black pepper. Cook for 2–3 minutes per side, until lightly golden. The chicken doesn't need to be fully cooked at this point.",
+"Add the broth. Pour in the chicken broth and 1 tablespoon of soy sauce, scraping up any browned bits from the bottom of the pot. Bring to a gentle boil.",
+"Cook the rice. Stir in the rinsed rice. Reduce the heat to low, cover, and simmer gently for 15 minutes or so, stirring occasionally, until the rice is tender and the chicken reaches an internal temperature of 165°F. Remove from heat immediately as the rice will continue to cook and absorb the liquid.",
+"Shred the chicken. Transfer the chicken thighs to a cutting board and shred using two forks. Return the shredded chicken to the pot.",
+"Finish the soup. Stir in the toasted sesame oil and freshly squeezed lemon juice. Taste and adjust with additional lemon juice, or black pepper as needed. Add more broth if you prefer a thinner consistency.",
+"Ladle the soup into bowls and garnish with fresh cilantro or sliced green onions. Serve warm!"
+],
+"yield": "8"
+},
+"yield": "8"
+},
 "mj-chicken-salad-with-grapes": {
 "account": "kidfriendly.meals",
 "account_name": "Min Kwon · Kidfriendly Meals",
@@ -10305,6 +10407,103 @@
 "yield": "8"
 },
 "yield": "8"
+},
+"mj-high-protein-biscuits": {
+"account": "kidfriendly.meals",
+"account_name": "Min Kwon · Kidfriendly Meals",
+"account_url": "https://www.mjandhungryman.com/",
+"category": "sweet",
+"color": "#c3a885",
+"creator": "kidfriendly.meals",
+"date": "2026-12-10",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:07+00:00",
+"id": "mj-high-protein-biscuits",
+"ingredients": [
+"2 teaspoons olive oil",
+"3/4 cup finely chopped broccoli",
+"8 ounces breakfast sausage, chopped",
+"1 cup plain Greek yogurt (245 g, can use low or full fat)",
+"2 large eggs",
+"2 cups all purpose flour (240g)",
+"2 teaspoons baking powder",
+"1/2 teaspoon baking soda",
+"1 teaspoon garlic powder",
+"1 cup shredded cheddar cheese"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 30,
+"notes": [],
+"platform": "web",
+"recipePage": "r/mj-high-protein-biscuits.html",
+"recipeSourceUrl": "https://www.mjandhungryman.com/high-protein-biscuits/",
+"recipe_from": "recipe page",
+"site": "MJ and Hungryman",
+"site_url": "https://www.mjandhungryman.com/",
+"status": "ok",
+"steps": [
+"Preheat the oven to 375°F. Line a large baking sheet with parchment paper.",
+"Heat olive oil in a skillet over medium heat. Add the finely chopped broccoli and diced sausage and sauté for 3–5 minutes, until the broccoli is tender. Set aside to cool slightly.",
+"In a large mixing bowl, whisk together the Greek yogurt and eggs until smooth. Stir in the broccoli and sausage mixture.",
+"Add the flour, baking powder, baking soda, and garlic powder. Gently mix until just combined, then fold in the shredded cheese. The dough will be thick and sticky – don't worry, it's supposed to be that way!",
+"Using a large ice cream scoop, portion the dough onto the prepared baking sheet, leaving some space between each biscuit. Sprinkle with additional shredded cheese, if desired.",
+"Bake for 20–25 minutes, or until golden brown and cooked through. Allow to cool slightly and enjoy!"
+],
+"summary": "High protein biscuits made with Greek yogurt, breakfast sausage, cheddar cheese, and broccoli. An easy, savory breakfast for the whole family!",
+"tags": [
+"breakfast",
+"snack",
+"veggies"
+],
+"thumb": "thumbs/mj-high-protein-biscuits.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 30 min total",
+"title": "High Protein Biscuits",
+"url": "https://www.mjandhungryman.com/high-protein-biscuits/",
+"web": {
+"author": null,
+"cuisine": [
+"American"
+],
+"date": "2026-12-10",
+"description": "High protein biscuits made with Greek yogurt, breakfast sausage, cheddar cheese, and broccoli. An easy, savory breakfast for the whole family!",
+"image": "https://www.mjandhungryman.com/wp-content/uploads/2026/12/High-protein-biscuits.jpg",
+"ingredients": [
+"2 teaspoons olive oil",
+"3/4 cup finely chopped broccoli",
+"8 ounces breakfast sausage, chopped",
+"1 cup plain Greek yogurt (245 g, can use low or full fat)",
+"2 large eggs",
+"2 cups all purpose flour (240g)",
+"2 teaspoons baking powder",
+"1/2 teaspoon baking soda",
+"1 teaspoon garlic powder",
+"1 cup shredded cheddar cheese"
+],
+"keywords": [
+"protein biscuits"
+],
+"minutes": 30,
+"name": "High Protein Biscuits",
+"recipeCategory": [
+"Breakfast",
+"Snack"
+],
+"steps": [
+"Preheat the oven to 375°F. Line a large baking sheet with parchment paper.",
+"Heat olive oil in a skillet over medium heat. Add the finely chopped broccoli and diced sausage and sauté for 3–5 minutes, until the broccoli is tender. Set aside to cool slightly.",
+"In a large mixing bowl, whisk together the Greek yogurt and eggs until smooth. Stir in the broccoli and sausage mixture.",
+"Add the flour, baking powder, baking soda, and garlic powder. Gently mix until just combined, then fold in the shredded cheese. The dough will be thick and sticky – don't worry, it's supposed to be that way!",
+"Using a large ice cream scoop, portion the dough onto the prepared baking sheet, leaving some space between each biscuit. Sprinkle with additional shredded cheese, if desired.",
+"Bake for 20–25 minutes, or until golden brown and cooked through. Allow to cool slightly and enjoy!"
+],
+"yield": "9"
+},
+"yield": "9"
 },
 "mj-high-protein-egg-wraps": {
 "account": "kidfriendly.meals",
@@ -19444,6 +19643,182 @@
 },
 "yield": "16"
 },
+"pe-christmas-chocolate-bark": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#745143",
+"creator": "thepickyeater",
+"date": "2026-12-07",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:16+00:00",
+"id": "pe-christmas-chocolate-bark",
+"ingredients": [
+"10 ounces dark chocolate chunks",
+"9 ounces mini white chocolate chips",
+"3-4 dots natural red food coloring",
+"3-4 dots natural green food coloring",
+"2 tbsp Christmas Sprinkles"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 130,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-christmas-chocolate-bark.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/christmas-chocolate-bark/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Add the chocolate chunks to a glass bowl. Melt them in the microwave in 30-second increments, stirring between each time, until completely melted. I find it takes 2 to 3 increments.",
+"Line a baking sheet with parchment paper. Spread the melted dark chocolate into a rectangular shape. You can make it thin or thick, depending on your preference.",
+"While the chocolate is still wet, sprinkle the chopped pistachios, dried cranberries, and Christmas sprinkles on top. Place in the refrigerator to set for 30 minutes.",
+"While the dark chocolate bark is setting, divide the white chocolate chips into two glass bowls. For each bowl, melt the white chocolate in 30-second increments, stirring between each time, until completely melted.",
+"In one bowl, add about ten drops of green food coloring, and in the other bowl, add ten drops of red food coloring. Use a spatula to stir the color into the chocolate to achieve an even color. Add more or less coloring for a deeper or lighter hue.",
+"Spread the colored white chocolate on another baking sheet lined with parchment paper in a single layer for each.",
+"Top with Christmas sprinkles before it has time to set. Place in the refrigerator for 30 minutes to an hour to set.",
+"Once set, remove both barks from the refrigerator and break them into pieces.",
+"Place in a tin, serving bowl, or baggies to give to friends."
+],
+"summary": "This Christmas chocolate bark is an essential homemade holiday treat that I make every year. I combine rich dark chocolate with crunchy pistachios, tart dried cranberries, and festive sprinkles for a …",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-christmas-chocolate-bark.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 130 min total",
+"title": "Christmas Chocolate Bark",
+"url": "https://pickyeaterblog.com/christmas-chocolate-bark/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-07",
+"description": "This Christmas chocolate bark is an essential homemade holiday treat that I make every year. I combine rich dark chocolate with crunchy pistachios, tart dried cranberries, and festive sprinkles for a quick and easy sweet treat that can be easily customized. It works really well on a holiday dessert table and as homemade gifts.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2023/11/christmas-bark-8.jpg",
+"ingredients": [
+"10 ounces dark chocolate chunks",
+"9 ounces mini white chocolate chips",
+"3-4 dots natural red food coloring",
+"3-4 dots natural green food coloring",
+"2 tbsp Christmas Sprinkles"
+],
+"keywords": [
+"Christmas Chocolate Bark"
+],
+"minutes": 130,
+"name": "Christmas Chocolate Bark",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Add the chocolate chunks to a glass bowl. Melt them in the microwave in 30-second increments, stirring between each time, until completely melted. I find it takes 2 to 3 increments.",
+"Line a baking sheet with parchment paper. Spread the melted dark chocolate into a rectangular shape. You can make it thin or thick, depending on your preference.",
+"While the chocolate is still wet, sprinkle the chopped pistachios, dried cranberries, and Christmas sprinkles on top. Place in the refrigerator to set for 30 minutes.",
+"While the dark chocolate bark is setting, divide the white chocolate chips into two glass bowls. For each bowl, melt the white chocolate in 30-second increments, stirring between each time, until completely melted.",
+"In one bowl, add about ten drops of green food coloring, and in the other bowl, add ten drops of red food coloring. Use a spatula to stir the color into the chocolate to achieve an even color. Add more or less coloring for a deeper or lighter hue.",
+"Spread the colored white chocolate on another baking sheet lined with parchment paper in a single layer for each.",
+"Top with Christmas sprinkles before it has time to set. Place in the refrigerator for 30 minutes to an hour to set.",
+"Once set, remove both barks from the refrigerator and break them into pieces.",
+"Place in a tin, serving bowl, or baggies to give to friends."
+],
+"yield": "18"
+},
+"yield": "18"
+},
+"pe-christmas-fruit-wreath": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "finger",
+"color": "#ad8648",
+"creator": "thepickyeater",
+"date": "2026-12-12",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:12+00:00",
+"id": "pe-christmas-fruit-wreath",
+"ingredients": [
+"2 lbs green grapes",
+"4 oranges",
+"4 strawberries",
+"4 raspberries",
+"8 oz dairy free vanilla yogurt"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-christmas-fruit-wreath.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/christmas-fruit-wreath/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Cut 4 oranges into 8 slices without cutting all the way through to the bottom. this will help hold the orange slices together.",
+"Arrange the oranges around the platter. Wash grapes and remove from stems. Place grapes between the oranges. The grapes will help hold the oranges in place.",
+"Place a raspberry in the center of each orange. Place strawberries on top of the grapes.",
+"Add dairy-free vanilla yogurt to the center. Dip fruit and enjoy!"
+],
+"summary": "This Christmas fruit wreath is a fun and festive way to add fresh fruit to your holiday table. I arrange juicy green grapes, sweet sliced oranges, raspberries, and strawberries into a colorful wreath,…",
+"tags": [
+"snack",
+"sweet",
+"finger food",
+"dip & spread"
+],
+"thumb": "thumbs/pe-christmas-fruit-wreath.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Christmas Fruit Wreath",
+"url": "https://pickyeaterblog.com/christmas-fruit-wreath/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-12",
+"description": "This Christmas fruit wreath is a fun and festive way to add fresh fruit to your holiday table. I arrange juicy green grapes, sweet sliced oranges, raspberries, and strawberries into a colorful wreath, then serve it with a creamy dairy-free dip. It takes just 10 minutes to prepare and looks fantastic among a dessert spread.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/christmas-fruit-platter-2.jpg",
+"ingredients": [
+"2 lbs green grapes",
+"4 oranges",
+"4 strawberries",
+"4 raspberries",
+"8 oz dairy free vanilla yogurt"
+],
+"keywords": [
+"Christmas Fruit Platter",
+"Wreath Fruit Platter"
+],
+"minutes": 10,
+"name": "Christmas Fruit Wreath",
+"recipeCategory": [
+"Appetizer",
+"Snack"
+],
+"steps": [
+"Cut 4 oranges into 8 slices without cutting all the way through to the bottom. this will help hold the orange slices together.",
+"Arrange the oranges around the platter. Wash grapes and remove from stems. Place grapes between the oranges. The grapes will help hold the oranges in place.",
+"Place a raspberry in the center of each orange. Place strawberries on top of the grapes.",
+"Add dairy-free vanilla yogurt to the center. Dip fruit and enjoy!"
+],
+"yield": "10"
+},
+"yield": "10"
+},
 "pe-christmas-salad": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -20918,6 +21293,86 @@
 "yield": "5"
 },
 "yield": "5"
+},
+"pe-grinch-fruit-kabobs": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#cbad8f",
+"creator": "thepickyeater",
+"date": "2026-12-10",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:14+00:00",
+"id": "pe-grinch-fruit-kabobs",
+"ingredients": [
+"10 strawberries",
+"10 green grapes",
+"1 banana (cut into slices)",
+"5 vegan marshmallows (cut in half)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-grinch-fruit-kabobs.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/grinch-fruit-kabobs/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Wash the strawberries and grapes. Cut the banana into slices. Cut the tops off of the strawberries. Cut 5 vegan marshmallows in half.",
+"Place the grape on the skewer, long way through.",
+"Place banana next.",
+"Place the strawberry cut side down after the banana.",
+"Top with a marshmallow. If you choose, you can put the skewer through a red or green striped straw. Repeat for the rest of the 9 fruit skewers."
+],
+"summary": "There is no better way to bring more familiar Christmas characters to the holiday table than with these Grinch fruit kabobs. I layer green grapes, banana slices, strawberries, and vegan marshmallows o…",
+"tags": [
+"snack"
+],
+"thumb": "thumbs/pe-grinch-fruit-kabobs.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Grinch Fruit Kabobs",
+"url": "https://pickyeaterblog.com/grinch-fruit-kabobs/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-10",
+"description": "There is no better way to bring more familiar Christmas characters to the holiday table than with these Grinch fruit kabobs. I layer green grapes, banana slices, strawberries, and vegan marshmallows on skewers to create mini Grinch faces wearing Santa hats. They take just 10 minutes to make and are perfect for Christmas parties, school celebrations, or a festive afternoon with the kids.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/grinch-fruit-kabobs-15.jpg",
+"ingredients": [
+"10 strawberries",
+"10 green grapes",
+"1 banana (cut into slices)",
+"5 vegan marshmallows (cut in half)"
+],
+"keywords": [
+"Grinch Fruit Kabobs"
+],
+"minutes": 10,
+"name": "Grinch Fruit Kabobs",
+"recipeCategory": [
+"Snack"
+],
+"steps": [
+"Wash the strawberries and grapes. Cut the banana into slices. Cut the tops off of the strawberries. Cut 5 vegan marshmallows in half.",
+"Place the grape on the skewer, long way through.",
+"Place banana next.",
+"Place the strawberry cut side down after the banana.",
+"Top with a marshmallow. If you choose, you can put the skewer through a red or green striped straw. Repeat for the rest of the 9 fruit skewers."
+],
+"yield": "10"
+},
+"yield": "10"
 },
 "pe-halloween-chocolate-apples": {
 "account": "thepickyeater",
@@ -25871,6 +26326,103 @@
 },
 "yield": "4"
 },
+"pe-reindeer-energy-bites": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "finger",
+"color": "#806d5d",
+"creator": "thepickyeater",
+"date": "2026-12-10",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:13+00:00",
+"id": "pe-reindeer-energy-bites",
+"ingredients": [
+"1 cup pitted dates",
+"1 cup rolled oats",
+"1 cup almond flour (blanched)",
+"1/3 cup cocoa powder",
+"1/2 tsp cinnamon",
+"1/4 tsp fine sea salt",
+"1 tsp vanilla extract",
+"pomegranate seeds",
+"pretzels (broken in half)",
+"mini chocolate chips"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 15,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-reindeer-energy-bites.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/reindeer-energy-bites/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Add the dates to a bowl of warm water. Allow to sit for 5 minutes until softened, then drain.",
+"Add the almond flour, rolled oats, cocoa powder, cinnamon, salt, softened and drained dates, and vanilla extract to a food processor. Pulse until the ingredients are combined. If the mixture is too dry, add a tablespoon of warm water one at a time until the ingredients are incorporated.",
+"Transfer the mixture to a bowl.",
+"Use a tablespoon to scoop the dough, and use your hands to roll the mixture into a ball.",
+"Add a pomegranate seed to the center of the ball for the nose and one pretzel broken in half for the antlers.",
+"Add mini chocolate chips for the eyes. Serve chilled or at room temperature."
+],
+"summary": "Every December, I make these reindeer energy bites with sweet Medjool dates, rich cocoa powder, and hearty rolled oats for a festive snack my kids always get excited about. Ready in just 15 minutes, t…",
+"tags": [
+"breakfast",
+"snack",
+"sweet",
+"finger food"
+],
+"thumb": "thumbs/pe-reindeer-energy-bites.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 15 min total",
+"title": "Reindeer Energy Bites",
+"url": "https://pickyeaterblog.com/reindeer-energy-bites/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-10",
+"description": "Every December, I make these reindeer energy bites with sweet Medjool dates, rich cocoa powder, and hearty rolled oats for a festive snack my kids always get excited about. Ready in just 15 minutes, they are chocolatey, naturally sweet, and completely no-bake.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/12/reindeer-energy-bites-9.jpg",
+"ingredients": [
+"1 cup pitted dates",
+"1 cup rolled oats",
+"1 cup almond flour (blanched)",
+"1/3 cup cocoa powder",
+"1/2 tsp cinnamon",
+"1/4 tsp fine sea salt",
+"1 tsp vanilla extract",
+"pomegranate seeds",
+"pretzels (broken in half)",
+"mini chocolate chips"
+],
+"keywords": [
+"reindeer energy bites"
+],
+"minutes": 15,
+"name": "Reindeer Energy Bites",
+"recipeCategory": [
+"Snack"
+],
+"steps": [
+"Add the dates to a bowl of warm water. Allow to sit for 5 minutes until softened, then drain.",
+"Add the almond flour, rolled oats, cocoa powder, cinnamon, salt, softened and drained dates, and vanilla extract to a food processor. Pulse until the ingredients are combined. If the mixture is too dry, add a tablespoon of warm water one at a time until the ingredients are incorporated.",
+"Transfer the mixture to a bowl.",
+"Use a tablespoon to scoop the dough, and use your hands to roll the mixture into a ball.",
+"Add a pomegranate seed to the center of the ball for the nose and one pretzel broken in half for the antlers.",
+"Add mini chocolate chips for the eyes. Serve chilled or at room temperature."
+],
+"yield": "16"
+},
+"yield": "16"
+},
 "pe-rice-cooker-cilantro-lime-rice": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -29130,6 +29682,108 @@
 },
 "yield": "9"
 },
+"pe-vegan-cranberry-cookies": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#9e7c5a",
+"creator": "thepickyeater",
+"date": "2026-12-08",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:19+00:00",
+"id": "pe-vegan-cranberry-cookies",
+"ingredients": [
+"2 1/2 cups blanched Almond Flour",
+"1/2 cup coconut sugar",
+"1 tsp baking soda",
+"1/2 tsp salt",
+"1/2 cup Raw Almond Butter",
+"1/3 cup Organic Pure Maple Syrup",
+"1/2 cup Unsweetened Original Almond Milk",
+"2 tsp Pure Vanilla Extract",
+"1/2 cup Dried Cranberries (reduced sugar)",
+"1/2 cup Pistachios (shelled and chopped)",
+"1/2 cup rolled oats"
+],
+"kind": "creator",
+"mealPrep": true,
+"mealPrep_basis": [
+"batch"
+],
+"minutes": 30,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-cranberry-cookies.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-cranberry-cookies/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat the oven to 350° F. Line cookie sheets with parchment paper. That is normal.",
+"In a medium mixing bowl, combine the dry ingredients, rolled oats, almond flour, coconut sugar, baking soda, and salt.",
+"In a large mixing bowl, combine the wet ingredients, almond butter, maple syrup, almond milk, and vanilla extract.",
+"Gently fold the dry ingredients into the wet ingredients. The dough will be very sticky.",
+"Fold in the cranberries and pistachios. Refrigerate the cookie dough for 30 minutes.",
+"Using a tablespoon cookie scoop or a spoon, scoop out about one tablespoon of the cookie dough and place it on the parchment-lined cookie sheets two inches apart.",
+"Bake for 10 minutes until golden brown. Allow the cookies to sit on the baking sheet for 2 to 3 minutes before transferring them to a cooling rack to cool completely."
+],
+"summary": "Holiday baking gets extra festive with these vegan cranberry cookies packed with almond flour, dried cranberries, and chopped pistachios. I can have a batch ready in just 30 minutes, and every cookie …",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-cranberry-cookies.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 30 min total",
+"title": "Vegan Cranberry Cookies",
+"url": "https://pickyeaterblog.com/vegan-cranberry-cookies/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-08",
+"description": "Holiday baking gets extra festive with these vegan cranberry cookies packed with almond flour, dried cranberries, and chopped pistachios. I can have a batch ready in just 30 minutes, and every cookie has a soft and chewy center with little bursts of sweet cranberry throughout. They are gluten-free and oil-free, making them a smart addition to my Christmas dessert tray.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/10/vegan-cranberry-cookies-7-1.jpg",
+"ingredients": [
+"2 1/2 cups blanched Almond Flour",
+"1/2 cup coconut sugar",
+"1 tsp baking soda",
+"1/2 tsp salt",
+"1/2 cup Raw Almond Butter",
+"1/3 cup Organic Pure Maple Syrup",
+"1/2 cup Unsweetened Original Almond Milk",
+"2 tsp Pure Vanilla Extract",
+"1/2 cup Dried Cranberries (reduced sugar)",
+"1/2 cup Pistachios (shelled and chopped)",
+"1/2 cup rolled oats"
+],
+"keywords": [
+"vegan cranberry cookies",
+"vegan cranberry pistachio cookies"
+],
+"minutes": 30,
+"name": "Vegan Cranberry Cookies",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Preheat the oven to 350° F. Line cookie sheets with parchment paper. That is normal.",
+"In a medium mixing bowl, combine the dry ingredients, rolled oats, almond flour, coconut sugar, baking soda, and salt.",
+"In a large mixing bowl, combine the wet ingredients, almond butter, maple syrup, almond milk, and vanilla extract.",
+"Gently fold the dry ingredients into the wet ingredients. The dough will be very sticky.",
+"Fold in the cranberries and pistachios. Refrigerate the cookie dough for 30 minutes.",
+"Using a tablespoon cookie scoop or a spoon, scoop out about one tablespoon of the cookie dough and place it on the parchment-lined cookie sheets two inches apart.",
+"Bake for 10 minutes until golden brown. Allow the cookies to sit on the baking sheet for 2 to 3 minutes before transferring them to a cooling rack to cool completely."
+],
+"yield": "24"
+},
+"yield": "24"
+},
 "pe-vegan-cranberry-sauce": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -29405,6 +30059,230 @@
 "yield": "6"
 },
 "yield": "6"
+},
+"pe-vegan-gingerbread-crinkle-cookies": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#7d6f61",
+"creator": "thepickyeater",
+"date": "2026-12-12",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:17+00:00",
+"id": "pe-vegan-gingerbread-crinkle-cookies",
+"ingredients": [
+"1 flax egg (1 tbsp ground flax + 2 tbsp water)",
+"3/4 cups vegan butter (softened)",
+"1 cup brown sugar (packed)",
+"1/4 cup dark molasses",
+"2 1/2 cups all-purpose flour (or gluten-free 1:1 baking flour)",
+"1 tsp baking powder",
+"2 tsp baking soda",
+"1 tsp ground nutmeg",
+"1 tsp ground ginger",
+"1 tsp ground cinnamon",
+"1/4 tsp fine sea salt",
+"1 cup cane sugar (for rolling cookie dough balls)",
+"1 cup powdered sugar (for rolling the cookie dough balls)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 140,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-gingerbread-crinkle-cookies.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-gingerbread-crinkle-cookies/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Whisk together the ground flax and water, and allow to sit for 1-2 minutes.",
+"Cream the room-temperature butter and brown sugar until light and fluffy, about 2 minutes.",
+"Add the flax egg and molasses to the butter and sugar. Mix until combined.",
+"Add the baking powder, baking soda, nutmeg, ginger, cinnamon, and salt. Fold together to combine.",
+"Add the flour a half a cup at a time.",
+"Cover and refrigerate the dough for 2 hours.",
+"Remove the dough from the refrigerator. Preheat the oven to 375°F. Line a baking sheet with parchment paper.",
+"Roll the dough into 1-inch balls, and then roll the balls in cane sugar and then the powdered sugar.",
+"Place the balls on the prepared baking sheet 2 inches apart.",
+"Bake for 9-10 minutes or until flattened, crackling, and golden brown.",
+"Cool the cookies on the baking sheet for 5 minutes, before transferring to a wire rack to cool completely."
+],
+"summary": "If you want your house to smell like Christmas, no matter what time of year it is, make these gingerbread crinkle cookies. I use warm spices like ginger, rich molasses, and sweet brown sugar to bake c…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-gingerbread-crinkle-cookies.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 140 min total",
+"title": "Vegan Gingerbread Crinkle Cookies",
+"url": "https://pickyeaterblog.com/vegan-gingerbread-crinkle-cookies/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-12",
+"description": "If you want your house to smell like Christmas, no matter what time of year it is, make these gingerbread crinkle cookies. I use warm spices like ginger, rich molasses, and sweet brown sugar to bake cookies with tender centers and crackly, sugar-coated tops.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/12/gingerbread-crinkle-cookies-5.jpg",
+"ingredients": [
+"1 flax egg (1 tbsp ground flax + 2 tbsp water)",
+"3/4 cups vegan butter (softened)",
+"1 cup brown sugar (packed)",
+"1/4 cup dark molasses",
+"2 1/2 cups all-purpose flour (or gluten-free 1:1 baking flour)",
+"1 tsp baking powder",
+"2 tsp baking soda",
+"1 tsp ground nutmeg",
+"1 tsp ground ginger",
+"1 tsp ground cinnamon",
+"1/4 tsp fine sea salt",
+"1 cup cane sugar (for rolling cookie dough balls)",
+"1 cup powdered sugar (for rolling the cookie dough balls)"
+],
+"keywords": [
+"gingerbread crinkle cookies",
+"vegan gingerbread crinkle cookies"
+],
+"minutes": 140,
+"name": "Vegan Gingerbread Crinkle Cookies",
+"recipeCategory": [
+"cookies",
+"Dessert"
+],
+"steps": [
+"Whisk together the ground flax and water, and allow to sit for 1-2 minutes.",
+"Cream the room-temperature butter and brown sugar until light and fluffy, about 2 minutes.",
+"Add the flax egg and molasses to the butter and sugar. Mix until combined.",
+"Add the baking powder, baking soda, nutmeg, ginger, cinnamon, and salt. Fold together to combine.",
+"Add the flour a half a cup at a time.",
+"Cover and refrigerate the dough for 2 hours.",
+"Remove the dough from the refrigerator. Preheat the oven to 375°F. Line a baking sheet with parchment paper.",
+"Roll the dough into 1-inch balls, and then roll the balls in cane sugar and then the powdered sugar.",
+"Place the balls on the prepared baking sheet 2 inches apart.",
+"Bake for 9-10 minutes or until flattened, crackling, and golden brown.",
+"Cool the cookies on the baking sheet for 5 minutes, before transferring to a wire rack to cool completely."
+],
+"yield": "20"
+},
+"yield": "20"
+},
+"pe-vegan-gingerbread-loaf": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#a47555",
+"creator": "thepickyeater",
+"date": "2026-12-08",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-12T15:46:18+00:00",
+"id": "pe-vegan-gingerbread-loaf",
+"ingredients": [
+"2 cups whole wheat flour",
+"1 tsp baking soda",
+"1/2 tsp baking powder",
+"1/2 cup date sugar",
+"2 tsp ginger",
+"1 tsp cinnamon",
+"1/2 tsp cloves",
+"1/2 tsp nutmeg",
+"1/4 tsp salt",
+"1/3 cup unsulphured molasses",
+"1 1/4 cup warm water",
+"1/3 cup applesauce",
+"1 tbsp apple cider vinegar",
+"1 tsp vanilla",
+"1/4 cup chopped pecans"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 55,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-gingerbread-loaf.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-gingerbread-loaf/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat oven to 350° F. Line your loaf pan with parchment paper.",
+"In a medium mixing bowl, combine warm water and molasses in a medium size bowl. Stir until combined. Add the applesauce, vanilla, and apple cider vinegar.",
+"Combine the flour, baking soda, baking powder, salt, ginger, cinnamon, cloves, nutmeg, and date sugar in a large bowl.",
+"Slowly add the wet ingredients to bowl of dry ingredients, stirring until just combined. Do not over stir.",
+"Pour the batter into your prepared loaf pan. Sprinkle with chopped pecans on top, pressing gently to help them stick.",
+"Bake for 40-45 minutes or until a toothpick inserted comes out clean.",
+"Allow the loaf to cool in the pan for 10 minutes. Run a knife along the sides of the pan to help to loosen the loaf. Cool completely on a wire rack before slicing and serving."
+],
+"summary": "This vegan gingerbread loaf with chopped pecans combines whole wheat flour, rich molasses, and warming spices for a tender quick bread with a classic holiday flavor. I top mine with chopped pecans for…",
+"tags": [
+"breakfast",
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-gingerbread-loaf.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 55 min total",
+"title": "Vegan Gingerbread Loaf",
+"url": "https://pickyeaterblog.com/vegan-gingerbread-loaf/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-08",
+"description": "This vegan gingerbread loaf with chopped pecans combines whole wheat flour, rich molasses, and warming spices for a tender quick bread with a classic holiday flavor. I top mine with chopped pecans for a little crunch, and I have the whole loaf ready in just under an hour.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/11/gingerbread-loaf-10.jpg",
+"ingredients": [
+"2 cups whole wheat flour",
+"1 tsp baking soda",
+"1/2 tsp baking powder",
+"1/2 cup date sugar",
+"2 tsp ginger",
+"1 tsp cinnamon",
+"1/2 tsp cloves",
+"1/2 tsp nutmeg",
+"1/4 tsp salt",
+"1/3 cup unsulphured molasses",
+"1 1/4 cup warm water",
+"1/3 cup applesauce",
+"1 tbsp apple cider vinegar",
+"1 tsp vanilla",
+"1/4 cup chopped pecans"
+],
+"keywords": [
+"healthy gingerbread loaf",
+"vegan gingerbead loaf"
+],
+"minutes": 55,
+"name": "Vegan Gingerbread Loaf",
+"recipeCategory": [
+"Breakfast",
+"Dessert",
+"Snack"
+],
+"steps": [
+"Preheat oven to 350° F. Line your loaf pan with parchment paper.",
+"In a medium mixing bowl, combine warm water and molasses in a medium size bowl. Stir until combined. Add the applesauce, vanilla, and apple cider vinegar.",
+"Combine the flour, baking soda, baking powder, salt, ginger, cinnamon, cloves, nutmeg, and date sugar in a large bowl.",
+"Slowly add the wet ingredients to bowl of dry ingredients, stirring until just combined. Do not over stir.",
+"Pour the batter into your prepared loaf pan. Sprinkle with chopped pecans on top, pressing gently to help them stick.",
+"Bake for 40-45 minutes or until a toothpick inserted comes out clean.",
+"Allow the loaf to cool in the pan for 10 minutes. Run a knife along the sides of the pan to help to loosen the loaf. Cool completely on a wire rack before slicing and serving."
+],
+"yield": "12"
+},
+"yield": "12"
 },
 "pe-vegan-gluten-free-drop-biscuits": {
 "account": "thepickyeater",
@@ -47708,6 +48586,18 @@
 "time_basis": "",
 "title": "Pineapple Cucumber Smoothie",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7298840790061796654",
+"video": {
+"checked_at": "2026-12-12T15:48:42+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7298841906606296362": {
@@ -47745,6 +48635,18 @@
 "time_basis": "",
 "title": "Lasagna Rolls",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7298841906606296362",
+"video": {
+"checked_at": "2026-12-12T15:48:45+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7298843246065782062": {
@@ -47793,10 +48695,13 @@
 "color": "#b69e7f",
 "creator": "thepickyeater",
 "date": "2023-11-08",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:19+00:00",
 "id": "tt-7299186581397589291",
-"ingredients": [],
+"ingredients": [
+"butter",
+"cream"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -47806,7 +48711,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -47821,6 +48726,21 @@
 "time_basis": "",
 "title": "Cookie Butter Ice Cream",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7299186581397589291",
+"video": {
+"checked_at": "2026-12-12T15:48:35+00:00",
+"ingredients": [
+"butter",
+"cream"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7299187616400936235": {
@@ -47858,6 +48778,18 @@
 "time_basis": "",
 "title": "Flourless Gluten Free Brownies",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7299187616400936235",
+"video": {
+"checked_at": "2026-12-12T15:48:39+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7303649476231630126": {
@@ -47897,6 +48829,18 @@
 "time_basis": "",
 "title": "Spicy Spaghetti Sauce",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7303649476231630126",
+"video": {
+"checked_at": "2026-12-12T15:48:17+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7303650787446541611": {
@@ -47936,6 +48880,18 @@
 "time_basis": "",
 "title": "Savory Vegetable muffins",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7303650787446541611",
+"video": {
+"checked_at": "2026-12-12T15:48:22+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7303651816401603883": {
@@ -47947,10 +48903,13 @@
 "color": "#9a8371",
 "creator": "thepickyeater",
 "date": "2023-11-20",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:17+00:00",
 "id": "tt-7303651816401603883",
-"ingredients": [],
+"ingredients": [
+"lentils",
+"rice"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -47960,7 +48919,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -47973,6 +48932,21 @@
 "time_basis": "",
 "title": "Lentils And Brown Rice",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7303651816401603883",
+"video": {
+"checked_at": "2026-12-12T15:48:25+00:00",
+"ingredients": [
+"lentils",
+"rice"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7303653862706023723": {
@@ -48049,6 +49023,18 @@
 "time_basis": "",
 "title": "Hearty Vegetable Stew",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7303654995990187307",
+"video": {
+"checked_at": "2026-12-12T15:48:28+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7303656089646566698": {
@@ -48086,6 +49072,18 @@
 "time_basis": "",
 "title": "Indian Lentil Stew",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7303656089646566698",
+"video": {
+"checked_at": "2026-12-12T15:48:32+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7309219923992071470": {
@@ -48162,6 +49160,18 @@
 "time_basis": "",
 "title": "Muffin Mix Pancakes",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7309221780122635562",
+"video": {
+"checked_at": "2026-12-12T15:48:04+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7309222678706113834": {
@@ -48238,6 +49248,18 @@
 "time_basis": "",
 "title": "Veggie Wrap",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7309223948233837867",
+"video": {
+"checked_at": "2026-12-12T15:48:08+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7309225024848727339": {
@@ -48275,6 +49297,18 @@
 "time_basis": "",
 "title": "Gluten Free Lasagna with Polenta and Vegetables",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7309225024848727339",
+"video": {
+"checked_at": "2026-12-12T15:48:11+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7309226651789921582": {
@@ -48312,6 +49346,18 @@
 "time_basis": "",
 "title": "Potato Fritters",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7309226651789921582",
+"video": {
+"checked_at": "2026-12-12T15:48:15+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7311461508649700651": {
@@ -48354,6 +49400,18 @@
 "time_basis": "",
 "title": "I made the viral YoBaby Yogurt Pops, and here are simple steps",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7311461508649700651",
+"video": {
+"checked_at": "2026-12-12T15:48:00+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "I had to try the baby yogurt pops that has gone viral while you need a fruit and yogurt mixing your baby's favorite fruit insert a popsicle stick freeze for a few hours and serve it was Zen's very first time trying a popsicle and she had so much fun enjoying this easy frozen treat",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7311811481375509806": {
@@ -48393,6 +49451,18 @@
 "time_basis": "",
 "title": "Funfetti Cake Pops",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7311811481375509806",
+"video": {
+"checked_at": "2026-12-12T15:47:52+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7311812870881414446": {
@@ -48404,10 +49474,13 @@
 "color": "#ae9475",
 "creator": "thepickyeater",
 "date": "2023-12-12",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:14+00:00",
 "id": "tt-7311812870881414446",
-"ingredients": [],
+"ingredients": [
+"lemon",
+"ginger"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -48417,7 +49490,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -48430,6 +49503,21 @@
 "time_basis": "",
 "title": "Lemon Ginger Turmeric Shots",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7311812870881414446",
+"video": {
+"checked_at": "2026-12-12T15:47:55+00:00",
+"ingredients": [
+"lemon",
+"ginger"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7345189947294354731": {
@@ -48562,10 +49650,15 @@
 "color": "#93887c",
 "creator": "mini.tiger.zen",
 "date": "2024-09-10",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:29+00:00",
 "id": "tt-7412847177929608490",
-"ingredients": [],
+"ingredients": [
+"rice",
+"seaweed",
+"carrots",
+"eggs"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": true,
@@ -48576,10 +49669,13 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7412847177929608490.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"All you need to do is spread a thin layer of rice on dried seaweed at strips of carrots, cucumbers, and eggs and roll tightly."
+],
 "summary": "Mini kimbap is my favorite go-to lunch option for my 2 year old toddler because it’s nutritious, easy to make, and can be customized to suit their dietary needs. Here’s a simple recipe: 1.",
 "tags": [
 "lunch",
@@ -48592,6 +49688,25 @@
 "time_basis": "",
 "title": "Mini kimbap is my favorite go-to lunch option for my 2 year old toddler…",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7412847177929608490",
+"video": {
+"checked_at": "2026-12-12T15:47:48+00:00",
+"ingredients": [
+"rice",
+"seaweed",
+"carrots",
+"eggs"
+],
+"kind": "video",
+"narration": "Let's make mini kimbap for my two-year-old. This is my favorite menu. You can customize the fillings to include vegetables and proteins that your toddler needs in their diet. All you need to do is spread a thin layer of rice on dried seaweed at strips of carrots, cucumbers, and eggs and roll tightly. I highly recommend applying sesame oil to enhance flavor. This is my go-to meal option to squeeze in more vegetables and proteins into her diet.",
+"onscreen": [],
+"steps": [
+"All you need to do is spread a thin layer of rice on dried seaweed at strips of carrots, cucumbers, and eggs and roll tightly."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7421580438969355563": {
@@ -48642,7 +49757,7 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "Picky Eater Hacks ✅ Slam the door on stressful dinners! I create easy, healthy, plant-based meals so you don’t have to! Follow for more recipes, tips, and nutrition education! #plantbasedmeals #nutritiontips #nutritiontipsoftheday #lunchboxideas #lunchboxidea #lunchboxideasforkids #nutritionhacks #nutritionhack #nutritionist #nutrisitionistapproved #nutritionists #nutrisitionistlife #plantbasedmeals #plantbasedmeal #plantbasedmealprep #pickyeater #pickyeaters #pickyeaterproblems #mealprep #mealprepideas",
-"category": "meal",
+"category": "sweet",
 "color": "#78645a",
 "creator": "thepickyeater",
 "date": "2024-10-04",
@@ -48666,7 +49781,11 @@
 "steps": [],
 "strict_food": true,
 "summary": "Picky Eater Hacks Slam the door on stressful dinners! I create easy, healthy, plant-based meals so you don’t have to!",
-"tags": [],
+"tags": [
+"snack",
+"sweet",
+"veggies"
+],
 "thumb": "thumbs/tt-7421951424151506222.webp",
 "thumb_h": 711,
 "thumb_w": 400,
@@ -48674,6 +49793,18 @@
 "time_basis": "",
 "title": "Slam the door on stressful dinners",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7421951424151506222",
+"video": {
+"checked_at": "2026-12-12T15:47:44+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If you eat your veggies, you can have all the cookies you want after for dessert. Please just try some for me. It'd make me so happy if you had a little. You don't want to eat broccoli right now? That's okay. Thank you for telling me. Why don't we learn about it instead? What does it feel like? What do you think it sounds like? You can't play until you eat everything on your plate. You're all done eating? Okay. Just let me know when you're hungry again and we can take this out of the fridge and have some more. Slam the door on stressful dinners. I create easy, healthy, plant-based meals so you don't have to. Follow for more recipes, tips, and nutrition education.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7423064669163654443": {
@@ -49122,10 +50253,14 @@
 "color": "#958b81",
 "creator": "mini.tiger.zen",
 "date": "2024-10-24",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:29+00:00",
 "id": "tt-7429415471419624746",
-"ingredients": [],
+"ingredients": [
+"zucchini",
+"eggs",
+"flour"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49134,10 +50269,14 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7429415471419624746.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"All you need to do is slice a zucchini, whisk two eggs, place zucchini slices in a plastic bag with flour to cover each slice, then dip them into the egg wash and place in the heated pan.",
+"Cook for a minute or two until they are lightly golden."
+],
 "summary": "For my toddler’s lunch today, I made a Korean traditional banchan called Hobak Jeon (Zucchini Fritters), and here’s the recipe! 1.",
 "tags": [
 "lunch",
@@ -49151,6 +50290,25 @@
 "time_basis": "says 2 min",
 "title": "For my toddler’s lunch today, I made a Korean traditional banchan called…",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7429415471419624746",
+"video": {
+"checked_at": "2026-12-12T15:47:26+00:00",
+"ingredients": [
+"zucchini",
+"eggs",
+"flour"
+],
+"kind": "video",
+"narration": "Here's a super easy and healthy toddler lunch idea. All you need to do is slice a zucchini, whisk two eggs, place zucchini slices in a plastic bag with flour to cover each slice, then dip them into the egg wash and place in the heated pan. Cook for a minute or two until they are lightly golden. And that's how you make a Korean banchan called hobakjeon.",
+"onscreen": [],
+"steps": [
+"All you need to do is slice a zucchini, whisk two eggs, place zucchini slices in a plastic bag with flour to cover each slice, then dip them into the egg wash and place in the heated pan.",
+"Cook for a minute or two until they are lightly golden."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7429744117401324842": {
@@ -49268,6 +50426,18 @@
 "time_basis": "quick",
 "title": "My background focused on health and nutrition and his on quick and easy meals",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7431228408375430443",
+"video": {
+"checked_at": "2026-12-12T15:47:22+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "with you",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7431970665520958762": {
@@ -49314,32 +50484,46 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "Pack my child’s lunch with me! 🍎 Struggling to make healthy meals your kids enjoy? I help busy parents create healthy, nutritious, plant-based meals for their family that are easy to make and taste great! Follow for more ideas on how to keep you and your family happy and healthy! #plantbasedmeals #nutritiontips #nutritiontipsoftheday #lunchboxideas #lunchboxidea #lunchboxideasforkids #nutritionhacks #nutritionhack #nutritionist #nutrisitionistapproved #nutritionists #nutrisitionistlife #plantbasedmeals #plantbasedmeal #plantbasedmealprep #pickyeater #pickyeaters #pickyeaterproblems #mealprep #mealprepideas",
-"category": "meal",
+"category": "sweet",
 "color": "#8f7e74",
 "creator": "thepickyeater",
 "date": "2024-11-01",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:08+00:00",
 "id": "tt-7432341725386968363",
-"ingredients": [],
+"ingredients": [
+"bread",
+"peanut butter",
+"almond flour",
+"crackers",
+"cheese"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": true,
 "mealPrep_basis": [
-"mealprep"
+"mealprep",
+"lunch box"
 ],
 "minutes": null,
+"mirror": {
+"caption": "Healthy Lunch Box For My 7 Year Old ✅  #shorts\nPack my child’s lunch with me! 🍎\n\nStruggling to make healthy meals your kids enjoy? I help busy parents create healthy, nutritious, plant-based meals for their family that are easy to make and taste great! Follow for more ideas on how to keep you and your family happy and healthy!  \n\n#plantbasedmeals #nutritiontips #nutritiontipsoftheday #lunchboxideas #lunchboxidea #lunchboxideasforkids #nutritionhacks #nutritionhack #nutritionist #nutrisitionistapproved #nutritionists #nutrisitionistlife #plantbasedmeals #plantbasedmeal #plantbasedmealprep #pickyeater #pickyeaters #pickyeaterproblems #mealprep #mealprepideas",
+"id": "yt-i9CjtMATF00",
+"platform": "youtube",
+"url": "https://www.youtube.com/shorts/i9CjtMATF00"
+},
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
 "summary": "Struggling to make healthy meals your kids enjoy? I help busy parents create healthy, nutritious, plant-based meals for their family that are easy to make and taste great!",
 "tags": [
-"lunch"
+"lunch",
+"snack"
 ],
 "thumb": "thumbs/tt-7432341725386968363.webp",
 "thumb_h": 711,
@@ -49348,6 +50532,24 @@
 "time_basis": "",
 "title": "Pack my child’s lunch with me",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7432341725386968363",
+"video": {
+"checked_at": "2026-12-12T15:47:18+00:00",
+"ingredients": [
+"bread",
+"peanut butter",
+"almond flour",
+"crackers",
+"cheese"
+],
+"kind": "video-partial",
+"narration": "Let's make my seven year old school lunch box together. I always start with a peanut butter sandwich because it's his favorite and I like that it gives him some whole grains, healthy fats and protein. I always use whole grain bread and all natural peanut butter. And then I always make sure to incorporate some fruits and veggies. Today we're doing pineapples and sliced cucumbers. And then I'll add some almond flour crackers and some cheese again for some protein, grains and healthy fats. And lastly, I throw in two granola bars for a little bit of sweetness and an easy snack if he's needing something after school. Struggling to make healthy meals your kids enjoy? I help busy parents create healthy, nutritious, plant-based meals for their family that are easy to make and taste great. Follow for more ideas on how to keep you and your family happy and healthy.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7433470416640920875": {
@@ -49435,14 +50637,17 @@
 "account_name": "mini.tiger.zen",
 "account_url": "https://www.tiktok.com/@mini.tiger.zen",
 "caption": "Let's make super easy, 2 ingredient green wrap in 10 min for my toddler & myself! 1. Place 2 cups of spinach and 2 eggs in a blender 2. Blend until all ingredients are smoothly blended  3. Pour the mixture into the pan, cook for 3 minutes on each side  4. Add fillings of your choice! I added cream cheese with raspberry jam #blw #babyledweaning #toddlersnackz #keto #ketorecipes #blwideas #blwrecipes #babyfood",
-"category": "meal",
+"category": "sweet",
 "color": "#8c8467",
 "creator": "mini.tiger.zen",
 "date": "2024-11-06",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:29+00:00",
 "id": "tt-7434014098418961706",
-"ingredients": [],
+"ingredients": [
+"2 cups of spinach",
+"eggs"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -49451,12 +50656,16 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7434014098418961706.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"Rep 2 cups of spinach and two eggs, blend until smooth, pour the mixture into the pan and cook for 3 minutes on both sides."
+],
 "summary": "! 1.",
 "tags": [
+"snack",
 "veggies"
 ],
 "thumb": "thumbs/tt-7434014098418961706.webp",
@@ -49466,6 +50675,23 @@
 "time_basis": "says 10 min",
 "title": "Let's make super easy, 2 ingredient green wrap in 10 min for my toddler & myself",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7434014098418961706",
+"video": {
+"checked_at": "2026-12-12T15:47:04+00:00",
+"ingredients": [
+"2 cups of spinach",
+"eggs"
+],
+"kind": "video",
+"narration": "You can make this high protein low carb rep with only two ingredients. Rep two cups of spinach and two eggs, blend until smooth, pour the mixture into the pan and cook for three minutes on both sides. I added some cream cheese with raspberry jam as fillings and enjoyed this as a quick afternoon snack with my toddler.",
+"onscreen": [],
+"steps": [
+"Rep 2 cups of spinach and two eggs, blend until smooth, pour the mixture into the pan and cook for 3 minutes on both sides."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7434583811402435886": {
@@ -49575,7 +50801,9 @@
 "steps": [],
 "strict_food": true,
 "summary": "Love baking but want to make it healthier? Follow for more family-friendly, health conscious recipes!",
-"tags": [],
+"tags": [
+"veggies"
+],
 "thumb": "thumbs/tt-7436068136970964267.webp",
 "thumb_h": 711,
 "thumb_w": 400,
@@ -49583,6 +50811,18 @@
 "time_basis": "",
 "title": "Healthy Baking Swaps",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7436068136970964267",
+"video": {
+"checked_at": "2026-12-12T15:46:56+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If you love baking, let me show you some healthy swaps you can make to make your desserts more nutritious. Swap white flour for oat flour. Swap butter for mashed avocado. Swap white sugar for coconut sugar. Swap regular chocolate chips for dark chocolate chips. Swap regular milk for almond milk. Love baking, but want to make it healthier? Follow for more family-friendly, health-conscious recipes.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7436070127893761323": {
@@ -49621,6 +50861,18 @@
 "time_basis": "",
 "title": "I use it for pizza and pasta",
 "url": "https://www.tiktok.com/@soniamazri/video/7436070127893761323",
+"video": {
+"checked_at": "2026-12-12T15:46:58+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7436562922673016110": {
@@ -73198,13 +74450,14 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
+"merged_into": "tt-7717783174499142925",
 "minutes": null,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
 "recipe_from": "caption",
-"status": "ok",
+"status": "merged",
 "steps": [],
 "summary": "Easy and the most beautiful- No Bake Apricot Gronalo Bars * 200 g / 7oz dried apricots plus extra for decoration * 100 g dried cranberries or cherries plus extra for decorating * 4 tbsp maple syrup * 1 teaspoon cinnamon …",
 "tags": [
@@ -75651,6 +76904,276 @@
 "whisper"
 ]
 },
+"yield": null
+},
+"tt-7717028066433715469": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Save this for your next busy morning! 🤍 Easy Toddler Breakfast Cups 🍳 Who doesn’t love a good dump-and-bake recipe? Packed with protein, veggies, and carbs, these breakfast cups are nutritious, perfect for little hands, and great for meal prepping! Ingredients: * 2 slices of bread, cubed * 5 eggs * ¼ cup whole milk * ½ cup cooked chicken breast, finely diced * 5–6 cherry tomatoes, diced * 2–3 mushrooms, finely diced and sautéed * ½ cup shredded cheese * ¼ tsp garlic powder * ¼ tsp onion powder Instructions: 1. Preheat oven to 350°F. 2. In a large bowl, whisk together all the ingredients except the cubed bread. 3. Add the cubed bread and use a spatula to gently fold everything together. 4. Divide the mixture evenly into greased silicone muffin molds. 5. Bake for 20–25 minutes or until the eggs are fully cooked. 6. Let cool before serving. The best part? You can customize these with whatever protein and veggies you already have in your fridge! Follow along for more easy, realistic toddler meals from a busy working mama! 🫶 #EasyRecipe #ToddlerBreakfast #ToddlerMeals #ToddlerFoodIdeas #BusyMomMeals",
+"category": "sweet",
+"color": "#b46d50",
+"creator": "busymamaeasybites",
+"date": "2026-12-08",
+"extraction": "caption",
+"fetched_at": "2026-12-12T15:44:47+00:00",
+"id": "tt-7717028066433715469",
+"ingredients": [
+"2 slices of bread, cubed",
+"5 eggs",
+"¼ cup whole milk",
+"½ cup cooked chicken breast, finely diced",
+"5–6 cherry tomatoes, diced",
+"2–3 mushrooms, finely diced and sautéed",
+"½ cup shredded cheese",
+"¼ tsp garlic powder",
+"¼ tsp onion powder"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 25,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7717028066433715469.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Preheat oven to 350°F.",
+"In a large bowl, whisk together all the ingredients except the cubed bread.",
+"Add the cubed bread and use a spatula to gently fold everything together.",
+"Divide the mixture evenly into greased silicone muffin molds.",
+"Bake for 20–25 minutes or until the eggs are fully cooked."
+],
+"summary": "Save this for your next busy morning! Who doesn’t love a good dump-and-bake recipe?",
+"tags": [
+"breakfast",
+"sweet"
+],
+"thumb": "thumbs/tt-7717028066433715469.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 25 min",
+"title": "Easy Toddler Breakfast Cups",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7717028066433715469",
+"yield": null
+},
+"tt-7717092088453565710": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Edible Christmas ornaments this month! Stay tuned for more!  Have you read The Cobweb Christmas with your kids? If not, let me know and I'll send you the link! It's such a sweet Christmas story about a woman in Germany who hangs treats from her Christmas tree. It's inspired me for the past few years with my own kids, and I want to share some of the recipes we use for it. #holidayrecipe #christmascrafts #christmasornaments #diychristmas ",
+"category": "sweet",
+"color": "#a29283",
+"creator": "mountain_mothering",
+"date": "2026-12-09",
+"extraction": "none",
+"fetched_at": "2026-12-12T15:45:02+00:00",
+"id": "tt-7717092088453565710",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "! Stay tuned for more!",
+"tags": [
+"sweet"
+],
+"thumb": "thumbs/tt-7717092088453565710.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Edible Christmas ornaments this month",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7717092088453565710",
+"video": {
+"checked_at": "2026-12-12T15:46:33+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7717444036923051278": {
+"account": "pickyeaterblog",
+"account_name": "Anjali",
+"account_url": "https://www.tiktok.com/@pickyeaterblog",
+"caption": "Serving dinner in parts is a totally fine option. Just keep soups, stews and mixed meals in the plan for later. If you want the exact words I use to get my kids to try new food, go to the link in my bio. For the average picky eater. Not medical advice.",
+"category": "meal",
+"color": "#6e655b",
+"creator": "thepickyeater",
+"date": "2026-12-09",
+"extraction": "none",
+"fetched_at": "2026-12-12T15:45:37+00:00",
+"id": "tt-7717444036923051278",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"mirror": {
+"caption": "A Family Dinner Served in Separate Parts\nServing dinner in parts is a totally fine option. Just keep soups, stews and mixed meals in the plan for later.\n\nIf you want the exact words I use to get my kids to try new food, go to the link in my bio.\n\nFor the average picky eater. Not medical advice.",
+"id": "yt-dtqVvfZvyXQ",
+"platform": "youtube",
+"url": "https://www.youtube.com/shorts/dtqVvfZvyXQ"
+},
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"strict_food": true,
+"summary": ". Just keep soups, stews and mixed meals in the plan for later.",
+"tags": [
+"dinner"
+],
+"thumb": "thumbs/tt-7717444036923051278.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Serving dinner in parts is a totally fine option",
+"url": "https://www.tiktok.com/@pickyeaterblog/video/7717444036923051278",
+"video": {
+"checked_at": "2026-12-12T15:46:41+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If your kid won't touch a mixed dish like a casserole, try doing this one simple tip at your next meal. Serve the same dinner, but in part. Here's what I mean. Pull it all apart on the plate so they can see every single piece. This is a great strategy, as long as they eat all the parts and not just the ones that they like. Put the sauce on the side too so they can try it without it covering everything. But don't stay there forever. They still need to get used to combined meals like soup, stews, and casserole because if they only ever eat their food in separate piles they never get used to mixed foods and new flavors and that's what you're working towards. And regardless of whether you're separating or mixing meal, make sure your kid is always trying new spices and seasoning too. Breaking down the parts of the meal is just where you start. Mixed meals is where you wanna end up. Letting your child try all the components on their own will give them a lot of confidence that eating it together will be okay. If you want the exact words I used to get my kids to try new food, go to the link in my bio.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7717472750465568013": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Share this with another toddler mom who needs easy breakfast and snack ideas! 🫐🍞 This soft and fluffy blueberry bread is naturally sweetened with banana and perfect for little hands! Ingredients: * 1 cup all-purpose flour * 2 tsp baking powder * ½ banana, mashed * 2 eggs * ¾ cup plain whole milk yogurt * ¼ cup melted unsalted butter * 1 tsp vanilla extract * 1 cup fresh blueberries * A little extra flour to coat the blueberries Instructions: 1. Preheat oven to 350°F. 2. Whisk together banana, eggs, yogurt, melted butter, and vanilla. 3. Add flour and baking powder and gently mix until combined. 4. Gently squeeze the blueberries to flatten them, lightly coat them in flour, and fold them into the batter. 5. Pour into a parchment-lined loaf pan. 6. Bake for 45–55 minutes or until a toothpick comes out clean. 7. Let cool before slicing and serving! Follow for more easy, toddler-friendly recipes! 🤍 #EasyRecipe #ToddlerRecipes #ToddlerBreakfast #HealthyToddlerSnacks #ToddlerFood",
+"category": "sweet",
+"color": "#977a66",
+"creator": "busymamaeasybites",
+"date": "2026-12-10",
+"extraction": "caption",
+"fetched_at": "2026-12-12T15:44:47+00:00",
+"id": "tt-7717472750465568013",
+"ingredients": [
+"1 cup all-purpose flour",
+"2 tsp baking powder",
+"½ banana, mashed",
+"2 eggs",
+"¾ cup plain whole milk yogurt",
+"¼ cup melted unsalted butter",
+"1 tsp vanilla extract",
+"1 cup fresh blueberries",
+"A little extra flour to coat the blueberries"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 55,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7717472750465568013.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Preheat oven to 350°F.",
+"Whisk together banana, eggs, yogurt, melted butter, and vanilla.",
+"Add flour and baking powder and gently mix until combined.",
+"Gently squeeze the blueberries to flatten them, lightly coat them in flour, and fold them into the batter.",
+"Pour into a parchment-lined loaf pan.",
+"Bake for 45–55 minutes or until a toothpick comes out clean."
+],
+"summary": "Share this with another toddler mom who needs easy breakfast and snack ideas! This soft and fluffy blueberry bread is naturally sweetened with banana and perfect for little hands!",
+"tags": [
+"breakfast",
+"snack"
+],
+"thumb": "thumbs/tt-7717472750465568013.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 55 min",
+"title": "This soft and fluffy blueberry bread is naturally sweetened with banana and…",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7717472750465568013",
+"yield": null
+},
+"tt-7717783174499142925": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Cinnamon Apricot Granola Bars Full recipe ⬇️ 💛 Easy and the most beautiful- No Bake Apricot Gronalo Bars  * 200 g / 7oz dried apricots plus extra for decoration * 100 g dried cranberries or cherries plus extra for decorating  * 4 tbsp maple syrup * 1 teaspoon cinnamon  * 1 teaspoon Pumkin Pie Spice * 2 tbsp honey (feel free to add a little more syrup or honey for extra sweetness)  * 100 g / 3.5oz coconut oil * 200 g / 7oz oats * 60 g / 2.1 hazelnuts * 60 g / 2.1oz almonds * 60 g / 2.1oz pumpkin seeds * 80 g / 2.8oz dark chocolate These keep for about a week, longer if in the fridge.  I like to add coconut oil to my chocolate pieces for a better dipping consistency. 1-2 teaspoons to a cup of chocolate.  Roasting the oats and nuts first would taste lovely! #holidayrecipe #diygifts #christmascrafts #diychristmas #momof3 ",
+"category": "meal",
+"color": "#9c7356",
+"creator": "mountain_mothering",
+"date": "2026-12-10",
+"extraction": "caption",
+"fetched_at": "2026-12-12T15:45:01+00:00",
+"id": "tt-7717783174499142925",
+"ingredients": [
+"200 g / 7oz dried apricots plus extra for decoration",
+"100 g dried cranberries or cherries plus extra for decorating",
+"4 tbsp maple syrup",
+"1 teaspoon cinnamon",
+"1 teaspoon Pumkin Pie Spice",
+"2 tbsp honey (feel free to add a little more syrup or honey for extra sweetness)",
+"100 g / 3.5oz coconut oil",
+"200 g / 7oz oats",
+"60 g / 2.1 hazelnuts",
+"60 g / 2.1oz almonds",
+"60 g / 2.1oz pumpkin seeds"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "Easy and the most beautiful- No Bake Apricot Gronalo Bars * 200 g / 7oz dried apricots plus extra for decoration * 100 g dried cranberries or cherries plus extra for decorating * 4 tbsp maple syrup * 1 teaspoon cinnamon …",
+"tags": [
+"breakfast"
+],
+"thumb": "thumbs/tt-7717783174499142925.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "no bake",
+"title": "Cinnamon Apricot Granola Bars Full recipe",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7717783174499142925",
 "yield": null
 },
 "wee-apple-sausage-stuffing-bites": {
@@ -82969,6 +84492,57 @@
 "url": "https://www.youtube.com/shorts/dsu2oZPfMSY",
 "yield": null
 },
+"yt-dtqVvfZvyXQ": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah",
+"account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
+"caption": "A Family Dinner Served in Separate Parts\nServing dinner in parts is a totally fine option. Just keep soups, stews and mixed meals in the plan for later.\n\nIf you want the exact words I use to get my kids to try new food, go to the link in my bio.\n\nFor the average picky eater. Not medical advice.",
+"category": "meal",
+"color": "#6a6157",
+"creator": "thepickyeater",
+"date": "2026-12-09",
+"extraction": "none",
+"fetched_at": "2026-12-12T15:45:50+00:00",
+"id": "yt-dtqVvfZvyXQ",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"merged_into": "tt-7717444036923051278",
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "merged",
+"steps": [],
+"summary": "Serving dinner in parts is a totally fine option. Just keep soups, stews and mixed meals in the plan for later.",
+"tags": [
+"dinner"
+],
+"thumb": "thumbs/yt-dtqVvfZvyXQ.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "A Family Dinner Served in Separate Parts",
+"url": "https://www.youtube.com/shorts/dtqVvfZvyXQ",
+"video": {
+"checked_at": "2026-12-12T15:46:50+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If your kid won't touch a mixed dish like a casserole, try doing this one simple tip at your next meal. Serve the same dinner, but in part. Here's what I mean. Pull it all apart on the plate so they can see every single piece. This is a great strategy as long as they eat all the parts and not just the ones that they like. Put the sauce on the side too so they can try it without it covering everything. But don't stay there forever. They still need to get used to combined meals like soup, stews, and casserole because if they only ever eat their food in separate piles, they never get used to mixed foods and new flavors and that's what you're working towards. And regardless of whether you're separating or mixing meal, make sure your kid is always trying new spices and seasoning too. Breaking down the parts of the meal is just where you start. Mixed meals is where you wanna end up. Letting your child try all the components on their own will give them a lot of confidence that eating it together will be okay. If you want the exact words I used to get my kids to try new food, go to the link in my bio.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
 "yt-e2ZunrbfAYQ": {
 "account": "Mountain_Mothering",
 "account_name": "Mountain Mothering ",
@@ -83705,14 +85279,20 @@
 "account_name": "Anjali Shah",
 "account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
 "caption": "Healthy Lunch Box For My 7 Year Old ✅  #shorts\nPack my child’s lunch with me! 🍎\n\nStruggling to make healthy meals your kids enjoy? I help busy parents create healthy, nutritious, plant-based meals for their family that are easy to make and taste great! Follow for more ideas on how to keep you and your family happy and healthy!  \n\n#plantbasedmeals #nutritiontips #nutritiontipsoftheday #lunchboxideas #lunchboxidea #lunchboxideasforkids #nutritionhacks #nutritionhack #nutritionist #nutrisitionistapproved #nutritionists #nutrisitionistlife #plantbasedmeals #plantbasedmeal #plantbasedmealprep #pickyeater #pickyeaters #pickyeaterproblems #mealprep #mealprepideas",
-"category": "meal",
+"category": "sweet",
 "color": "#78644b",
 "creator": "thepickyeater",
 "date": "2024-11-05",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:17:21+00:00",
 "id": "yt-i9CjtMATF00",
-"ingredients": [],
+"ingredients": [
+"bread",
+"peanut butter",
+"almond flour",
+"crackers",
+"cheese"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": true,
@@ -83720,17 +85300,19 @@
 "mealprep",
 "lunch box"
 ],
+"merged_into": "tt-7432341725386968363",
 "minutes": null,
 "notes": [],
 "page_minutes": null,
 "platform": "youtube",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
-"status": "ok",
+"recipe_from": "video",
+"status": "merged",
 "steps": [],
 "summary": "Pack my child’s lunch with me!",
 "tags": [
-"lunch"
+"lunch",
+"snack"
 ],
 "thumb": "thumbs/yt-i9CjtMATF00.webp",
 "thumb_h": 225,
@@ -83739,6 +85321,24 @@
 "time_basis": "",
 "title": "Healthy Lunch Box For My 7 Year Old",
 "url": "https://www.youtube.com/shorts/i9CjtMATF00",
+"video": {
+"checked_at": "2026-12-12T15:47:11+00:00",
+"ingredients": [
+"bread",
+"peanut butter",
+"almond flour",
+"crackers",
+"cheese"
+],
+"kind": "video-partial",
+"narration": "Let's make my seven year old school lunch box together. I always start with a peanut butter sandwich because it's his favorite and I like that it gives him some whole grains, healthy fats and protein. I always use whole grain bread and all natural peanut butter. And then I always make sure to incorporate some fruits and veggies. Today we're doing pineapples and sliced cucumbers. And then I'll add some almond flour crackers and some cheese. Again, for some protein, grains and healthy fats. And lastly, I throw in two granola bars for a little bit of sweetness and an easy snack if he's needing something after school. Struggling to make healthy meals your kids enjoy? I help busy parents create healthy, nutritious, plant-based meals for their family that are easy to make and taste great. Follow for more ideas on how to keep you and your family happy and healthy.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-iEikNEcOR48": {
@@ -83928,14 +85528,18 @@
 "account_name": "Anjali Shah",
 "account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
 "caption": "Quick & Easy Plant-Based Meal Prep With Me! 🥗 #shorts\nThe meals I made this week as a health coach! \n\nStruggling with what to cook? Follow for more meal ideas that have transformed mealtime for thousands of families!\n\n#plantbasedmeals #nutritiontips #nutritiontipsoftheday #lunchboxideas #lunchboxidea #lunchboxideasforkids #nutritionhacks #nutritionhack #nutritionist #nutrisitionistapproved #nutritionists #nutrisitionistlife #plantbasedmeals #plantbasedmeal #plantbasedmealprep #pickyeater #pickyeaters #pickyeaterproblems #mealprep #mealprepideas",
-"category": "meal",
+"category": "finger",
 "color": "#78413e",
 "creator": "thepickyeater",
 "date": "2024-10-16",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:17:41+00:00",
 "id": "yt-jqPDnneyT8g",
-"ingredients": [],
+"ingredients": [
+"butter",
+"cocoa",
+"chocolate"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": true,
@@ -83947,12 +85551,23 @@
 "notes": [],
 "page_minutes": null,
 "platform": "youtube",
+"recipePage": "r/yt-jqPDnneyT8g.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"This week I made my cereal trail mix.",
+"What I do is I take some lozher cereal and I mix it all together along with some nuts for some protein and I prep it in easy to grab containers that I can just quickly serve throughout the week.",
+"I keep each of the components in different containers so that it's easy to grab and mix and match for lunches and even dinners throughout the week.",
+"Not sure what to cook?"
+],
 "summary": "The meals I made this week as a health coach!",
-"tags": [],
+"tags": [
+"breakfast",
+"snack",
+"finger food",
+"veggies"
+],
 "thumb": "thumbs/yt-jqPDnneyT8g.webp",
 "thumb_h": 225,
 "thumb_w": 400,
@@ -83960,6 +85575,27 @@
 "time_basis": "quick",
 "title": "Quick & Easy Plant-Based Meal Prep With Me",
 "url": "https://www.youtube.com/shorts/jqPDnneyT8g",
+"video": {
+"checked_at": "2026-12-12T15:47:36+00:00",
+"ingredients": [
+"butter",
+"cocoa",
+"chocolate"
+],
+"kind": "video",
+"narration": "I am a health coach and this is my simple formula for making meal prepping more realistic during the week. I always start by prepping a quick and easy breakfast option. This week I made my cereal trail mix. What I do is I take some lozher cereal and I mix it all together along with some nuts for some protein and I prep it in easy to grab containers that I can just quickly serve throughout the week. To make lunches easier I like to make my tofu, brown rice and veggie teriyaki bowl. I keep each of the components in different containers so that it's easy to grab and mix and match for lunches and even dinners throughout the week. If your kids are anything like mine you know that they love to snack all day so having pre-made snacks ready to go may snacking easier and healthier. First I like to prepare fruit and veggie options like these sliced apples and cucumbers. They last in the fridge and they're great for grab and go snack. And then for a sweeter treat I like to make my healthy protein bites which are made with cashew butter, cocoa powder and a little bit of chocolate. Not sure what to cook? Follow for more meal ideas that have transformed mealtime for thousands of families.",
+"onscreen": [],
+"steps": [
+"This week I made my cereal trail mix.",
+"What I do is I take some lozher cereal and I mix it all together along with some nuts for some protein and I prep it in easy to grab containers that I can just quickly serve throughout the week.",
+"I keep each of the components in different containers so that it's easy to grab and mix and match for lunches and even dinners throughout the week.",
+"Not sure what to cook?"
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "yt-kKBNRxTLVTY": {
@@ -85078,6 +86714,11 @@
 "time_basis": "",
 "title": "Get the recipe here",
 "url": "https://www.youtube.com/shorts/tHBY1F28Btw",
+"video": {
+"checked_at": "2026-12-12T15:47:37+00:00",
+"error": "ERROR: [youtube] tHBY1F28Btw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+"kind": "none"
+},
 "yield": null
 },
 "yt-tvi49zasKaE": {
@@ -86527,6 +88168,8 @@
 "tt-7714373927195200781": "not a food post",
 "tt-7714873029091675422": "not a food post",
 "tt-7715174489369185550": "not a food post",
+"tt-7716979275655613709": "not a food post",
+"tt-7717128654618217758": "not a food post",
 "yt--5sP4x2l_K0": "not a food post",
 "yt--63or12q_A0": "not a food post",
 "yt--W0uEvpIAUU": "not a food post",
@@ -86600,6 +88243,7 @@
 "yt-M-XKHcWC93s": "not a food post",
 "yt-ND5jTiUeRcE": "not a food post",
 "yt-NGmy62BVL4k": "not a food post",
+"yt-NxvNtlIbjaM": "not a food post",
 "yt-OFR1qoaafL8": "not a food post",
 "yt-ORzfpBOkOq4": "not a food post",
 "yt-OjHPt1LvXz0": "not a food post",
@@ -86692,6 +88336,7 @@
 "yt-l8e1V6kdj1U": "not a food post",
 "yt-lGTCP06QgSQ": "not a food post",
 "yt-lUupX3LXB04": "not a food post",
+"yt-lv_o-IjIlH8": "not a food post",
 "yt-m-DWivtsMY4": "not a food post",
 "yt-mSYcxyfa-qg": "not a food post",
 "yt-m_RyvhkGWnY": "not a food post",
@@ -86746,206 +88391,207 @@
 },
 "sources": {
 "instagram_profile https://www.instagram.com/babymealsfreezer/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/busymamaeasybites/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/kidfriendly.meals/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mini.tiger.zen/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mountain_mothering/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/soniamazri_/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/thepickyeater/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/toddler.snack.therapy/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/tuankil28/": {
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists. No public TikTok, YouTube or blog found for this account (Oct 2026)"
 },
 "instagram_reel https://www.instagram.com/reel/DYM-EdVRv5w/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:13+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DZNgOJWxKeb/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:13+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbL8lkyxo5u/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:13+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbbXt7wpuIX/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/Dbq5xTqNN8Y/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcFDtQDv_7p/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcbRdMQoCC2/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:14+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdObMJ6SGYA/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:13+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdnIx7EugPm/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:13+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DeQGbyevSm9/": {
 "added": 0,
-"checked_at": "2026-12-05T15:49:35+00:00",
+"checked_at": "2026-12-12T15:44:13+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@babymealsfreezer": {
 "added": 0,
-"checked_at": "2026-12-05T15:50:20+00:00",
+"checked_at": "2026-12-12T15:44:58+00:00",
 "detail": "listed 31 posts (oldest 2026-03-10)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@busymamaeasybites": {
-"added": 4,
-"checked_at": "2026-12-05T15:50:09+00:00",
-"detail": "listed 79 posts (oldest 2026-04-14)",
+"added": 2,
+"checked_at": "2026-12-12T15:44:47+00:00",
+"detail": "listed 81 posts (oldest 2026-04-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mini.tiger.zen": {
 "added": 0,
-"checked_at": "2026-12-05T15:50:17+00:00",
-"detail": "listed 101 posts (oldest 2023-04-08)",
+"checked_at": "2026-12-12T15:44:54+00:00",
+"detail": "listed 102 posts (oldest 2023-04-08)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mountain_mothering": {
-"added": 0,
-"checked_at": "2026-12-05T15:50:23+00:00",
-"detail": "listed 21 posts (oldest 2026-09-23)",
+"added": 2,
+"checked_at": "2026-12-12T15:45:02+00:00",
+"detail": "listed 23 posts (oldest 2026-09-23)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@pickyeaterblog": {
-"added": 2,
-"checked_at": "2026-12-05T15:50:57+00:00",
-"detail": "listed 611 posts (oldest 2022-01-02)",
+"added": 1,
+"checked_at": "2026-12-12T15:45:37+00:00",
+"detail": "listed 613 posts (oldest 2022-01-02)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@soniamazri": {
-"added": 1,
-"checked_at": "2026-12-05T15:49:59+00:00",
+"added": 0,
+"checked_at": "2026-12-12T15:44:39+00:00",
 "detail": "listed 393 posts (oldest 2022-11-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@toddler.snack.therapy": {
-"checked_at": "2026-12-05T15:51:03+00:00",
-"error": "ERROR: toddler.snack.therapy: Unable to download JSON metadata: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1029) (caused by SSLError('[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1029)')); p",
-"status": "failed"
+"added": 0,
+"checked_at": "2026-12-12T15:45:41+00:00",
+"detail": "listed 34 posts (oldest 2025-09-24)",
+"status": "ok"
 },
 "website_category https://pickyeaterblog.com/category/kid-friendly-recipes/": {
-"added": 11,
-"checked_at": "2026-12-05T15:51:48+00:00",
-"detail": "listed 115 pages, considered newest 115",
+"added": 7,
+"checked_at": "2026-12-12T15:46:19+00:00",
+"detail": "listed 113 pages, considered newest 113",
 "status": "ok"
 },
 "website_category https://www.mjandhungryman.com/category/baby-kid-friendly-recipes/": {
-"added": 1,
-"checked_at": "2026-12-05T15:51:32+00:00",
+"added": 2,
+"checked_at": "2026-12-12T15:46:08+00:00",
 "detail": "listed 178 pages, considered newest 150",
 "status": "ok"
 },
 "website_sitemap https://babyfoode.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-05T15:51:50+00:00",
+"checked_at": "2026-12-12T15:46:22+00:00",
 "detail": "listed 116 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://weelicious.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-05T15:51:50+00:00",
+"checked_at": "2026-12-12T15:46:22+00:00",
 "detail": "listed 108 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://www.healthylittlefoodies.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-05T15:51:49+00:00",
+"checked_at": "2026-12-12T15:46:20+00:00",
 "detail": "listed 85 pages, considered newest 18",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@busymamaeasybites/shorts": {
 "added": 0,
-"checked_at": "2026-12-05T15:51:18+00:00",
+"checked_at": "2026-12-12T15:45:53+00:00",
 "detail": "listed 2 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@kidfriendlymeals/shorts": {
 "added": 0,
-"checked_at": "2026-12-05T15:51:17+00:00",
+"checked_at": "2026-12-12T15:45:52+00:00",
 "detail": "listed 8 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@mountain_mothering/shorts": {
 "added": 0,
-"checked_at": "2026-12-05T15:51:04+00:00",
-"detail": "listed 37 videos",
+"checked_at": "2026-12-12T15:45:43+00:00",
+"detail": "listed 38 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@thepickyeater/shorts": {
 "added": 1,
-"checked_at": "2026-12-05T15:51:17+00:00",
-"detail": "listed 295 videos",
+"checked_at": "2026-12-12T15:45:52+00:00",
+"detail": "listed 297 videos",
 "status": "ok"
 }
 },
-"updated_at": "2026-12-05T15:55:42+00:00",
-"video_pending": 371
+"updated_at": "2026-12-12T15:48:57+00:00",
+"video_pending": 344
 }
