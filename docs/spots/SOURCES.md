@@ -12,6 +12,31 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-14 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 11 pass:
+  - @days.in.denver: Dec 14 The Escape Game Denver, RiNo, paid partnership with a DAYS20 code (escape room; not toddler-age; skipped). Dec 12 Taste Buds Kitchen Centennial family cooking class. It lists Gingerbread House Decorating (ages 2–teen) Dec 19, 21 & 22 and Cookies & Milkshakes for Santa (ages 2–8) Dec 23 & 24, at 20269 E Smoky Hill Rd, Centennial (skipped: paid class, ~50+ min away, and Felix is just under 2).
+  - @colorado.kids.explore: the embed again returned a login page with no contextJSON. Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 11 flying-with-toddlers reel (no venue).
+  - @coloradomamalife: Dec 13 Indian Hot Springs, Idaho Springs (new pin; the indianhotsprings.com FAQ says the mineral pool is fine for all ages, and pricing says kids 2 and under are free; ~40 min). Dec 12 "56 holiday light stops" guides, available by DM (no specific venue in the caption; skipped).
+  - @littleradadventure: Dec 12 Electric Safari at Cheyenne Mountain Zoo, Colorado Springs (skipped; ~1.5 hours). Dec 11 Downtown Denver itinerary was already scrubbed.
+  - @destinationswithdrew: Dec 12 Leadville Railroad Holiday Express (skipped; ~2 hours, $80+/person).
+- Destinations with Drew Facebook (facebookexternalhit UA): no og:title/og:description this pass. Reel captions login-walled; none guessed.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events are only council/commission meetings, several cancelled. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as before. Olde Town Arvada events page: "No events at the moment."
+- Days.in.denver beehiiv: the sitemap's newest issues are still the December newsletter and the holiday guide.
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: generic "TikTok - Make Your Day" title only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Closed/moved check: curl status on the first official link of 116 pins: 102 returned 200 and 9 were bot-block 403s. The rest were the same known link rot: Golden parks index 404, Butterfly Pavilion Crawl-o-ween 404, Downtown Aquarium exhibits 404, Slides & Sunshine 406, and a beehiiv timeout. No closure or move found.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins (1)**
+- Indian Hot Springs, 302 Soda Creek Rd, Idaho Springs: indoor greenhouse mineral pool under banana trees. Families are welcome in the pool, kids 2 and under are free, and there's no lifeguard. The weekend schedule lists an adult-swim block (CML Dec 13) (~40 min, farther than 30 min)
+
+**New events:** none in range.
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-11 Mon/Wed/Fri pass)
 
 **Checked**

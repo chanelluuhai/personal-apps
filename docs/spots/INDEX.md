@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-11  
+Updated: 2026-12-14  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 121
+Places: 122
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -1582,6 +1582,20 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [CKAR Coot Lake reel (Oct 9)](https://www.instagram.com/coloradokidsarerad/reel/DeS41a-R5ZF/)
 - [City of Boulder — Coot Lake](https://bouldercolorado.gov/locations/coot-lake)
 - [COTREX — Coot Lake route](https://trails.colorado.gov/routes/150754)
+
+## Indian Hot Springs (mineral pool, Idaho Springs) (FARTHER)
+
+- **Address:** 302 Soda Creek Rd, Idaho Springs, CO 80452
+- **Drive:** ~40 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~20.4 mi straight-line)
+- **Why:** Colorado Mama Life Dec 13 reel: a hot spring under an hour from Denver where you can bring the kids. The turquoise mineral pool sits in a greenhouse atrium under banana trees, and they stayed until everyone was wrinkly and still made it home for nap time. Indian Hot Springs' FAQ says the mineral pool and private baths are fine for all ages (the caves and Club Mud have age limits).
+- **Source:** Colorado Mama Life (@coloradomamalife) Instagram reel 2026-12-13; indianhotsprings.com FAQ + pricing
+- **Hours:** Pool Mon–Fri 8:30am–9pm per indianhotsprings.com. The weekend schedule lists an adult-swim block, so check the site before a weekend visit.
+- **Cost:** Pool $30–40 per adult depending on day; kids 2 and under free with a paying adult; $10 off before 10am. Book online on weekends.
+- **Toddler tip:** Indoor, warm mineral-water pool, good for a winter day. No lifeguard, so children must stay with an adult at all times. Use a swim diaper and keep warm-water soaks short for a toddler. No outside food, coolers, or glass. Bring towels or rent them; lockers on site. Mountain drive on I-70, so check road conditions after snow.
+- [Colorado Mama Life: Indian Hot Springs with kids (Dec 13)](https://www.instagram.com/p/Dg6U2tzotPs/)
+- [Indian Hot Springs: hours](https://indianhotsprings.com/)
+- [Indian Hot Springs: pool pricing](https://indianhotsprings.com/hot-springs-pricing/general)
+- [Indian Hot Springs: FAQ (families welcome)](https://indianhotsprings.com/faq/)
 
 ## Centennial Center Park (FARTHER)
 

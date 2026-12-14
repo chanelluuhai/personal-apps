@@ -53,8 +53,8 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-12-11",
-    "scrub_window": "2026-12-11 Mon/Wed/Fri pass: Instagram posts from Dec 9–11 via public profile embeds (Days, CKAR, CML, Little Rad, and Destinations with Drew; the Colorado Kids Explore embed was login-walled again), plus the City of Arvada calendar (December list view), Olde Town Arvada events, the Days beehiiv sitemap, the Little Rad site feed, and the Destinations with Drew FB og meta. New pin: George M. Wallace Park sledding (Days Dec 10). New events: Santa at the Station Dec 13 & 20, Mistletoe Market at Dairy Block Dec 12–13, and free family Santa photos at Larimer Lights Dec 19 (Little Rad Dec 11). CKAR Dec 9 link added to Little Monkey Bizness. No closures found. Facebook and TikTok captions were login-walled.",
+    "updated": "2026-12-14",
+    "scrub_window": "2026-12-14 Mon/Wed/Fri pass: Instagram posts from Dec 11–14 via public profile embeds (Days, CKAR, CML, Little Rad, and Destinations with Drew; the Colorado Kids Explore embed was login-walled again), plus the City of Arvada calendar (December list view), Olde Town Arvada events, the Days beehiiv sitemap, the Little Rad site feed, and the Destinations with Drew FB og meta. New pin: Indian Hot Springs, Idaho Springs (CML Dec 13; ~40 min). No new events within range. No closures found. Facebook and TikTok captions were login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
   "places": [
@@ -5189,6 +5189,51 @@
       "farther_than_30min": true,
       "approx_drive_minutes": 35,
       "straight_line_miles": 18.4
+    },
+    {
+      "id": "indian-hot-springs",
+      "name": "Indian Hot Springs (mineral pool, Idaho Springs)",
+      "lat": 39.7390825,
+      "lng": -105.5126631,
+      "address": "302 Soda Creek Rd, Idaho Springs, CO 80452",
+      "why": "Colorado Mama Life Dec 13 reel: a hot spring under an hour from Denver where you can bring the kids. The turquoise mineral pool sits in a greenhouse atrium under banana trees, and they stayed until everyone was wrinkly and still made it home for nap time. Indian Hot Springs' FAQ says the mineral pool and private baths are fine for all ages (the caves and Club Mud have age limits).",
+      "source": "Colorado Mama Life (@coloradomamalife) Instagram reel 2026-12-13; indianhotsprings.com FAQ + pricing",
+      "source_accounts": [
+        "@coloradomamalife"
+      ],
+      "links": [
+        {
+          "label": "Colorado Mama Life: Indian Hot Springs with kids (Dec 13)",
+          "url": "https://www.instagram.com/p/Dg6U2tzotPs/"
+        },
+        {
+          "label": "Indian Hot Springs: hours",
+          "url": "https://indianhotsprings.com/"
+        },
+        {
+          "label": "Indian Hot Springs: pool pricing",
+          "url": "https://indianhotsprings.com/hot-springs-pricing/general"
+        },
+        {
+          "label": "Indian Hot Springs: FAQ (families welcome)",
+          "url": "https://indianhotsprings.com/faq/"
+        }
+      ],
+      "hours": "Pool Mon–Fri 8:30am–9pm per indianhotsprings.com. The weekend schedule lists an adult-swim block, so check the site before a weekend visit.",
+      "cost": "Pool $30–40 per adult depending on day; kids 2 and under free with a paying adult; $10 off before 10am. Book online on weekends.",
+      "toddler_notes": "Indoor, warm mineral-water pool, good for a winter day. No lifeguard, so children must stay with an adult at all times. Use a swim diaper and keep warm-water soaks short for a toddler. No outside food, coolers, or glass. Bring towels or rent them; lockers on site. Mountain drive on I-70, so check road conditions after snow.",
+      "tags": [
+        "indoor",
+        "pool",
+        "water-play",
+        "mountains",
+        "destination",
+        "farther"
+      ],
+      "drive_note": "~40 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~20.4 mi straight-line)",
+      "farther_than_30min": true,
+      "approx_drive_minutes": 40,
+      "straight_line_miles": 20.4
     }
   ]
 }
