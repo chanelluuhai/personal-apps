@@ -23,7 +23,7 @@
   - @littleradadventure: Dec 15 Denver Airport with kids (#ad): Air Glow holiday lights on the DEN Plaza, free, through Jan 2 (new event; confirmed on flydenver.com; ~43 min). Dec 14 ski-pace reel (no venue). Dec 14 Zoo Lights (already on the map).
   - @destinationswithdrew: no posts since Dec 12.
 - Destinations with Drew Facebook (facebookexternalhit UA): no og:title/og:description this pass. Reel captions login-walled; none guessed.
-- City of Arvada calendar: no new family events since Dec 14. Nature Storytime Dec 17 and the Apex Cookies with Santa Dec 20 are already on the map.
+- City of Arvada calendar (WebFetch list view, Dec): nothing new. Community Events are only council/commission meetings, several cancelled. Nature Storytime Dec 17 is already on the map. Winter Solstice Dec 21 (6–8pm) skipped as before.
 - Days.in.denver beehiiv: the sitemap's newest issues are still the December newsletter and the holiday guide (lastmod Dec 1).
 - Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
 - TikTok @colorado.kids.explore / @coloradomamalife: generic "TikTok - Make Your Day" title only (no captions). Facebook (other accounts): login-walled; not re-tried.
