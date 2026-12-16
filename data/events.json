@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-11",
-    "as_of": "2026-12-11",
+    "updated": "2026-12-16",
+    "as_of": "2026-12-16",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -1567,6 +1567,48 @@
       "drive_note": "~21 min from the 64th & Ward base",
       "source": "Little Rad Adventure IG Dec 11 (https://www.instagram.com/p/Dg0Cyk_JeRX/); Larimer Square Larimer Lights",
       "note": "Larimer Square lists complimentary family photos with Santa on Sat Dec 19, 1–5 PM, the Larimer Lights Grand Finale. Little Rad also named Dec 12, but Larimer's own Dec 12 listing is photos of pets with Santa, so Dec 19 is the family date. Larimer Lights runs Nov 27–Dec 31 with holiday lights and décor."
+    },
+    {
+      "id": "tiny-tots-holiday-concert-history-colorado-2026",
+      "title": "Inside the Orchestra: Tiny Tots, Celebrate the Holidays (History Colorado Center)",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "time": "Wed Dec 23, two seatings: 9:30–10:30 AM and 10:45–11:45 AM",
+      "place": "History Colorado Center, 1200 Broadway, Denver, CO 80203",
+      "lat": 39.7356681,
+      "lng": -104.9867119,
+      "link": "https://insidetheorchestra.org/event/tiny-tots-celebrate-the-holidays-at-history-colorado-center-first-seating/",
+      "drive_note": "~23 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 15 (https://www.instagram.com/p/Dg-Ioz5EUl2/); insidetheorchestra.org event pages",
+      "note": "Same interactive holiday concert as the Stanley Dec 19 show, for kids 7 and under: 30 musicians surround the audience, with an elf narrator, sing-alongs, and dancers. ASL at every concert. Tickets $20 for adults and for kids 1–18; the page also lists a $0 ticket. Days also lists a Dec 20 show at Littleton's EPIC Campus (9:30am, farther)."
+    },
+    {
+      "id": "story-of-the-nutcracker-miners-alley-2026",
+      "title": "The Story of the Nutcracker (kids' theater) at Miners Alley",
+      "date": "2026-12-19",
+      "end_date": "2026-12-26",
+      "time": "Days.in.denver lists shows Dec 19, 22 & 26; times vary, so check Miners Alley",
+      "place": "Miners Alley Performing Arts Center, 1100 Arapahoe St, Golden, CO 80401",
+      "lat": 39.7555856,
+      "lng": -105.2227127,
+      "link": "https://minersalley.com/shows/the-story-of-the-nutcracker-2026/",
+      "drive_note": "~14 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 15 (https://www.instagram.com/p/Dg-Ioz5EUl2/); minersalley.com; Kids Out and About Denver listing (runs Nov 28–Dec 26)",
+      "note": "Part of Miners Alley's theater series for young audiences; Days says they invite some kids from the audience on stage. Kids Out and About lists it for ages 6+, so it may be long for a ~2-year-old. Ticketed."
+    },
+    {
+      "id": "den-air-glow-2026",
+      "title": "Air Glow: free holiday light display at Denver International Airport",
+      "date": "2026-12-16",
+      "end_date": "2027-01-02",
+      "time": "On display now through Jan 2, 2027",
+      "place": "DEN Plaza, between the Westin hotel and the Level 5 south exit of Jeppesen Terminal, Denver, CO 80249",
+      "lat": 39.8475965,
+      "lng": -104.6738727,
+      "link": "https://www.flydenver.com/event/air-glow/",
+      "drive_note": "~43 min from the 64th & Ward base (farther than 30 min)",
+      "source": "Little Rad Adventure IG Dec 15 (https://www.instagram.com/p/Dg-Tct-ppac/); flydenver.com",
+      "note": "New this year: an outdoor aviation-themed light display on the plaza, free and open to the public, good for family photos (Little Rad; flydenver.com)."
     }
   ]
 }

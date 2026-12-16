@@ -12,6 +12,37 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-16 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 14 pass:
+  - @days.in.denver: Dec 16 SCHEELS Johnstown / Colorado Springs ($1 Ferris wheel, kids' play area; skipped, both ~1 hour+). Dec 15 winter-break carousel: Hammond's Candies free factory tour (new pin; tour hours and free booking confirmed on hammondscandies.com; ~18 min). Inside the Orchestra Tiny Tots, Dec 20 Littleton EPIC Campus and Dec 23 History Colorado Center (new event for Dec 23; times and prices from insidetheorchestra.org; EPIC noted in the event as the farther option). Miners Alley The Story of the Nutcracker, Dec 19, 22 & 26 (new event; the run is confirmed on minersalley.com and Kids Out and About, which lists ages 6+; times not readable, so "check site"). Already on the map: Children's Museum Snow Days, Friends of Friends at Stanley, Apex, and Paul Derda. Skipped: Regal holiday movies (no specific venue), Aurora Central Rec Center wave pool reopening Dec 21 (~35+ min; Apex and Paul Derda are closer), Bass Pro Northfield Santa (similar to the Cabela's Santa event already on the map), and the Parker Ice Trail (caption cut off in the embed; ~45+ min). Dec 14 Escape Game was already scrubbed.
+  - @colorado.kids.explore: the embed again returned a login page with no contextJSON. Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 14 four kid hikes under 2 miles: Willow Creek at Roxborough (~50 min), Bummer's Rock at Betasso (~45 min), Mount Zion at Windy Saddle, Golden (CKAR warns of steep and rocky sections; the distance on the post didn't match other trail listings, so not pinned yet), and Wonderland Lake (already pinned; CKAR link added).
+  - @coloradomamalife: Dec 15 Northglenn Christmas lights drive starting at 1381 Phillips Dr (residential drive-by lights in the evening; not pinned, same as earlier light-house lists). Dec 14 marriage reel (no outing).
+  - @littleradadventure: Dec 15 Denver Airport with kids (#ad): Air Glow holiday lights on the DEN Plaza, free, through Jan 2 (new event; confirmed on flydenver.com; ~43 min). Dec 14 ski-pace reel (no venue). Dec 14 Zoo Lights (already on the map).
+  - @destinationswithdrew: no posts since Dec 12.
+- Destinations with Drew Facebook (facebookexternalhit UA): no og:title/og:description this pass. Reel captions login-walled; none guessed.
+- City of Arvada calendar: no new family events since Dec 14. Nature Storytime Dec 17 and the Apex Cookies with Santa Dec 20 are already on the map.
+- Days.in.denver beehiiv: the sitemap's newest issues are still the December newsletter and the holiday guide (lastmod Dec 1).
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: generic "TikTok - Make Your Day" title only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Closed/moved check: no closure or move came up in any feed or organizer page this pass. The full link sweep last ran Dec 14.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Nominatim).
+
+**New pins (1)**
+- Hammond's Candies, 5735 Washington St, Denver: free factory tour, Mon–Sat 9:15am–2:45pm, book 24 hours ahead (Days Dec 15) (~18 min)
+
+**Updated pins (1)**
+- Wonderland Lake Trail + Park: added the CKAR Dec 14 short-hikes post
+
+**New events (3)**
+- Wed Dec 23, 9:30 or 10:45am: Inside the Orchestra Tiny Tots holiday concert, History Colorado Center (Days Dec 15) (~23 min)
+- Dec 19, 22 & 26: The Story of the Nutcracker kids' theater, Miners Alley, Golden (Days Dec 15) (~14 min)
+- Now through Jan 2: Air Glow free holiday lights, DEN Plaza (Little Rad Dec 15) (~43 min, farther than 30 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-14 Mon/Wed/Fri pass)
 
 **Checked**

@@ -4529,6 +4529,10 @@
           "url": "https://www.instagram.com/p/DfV6UfuRG64/"
         },
         {
+          "label": "CKAR: 4 kid hikes under 2 miles (Dec 14)",
+          "url": "https://www.instagram.com/p/Dg840RjNfwi/"
+        },
+        {
           "label": "City of Boulder: Wonderland Lake trailhead",
           "url": "https://bouldercolorado.gov/trailhead/wonderland-lake"
         },
@@ -5234,6 +5238,45 @@
       "farther_than_30min": true,
       "approx_drive_minutes": 40,
       "straight_line_miles": 20.4
+    },
+    {
+      "id": "hammonds-candies",
+      "name": "Hammond's Candies (free factory tour)",
+      "lat": 39.7996004,
+      "lng": -104.9801533,
+      "address": "5735 Washington St, Denver, CO 80216",
+      "why": "Days.in.denver Dec 15 winter-break list: each tour starts with a short video, then you walk through the back and see how the candy is made. Book online at least 24 hours ahead.",
+      "source": "Days.in.denver (@days.in.denver) Instagram carousel 2026-12-15; hammondscandies.com tours + factory store pages",
+      "source_accounts": [
+        "@days.in.denver"
+      ],
+      "links": [
+        {
+          "label": "Days.in.denver: winter break ideas (Dec 15)",
+          "url": "https://www.instagram.com/p/Dg-Ioz5EUl2/"
+        },
+        {
+          "label": "Hammond's: book a free factory tour",
+          "url": "https://hammondscandies.com/pages/factory-tours-new"
+        },
+        {
+          "label": "Hammond's: factory store hours",
+          "url": "https://hammondscandies.com/pages/factory-store-new"
+        }
+      ],
+      "hours": "Tours Mon–Sat 9:15am–2:45pm, every 30 min; factory store Mon–Sat 9am–4pm; closed Sundays (hammondscandies.com)",
+      "cost": "Free tour (reservation required, 24 hours ahead; same-day call 303-333-5588 ext. 110)",
+      "toddler_notes": "Short, free indoor outing for a cold morning. The tour is mostly watching how the candy is made, so a carrier or a held hand may work better than letting a ~2-year-old roam. Factory store on site.",
+      "tags": [
+        "indoor",
+        "free",
+        "factory-tour",
+        "denver"
+      ],
+      "drive_note": "~18 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~8.5 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 18,
+      "straight_line_miles": 8.5
     }
   ]
 }

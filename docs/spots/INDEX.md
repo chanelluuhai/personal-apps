@@ -3,7 +3,7 @@
 Updated: 2026-12-14  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 122
+Places: 123
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -454,6 +454,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days.in.denver free museum days reel](https://www.instagram.com/days.in.denver/reel/Dd9LXmEBPdn/)
 - [Forney Museum](https://www.forneymuseum.org/)
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
+
+## Hammond's Candies (free factory tour) (near)
+
+- **Address:** 5735 Washington St, Denver, CO 80216
+- **Drive:** ~18 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~8.5 mi straight-line)
+- **Why:** Days.in.denver Dec 15 winter-break list: each tour starts with a short video, then you walk through the back and see how the candy is made. Book online at least 24 hours ahead.
+- **Source:** Days.in.denver (@days.in.denver) Instagram carousel 2026-12-15; hammondscandies.com tours + factory store pages
+- **Hours:** Tours Mon–Sat 9:15am–2:45pm, every 30 min; factory store Mon–Sat 9am–4pm; closed Sundays (hammondscandies.com)
+- **Cost:** Free tour (reservation required, 24 hours ahead; same-day call 303-333-5588 ext. 110)
+- **Toddler tip:** Short, free indoor outing for a cold morning. The tour is mostly watching how the candy is made, so a carrier or a held hand may work better than letting a ~2-year-old roam. Factory store on site.
+- [Days.in.denver: winter break ideas (Dec 15)](https://www.instagram.com/p/Dg-Ioz5EUl2/)
+- [Hammond's: book a free factory tour](https://hammondscandies.com/pages/factory-tours-new)
+- [Hammond's: factory store hours](https://hammondscandies.com/pages/factory-store-new)
 
 ## CSU Spur (near)
 
@@ -1553,6 +1566,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - **Toddler tip:** Mostly flat paved/gravel loop around the wildlife sanctuary; stroller-friendly. Playground at Wonderland Lake Park (Poplar Ave side) is geared younger (sandbox, tunnel, swings). No restrooms at the Broadway trailhead—go before you arrive. Little shade; go earlier on warm days. Small trailhead lot (19 spaces). Good Boulder-friend meetup.
 - **Trail:** ~2 mi / 3.2 km loop, ~98 ft / 30 m gain, easy, stroller-friendly (AllTrails / CKAR)
 - [CKAR Wonderland Lake hike + playground (Nov 4)](https://www.instagram.com/p/DfV6UfuRG64/)
+- [CKAR: 4 kid hikes under 2 miles (Dec 14)](https://www.instagram.com/p/Dg840RjNfwi/)
 - [City of Boulder: Wonderland Lake trailhead](https://bouldercolorado.gov/trailhead/wonderland-lake)
 - [City of Boulder: Wonderland Lake Park](https://bouldercolorado.gov/locations/wonderland-lake-park)
 - [AllTrails: Wonderland Lake Trail](https://www.alltrails.com/trail/us/colorado/wonderland-lake-trail)
