@@ -3,7 +3,7 @@
 Updated: 2026-12-14  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 123
+Places: 124
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -428,6 +428,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Instagram @coloradokidsarerad](https://www.instagram.com/coloradokidsarerad/)
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
 - [Days in Denver April newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-april-newsletter-c7d0)
+- [Days.in.denver: 4 free winter walks around Denver (Dec 17)](https://www.instagram.com/p/DhDUXSvFZsz/)
 
 ## Carpio-Sanguinette Park (near)
 
@@ -919,6 +920,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Colorado Kids Are Rad Bluff Lake post (Nov 16)](https://www.instagram.com/p/Df0z804RDRB/)
 - [Bluff Lake Nature Center — Visiting](https://www.blufflake.org/about/visiting)
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
+- [Days.in.denver: 4 free winter walks around Denver (Dec 17)](https://www.instagram.com/p/DhDUXSvFZsz/)
 
 ## Big Dry Creek Park (near)
 
@@ -1023,6 +1025,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [USFWS: Rocky Mountain Arsenal](https://www.fws.gov/refuge/rocky-mountain-arsenal)
 - [USFWS: Visit us (hours, rules)](https://www.fws.gov/refuge/rocky-mountain-arsenal/visit-us)
 - [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
+- [Days.in.denver: 4 free winter walks around Denver (Dec 17)](https://www.instagram.com/p/DhDUXSvFZsz/)
 
 ## Bates-Logan Park (near)
 
@@ -1050,6 +1053,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
 - [Days in Denver April newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-april-newsletter-c7d0)
 - [Four Mile Historic Park](https://www.fourmilepark.org/)
+
+## Denver Premium Outlets Playground (Thornton) (near)
+
+- **Address:** 13801 Grant St, Thornton, CO 80023 (play area on the north side of the outlet shops)
+- **Drive:** ~29 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~12.3 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 17: free outdoor playground right at the outlets, with a dino-themed toddler play area alongside big-kid climbing structures and slides.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-17; Slides and Sunshine playground review
+- **Hours:** Outdoor playground open daily during shopping center hours (check premiumoutlets.com/outlet/denver for seasonal/holiday hours)
+- **Cost:** Free
+- **Toddler tip:** Separate dino-themed toddler play area plus big-kid climbing structures and a very tall slide; indoor restrooms near the center of the outlet mall. Easy combo with errands or shopping.
+- [Colorado Kids Are Rad: Denver Premium Outlets playground (Dec 17)](https://www.instagram.com/p/DhCDEBExE-b/)
+- [Denver Premium Outlets (official site)](https://www.premiumoutlets.com/outlet/denver)
+- [Slides & Sunshine: playground review](https://slidesandsunshine.com/denver-premium-outlets-thornton/)
 
 ## Washington Park (near)
 
@@ -1187,6 +1203,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Colorado Mama Life Morrison Nature Center reel (Oct 18)](https://www.instagram.com/coloradomamalife/reel/DeqDv8ST6Aw/)
 - [CKAR Morrison Nature Center reel (Nov 24)](https://www.instagram.com/p/DgJedEsRY-Z/)
 - [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
+- [Days.in.denver: 4 free winter walks around Denver (Dec 17)](https://www.instagram.com/p/DhDUXSvFZsz/)
 
 ## Little Monkey Bizness (Westminster) (FARTHER)
 

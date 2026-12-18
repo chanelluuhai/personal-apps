@@ -12,6 +12,38 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-18 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 16 pass:
+  - @days.in.denver: Dec 17 four free winter adventure loops around Denver: Star K Ranch Open Space Loop (0.8 mi), Bluff Lake Loop (~1 mi), Lake Mary Loop at Rocky Mountain Arsenal (0.6 mi), and Sloan's Lake Loop (2.6 mi). All four are already pinned; added the Dec 17 link to each pin (and added @days.in.denver to Rocky Mountain Arsenal NWR).
+  - @colorado.kids.explore: embed returned `contextJSON: null` (login-walled). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 18 mom-gut playground post (no specific venue). Dec 17 Denver Premium Outlets, 13801 Grant St, Thornton: free outdoor playground with a dino-themed toddler play area and big-kid climbing structures/slides (new pin; ~29 min).
+  - @coloradomamalife: Dec 17 roundup of 24 kid-friendly New Year's Eve plans (Thu Dec 31): added three verified local events — Noon Year's Eve at Apex Center in Arvada (11 AM–1 PM, noon balloon drop; ~3 min), Noon Year's Eve PJs Party at The Eddy in Golden (11 AM & 1 PM seatings, kids under 5 free, reservations required; ~14 min), and 3rd Annual Noon Year's Eve with DJ & 1 at The Golden Mill (12–4 PM, 2,000-balloon drop & toast at 4 PM; ~13 min). Skipped farther mountain/regional stops mentioned in the caption (Glenwood Springs, Fort Morgan, Telluride, Greeley).
+  - @littleradadventure: Dec 18 Avenues at Northfield — Festivities at Holiday HQ, Dec 19–20, 12–4 PM: free Mrs. Claus & Sparkle Elf meet-and-greet Saturday, free kids' crafts + Denver Dolls 1–3 PM Sunday (new event; confirmed on avenuesatnorthfield.com; ~24 min). Dec 17 FordAmbassador / onX Elite recap (no local venue). Dec 16 Chaffee County / Buena Vista getaway (~2+ hr; skipped).
+  - @destinationswithdrew: Dec 16 Breckenridge vacation rental ("Big House in Breckenridge"; ~1.5+ hr mountain stay; skipped).
+- Destinations with Drew Facebook (facebookexternalhit UA): profile og:title/og:description only (no reel captions; none guessed).
+- City of Arvada calendar (WebFetch Dec 2026 & Jan 2027) and Olde Town Arvada events page: nothing new. Arvada calendar shows only government meetings and the Dec 21 Winter Solstice Celebration (6–8 PM, skipped as evening). Olde Town Arvada shows "No events at the moment."
+- Days.in.denver beehiiv: sitemap's newest issues are still the Dec 1 December newsletter and holiday guide.
+- Little Rad Adventure site feed: newest post is still Pennsylvania (Nov 5).
+- TikTok @colorado.kids.explore / @coloradomamalife: generic "TikTok - Make Your Day" title only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Closed/moved check: no closure or move came up in any feed or organizer page this pass.
+- Drive times via public OSRM from the 64th & Ward base (geocoded with Photon).
+
+**New pins (1)**
+- Denver Premium Outlets Playground, 13801 Grant St, Thornton: free outdoor playground with a dino-themed toddler play area and big-kid slides/climbers (CKAR Dec 17) (~29 min)
+
+**Updated pins (4)**
+- Morrison Nature Center at Star K Ranch, Bluff Lake Nature Center, Rocky Mountain Arsenal NWR, Sloan's Lake Park: added the Days.in.denver Dec 17 free winter-walks post
+
+**New events (4)**
+- Sat–Sun Dec 19–20, 12:00–4:00 PM: Avenues at Northfield — Festivities at Holiday HQ, free Mrs. Claus meet-and-greet (Sat) & kids' crafts + Denver Dolls (Sun) (Little Rad Dec 18) (~24 min)
+- Thu Dec 31, 11:00 AM–1:00 PM: Noon Year's Eve at Apex Center, Arvada — games, crafts, noon countdown & balloon drop (CML Dec 17) (~3 min)
+- Thu Dec 31, 11:00 AM–3:00 PM (11 AM & 1 PM seatings): Noon Year's Eve PJs Party at The Eddy, Golden — brunch buffet, countdown toast, kids under 5 free, reservations required (CML Dec 17) (~14 min)
+- Thu Dec 31, 12:00–4:00 PM: 3rd Annual Noon Year's Eve with DJ & 1 at The Golden Mill — 2,000-balloon drop & toast at 4 PM (CML Dec 17) (~13 min)
+
+**Closed / moved:** none found.
+
 ## Scrub window (2026-12-16 Mon/Wed/Fri pass)
 
 **Checked**

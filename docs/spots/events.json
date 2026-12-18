@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-16",
-    "as_of": "2026-12-16",
+    "updated": "2026-12-18",
+    "as_of": "2026-12-18",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -1609,6 +1609,60 @@
       "drive_note": "~43 min from the 64th & Ward base (farther than 30 min)",
       "source": "Little Rad Adventure IG Dec 15 (https://www.instagram.com/p/Dg-Tct-ppac/); flydenver.com",
       "note": "New this year: an outdoor aviation-themed light display on the plaza, free and open to the public, good for family photos (Little Rad; flydenver.com)."
+    },
+    {
+      "id": "avenues-northfield-holiday-hq-2026",
+      "title": "Avenues at Northfield: Festivities at Holiday HQ (free family weekend)",
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "time": "Sat & Sun 12:00–4:00 PM",
+      "place": "Avenues at Northfield, 8340 Northfield Blvd, Denver, CO 80238",
+      "lat": 39.785268,
+      "lng": -104.883542,
+      "link": "https://www.avenuesatnorthfield.com/event/45445-avenues-illuminate",
+      "drive_note": "~24 min from the 64th & Ward base",
+      "source": "Little Rad Adventure IG Dec 18 (https://www.instagram.com/p/DhEz6a3pXAP/); avenuesatnorthfield.com",
+      "note": "Free weekend festivities at Holiday HQ on Main Street. Sat Dec 19 (12–4 PM): meet Mrs. Claus & her Sparkle Elf, Santa mailbox, and gift wrapping. Sun Dec 20 (12–4 PM): free kids' crafts with Crafty Chassis plus roaming Denver Dolls performances (1–3 PM). Free Santa photos also available nearby at Bass Pro Shops."
+    },
+    {
+      "id": "apex-center-noon-years-eve-2026",
+      "title": "Noon Year's Eve at Apex Center (balloon drop)",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11:00 AM–1:00 PM",
+      "place_id": "apex-center",
+      "place": "Apex Center, 13150 W 72nd Ave, Arvada, CO 80005",
+      "link": "https://denver.kidsoutandabout.com/content/noon-years-eve-apex-center-2",
+      "drive_note": "~3 min from the 64th & Ward base",
+      "source": "Colorado Mama Life IG Dec 17 NYE roundup (https://www.instagram.com/p/DhD1ANVGMGK/); Kids Out and About Denver / Apex PRD",
+      "note": "Family Noon Year's Eve party with games, crafts, music, dancing, and a noon countdown + balloon drop (ice skating is an additional purchase). Check apexprd.org for pricing and registration."
+    },
+    {
+      "id": "the-eddy-noon-years-eve-pjs-2026",
+      "title": "Noon Year's Eve PJs Party at The Eddy (brunch + countdown toast)",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11:00 AM–3:00 PM (seatings at 11:00 AM & 1:00 PM; reservations required)",
+      "place": "The Eddy Taproom & Hotel, 1640 8th St, Golden, CO 80401",
+      "lat": 39.754457,
+      "lng": -105.234155,
+      "link": "https://www.visitgolden.com/event/noon-years-eve-pjs-party-at-the-eddy/",
+      "drive_note": "~14 min from the 64th & Ward base",
+      "source": "Colorado Mama Life IG Dec 17 NYE roundup (https://www.instagram.com/p/DhD1ANVGMGK/); visitgolden.com",
+      "note": "Show up in pajamas for a Noon Year's Eve brunch buffet with a countdown toast at both seatings (11 AM & 1 PM), balloon artist, face painting, coloring, and kid-friendly music & dancing. Adults $50, kids under 12 $25, children under 5 free. Reservations required."
+    },
+    {
+      "id": "golden-mill-noon-years-eve-2026",
+      "title": "3rd Annual Noon Year's Eve with DJ & 1 at The Golden Mill",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "12:00–4:00 PM (DJ starts 1:00 PM; balloon drop & toast at 4:00 PM)",
+      "place_id": "golden-mill",
+      "place": "The Golden Mill, 1012 Ford St, Golden, CO 80401",
+      "link": "https://www.thegoldenmill.com/events/3rd-annual-noon-years-eve-with-dj-1",
+      "drive_note": "~13 min from the 64th & Ward base",
+      "source": "Colorado Mama Life IG Dec 17 NYE roundup (https://www.instagram.com/p/DhD1ANVGMGK/); thegoldenmill.com",
+      "note": "Family-friendly afternoon dance party with DJ & 1 spinning at 1 PM, hot bar all day, a 2,000-balloon drop at 4 PM, and complimentary 4 PM toast (Martinelli's sparkling apple juice for kids, mini High Life for adults)."
     }
   ]
 }
