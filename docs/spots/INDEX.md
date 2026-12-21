@@ -3,7 +3,7 @@
 Updated: 2026-12-14  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 124
+Places: 125
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -1027,6 +1027,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
 - [Days.in.denver: 4 free winter walks around Denver (Dec 17)](https://www.instagram.com/p/DhDUXSvFZsz/)
 
+## KidStrong Littleton (parent-child toddler classes) (near)
+
+- **Address:** 5066 S Wadsworth Blvd #109, Littleton, CO 80123
+- **Drive:** ~28 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~13.2 mi straight-line)
+- **Why:** Chanel tried a free trial class here with Felix after visiting The Lucky Shovel (~12 min away) and called it an amazing morning. KidStrong runs coach-led 45-minute development classes grouped by stage (Crawling–Walking, Walking–2 Years, 2–3 Years and up), with parents on the floor for kids under 4.
+- **Source:** Chanel Luu — visited for a free trial class (Dec 2026); kidstrong.com Littleton location page and class schedule
+- **Hours:** Class times only (45-min classes). For ~23 months: Walking–2 Years Sat 9:15am and Sun 9:30am; 2–3 Years Wed 10:15am and 4:30pm, Thu 9:15am/4:30pm, Sat and Sun 10:15am (MT). No toddler classes on Mondays or Tuesdays per the schedule checked Dec 21, 2026.
+- **Cost:** Free trial class (reserve ahead). Membership per kidstrong.com/locations/littleton: $129/mo with a 6-month commitment or $159/mo month-to-month; one 45-min class per week.
+- **Toddler tip:** Very active, movement-based class: chase games, bean bag tosses, cargo net climbs, obstacle courses. A parent joins on the floor for kids under 4. Classes are reserved spots for members and trial families, and walk-ins aren't accepted, so book the trial ahead online or call 720-662-7362.
+- [KidStrong Littleton: classes, schedule & free trial](https://www.kidstrong.com/locations/littleton/)
+- [KidStrong Littleton: weekly schedule](https://www.kidstrong.com/locations/littleton/#schedule)
+- [The Lucky Shovel (pair for a Littleton morning)](https://theluckyshovel.com/)
+
 ## Bates-Logan Park (near)
 
 - **Address:** 2938 S Logan St, Englewood, CO 80113
@@ -1250,11 +1263,11 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 
 - **Address:** 2630 W Belleview Ave, Suite 170, Littleton, CO 80123 (Riverside Downs Shopping Center)
 - **Drive:** ~32 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~14.6 mi straight-line)
-- **Why:** Colorado Kids Are Rad Nov 28 (Small Business Saturday): "SAND PLAY + LATTES", calling it a new Littleton gem. The Lucky Shovel's site describes a boutique indoor sand-play studio with three themed sand areas (shipwreck with gold coins, dinosaur fossil dig, gem cave) plus made-to-order espresso for grown-ups. Opened Nov 7, 2026 (Littleton Independent).
+- **Why:** Colorado Kids Are Rad Nov 28 (Small Business Saturday): "SAND PLAY + LATTES", calling it a new Littleton gem. The Lucky Shovel's site describes a boutique indoor sand-play studio with three themed sand areas (shipwreck with gold coins, dinosaur fossil dig, gem cave) plus made-to-order espresso for grown-ups. Opened Nov 7, 2026 (Littleton Independent). Chanel visited with Felix (Dec 2026): a small spot, great latte, and about a 30-minute stay; she then drove ~12 min to a KidStrong free trial class.
 - **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-11-28; theluckyshovel.com; Littleton Independent Nov 25, 2026
-- **Hours:** Daily 9 AM–4 PM; closed New Year's Day, Easter, July 4, Thanksgiving, Christmas Eve and Christmas Day
-- **Cost:** Walk-in, pay at checkout by time played: $17 (30 min), $20 (60 min), $23 (90 min), $26 (120 min) per child; up to 2 adults free
-- **Toddler tip:** Good indoor pick for cold days with a ~22-month-old. Walk-ins only (first come, first served), so go right at 9 AM opening on weekends. The owner told the Littleton Independent the sand is non-toxic. One signed adult waiver is required (do it online ahead). Bring a change of clothes and expect sand in shoes.
+- **Hours:** Daily 9 AM–4 PM; closed New Year's Day, Easter, July 4, Thanksgiving, Christmas Eve, Christmas Day and the day after Christmas. Early close at 1 PM on Dec 23 and Dec 31
+- **Cost:** $17 (30 min), $20 (60 min), $23 (90 min) per child; up to 2 adults free. Since Dec 12, 2026, open-play reservations (entry every 30 min, up to 90 min) are available and honored ahead of walk-ins; book each child, especially weekends and school breaks
+- **Toddler tip:** Good indoor pick for cold days with a ~23-month-old. Chanel's visit: small, calm space; plan on about 30 minutes. Reservations are encouraged (walk-ins after reserved guests), so go right at 9 AM opening on weekends. The owner told the Littleton Independent the sand is non-toxic. One signed adult waiver is required (do it online ahead). Bring a change of clothes and expect sand in shoes.
 - [CKAR: The Lucky Shovel sand play reel (Nov 28)](https://www.instagram.com/p/DgShj79trnr/)
 - [The Lucky Shovel: hours & location](https://theluckyshovel.com/hours-location/)
 - [The Lucky Shovel: pricing](https://theluckyshovel.com/pricing/)

@@ -12,6 +12,11 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Chanel visit (2026-12-21)
+
+- Updated pin: **The Lucky Shovel**, 2630 W Belleview Ave Ste 170, Littleton. Already pinned from CKAR Nov 28. Chanel visited with Felix: small spot, great latte, ~30-minute stay. Hours, holiday closures (adds day after Christmas; 1 PM early close Dec 23 and Dec 31) and the Dec 12 reservation change refreshed from theluckyshovel.com.
+- New pin: **KidStrong Littleton**, 5066 S Wadsworth Blvd #109, Littleton. Chanel did a free trial class ~12 min from The Lucky Shovel and loved it. Class times, pricing and trial rules from kidstrong.com/locations/littleton and its schedule (checked 2026-12-21).
+
 ## Scrub window (2026-12-18 Mon/Wed/Fri pass)
 
 **Checked**
