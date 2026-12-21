@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-14  
+Updated: 2026-12-21  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 125
+Places: 126
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -116,6 +116,18 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [City of Arvada calendar (Nature Playdate, Storytime)](https://www.arvadaco.gov/calendar.aspx)
 - [Directions and hours](https://www.arvadaco.gov/1255/Directions-and-Hours)
 - [CKAR: 15 free indoor outings around Denver (Dec 5)](https://www.instagram.com/p/DgkmYOBRnwq/)
+
+## Pioneer Park Playground (Arvada) (near)
+
+- **Address:** 12100 W 82nd Ave, Arvada, CO 80005
+- **Drive:** ~7 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~2.3 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 21: newly renovated baseball-themed playground ('Take Me Out to the Ballgame', reopened Dec 10, 2026) with a toddler-friendly play area, giant hot dog and baseball bat to climb on, slides, and an infant/toddler swing.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-21; City of Arvada Pioneer Park Playground Renovation
+- **Hours:** City of Arvada park (open daily during daylight hours)
+- **Cost:** Free
+- **Toddler tip:** Brand-new poured-in-place safety surfacing, shade canopy, ADA-compliant play features, toddler-friendly play area, giant hot dog climber, side-by-side slide, cup spinner, and one infant/toddler swing + two belt swings. Parking heads-up (CKAR): the gate to the baseball-field lot was locked when they visited — park behind Simms Street Recreation Center (11706 W 82nd Ave) and walk/bike over.
+- [Colorado Kids Are Rad: Pioneer Park playground (Dec 21)](https://www.instagram.com/p/DhMXmvbxsx3/)
+- [City of Arvada: Pioneer Park Playground Renovation](https://www.arvadaco.gov/1405/Pioneer-Park-Playground-Renovation)
 
 ## Wheat Ridge Recreation Center Pool (near)
 

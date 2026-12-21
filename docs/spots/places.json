@@ -53,8 +53,8 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-12-14",
-    "scrub_window": "2026-12-14 Mon/Wed/Fri pass: Instagram posts from Dec 11–14 via public profile embeds (Days, CKAR, CML, Little Rad, and Destinations with Drew; the Colorado Kids Explore embed was login-walled again), plus the City of Arvada calendar (December list view), Olde Town Arvada events, the Days beehiiv sitemap, the Little Rad site feed, and the Destinations with Drew FB og meta. New pin: Indian Hot Springs, Idaho Springs (CML Dec 13; ~40 min). No new events within range. No closures found. Facebook and TikTok captions were login-walled.",
+    "updated": "2026-12-21",
+    "scrub_window": "2026-12-21 Mon/Wed/Fri pass: Instagram posts from Dec 18–21 via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; @colorado.kids.explore embed returned contextJSON: null / login-walled), plus City of Arvada calendar (Dec 2026 & Jan 2027), Olde Town Arvada events, Days beehiiv sitemap, Little Rad site, Destinations with Drew FB og meta, and TikTok checks. New pin: Pioneer Park Playground, Arvada (CKAR Dec 21; newly renovated Dec 10, 2026; ~7 min). No new local events. No closures or moves found. Facebook and TikTok captions were login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
   "places": [
@@ -5373,6 +5373,41 @@
       "farther_than_30min": false,
       "approx_drive_minutes": 28,
       "straight_line_miles": 13.2
+    },
+    {
+      "id": "pioneer-park-arvada",
+      "name": "Pioneer Park Playground (Arvada)",
+      "lat": 39.845158,
+      "lng": -105.134251,
+      "address": "12100 W 82nd Ave, Arvada, CO 80005",
+      "why": "Colorado Kids Are Rad Dec 21: newly renovated baseball-themed playground ('Take Me Out to the Ballgame', reopened Dec 10, 2026) with a toddler-friendly play area, giant hot dog and baseball bat to climb on, slides, and an infant/toddler swing.",
+      "source": "Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-21; City of Arvada Pioneer Park Playground Renovation",
+      "source_accounts": [
+        "@coloradokidsarerad"
+      ],
+      "links": [
+        {
+          "label": "Colorado Kids Are Rad: Pioneer Park playground (Dec 21)",
+          "url": "https://www.instagram.com/p/DhMXmvbxsx3/"
+        },
+        {
+          "label": "City of Arvada: Pioneer Park Playground Renovation",
+          "url": "https://www.arvadaco.gov/1405/Pioneer-Park-Playground-Renovation"
+        }
+      ],
+      "hours": "City of Arvada park (open daily during daylight hours)",
+      "cost": "Free",
+      "toddler_notes": "Brand-new poured-in-place safety surfacing, shade canopy, ADA-compliant play features, toddler-friendly play area, giant hot dog climber, side-by-side slide, cup spinner, and one infant/toddler swing + two belt swings. Parking heads-up (CKAR): the gate to the baseball-field lot was locked when they visited — park behind Simms Street Recreation Center (11706 W 82nd Ave) and walk/bike over.",
+      "tags": [
+        "outdoor",
+        "playground",
+        "free",
+        "arvada"
+      ],
+      "drive_note": "~7 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~2.3 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 7,
+      "straight_line_miles": 2.3
     }
   ]
 }

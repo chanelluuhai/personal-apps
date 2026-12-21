@@ -12,6 +12,33 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-21 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 18 pass:
+  - @days.in.denver: Dec 21 Generation Wild printable Adventure Gift Certificates (#ad; mentions sledding at Wallace Park, already pinned; no new venue or event).
+  - @colorado.kids.explore: embed returned `contextJSON: null` (login-walled). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 21 **Pioneer Park**, 12100 W 82nd Ave, Arvada, CO 80005 — newly renovated baseball-themed playground (City of Arvada TLC renovation opened Dec 10, 2026) with a toddler-friendly play area, giant hot dog & baseball bat climbers, slides, poured-in-place surfacing, shade canopy, and an infant/toddler swing; parking heads-up to use Simms Street Recreation Center lot if the baseball-field gate is locked (new pin; ~7 min). Dec 20 holiday travel reel (no local venue). Dec 19 DEN airport pre-flight pit stops (#ad, travel/airside; skipped).
+  - @coloradomamalife: no new posts since the Dec 17 NYE roundup (already scrubbed Dec 18).
+  - @littleradadventure: Dec 20 MAC.BID Colorado Springs (#ad, liquidation auction store ~1.5 hr away; skipped). Dec 20 C Lazy U Ranch in Granby (~1.5+ hr mountain resort; skipped). Dec 19 Denver Zoo Family Plus Membership giveaway (Dec 19–23; Denver Zoo already pinned). Dec 19 Chaffee County / Buena Vista / Salida winter getaway (~2+ hr; skipped).
+  - @destinationswithdrew: Dec 20 Iron Mountain Hot Springs in Glenwood Springs (~2.5+ hr, 21+ All Access pools; skipped). Dec 18 Creede, CO (~4.5+ hr; skipped).
+- Destinations with Drew Facebook (facebookexternalhit UA): profile og:title/og:description only (no reel captions; none guessed).
+- City of Arvada calendar (WebFetch Dec 2026 & Jan 2027) and Olde Town Arvada events page: nothing new. Dec 2026 shows only government meetings and tonight's Dec 21 Winter Solstice Celebration (6–8 PM, skipped as evening); Jan 2027 has no events listed yet. Olde Town Arvada shows "No events at the moment."
+- Days.in.denver beehiiv: sitemap's newest issues are still the Dec 1 December newsletter and holiday guide.
+- Little Rad Adventure site (WebFetch; RSS feed returned 403): newest dated post is still Pennsylvania (Nov 5, 2026).
+- TikTok @colorado.kids.explore / @coloradomamalife: generic profile titles only (no captions). Facebook (other accounts): login-walled; not re-tried.
+- Closed/moved check: no closure or move came up in any feed or organizer page this pass.
+- Drive time via public OSRM from the 64th & Ward base (geocoded with US Census geocoder + verified Arvada park coordinates).
+
+**New pins (1)**
+- Pioneer Park Playground, 12100 W 82nd Ave, Arvada: newly renovated baseball-themed playground (reopened Dec 10, 2026) with toddler play area, giant hot dog climber, poured-in-place surfacing, shade canopy, and infant/toddler swing (CKAR Dec 21) (~7 min)
+
+**Updated pins:** none.
+
+**New events:** none.
+
+**Closed / moved:** none found.
+
 ## Chanel visit (2026-12-21)
 
 - Updated pin: **The Lucky Shovel**, 2630 W Belleview Ave Ste 170, Littleton. Already pinned from CKAR Nov 28. Chanel visited with Felix: small spot, great latte, ~30-minute stay. Hours, holiday closures (adds day after Christmas; 1 PM early close Dec 23 and Dec 31) and the Dec 12 reservation change refreshed from theluckyshovel.com.
