@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-21  
+Updated: 2026-12-23  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 126
+Places: 127
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -1284,6 +1284,18 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [The Lucky Shovel: hours & location](https://theluckyshovel.com/hours-location/)
 - [The Lucky Shovel: pricing](https://theluckyshovel.com/pricing/)
 - [Littleton Independent: The Lucky Shovel opens (Nov 25, 2026)](https://www.littletonindependent.net/business/the-lucky-shovel-opens-in-littleton/article_4d56a745-85c8-468f-a430-62887b29be69.html)
+
+## Go Bonkers (Town Center at Aurora) (FARTHER)
+
+- **Address:** 14200 E Alameda Ave, Unit 2043A (2nd floor, Town Center at Aurora), Aurora, CO 80012
+- **Drive:** ~32 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~18.2 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 23: indoor play space on the 2nd floor of Town Center at Aurora with slides, a mini roadway for cruising, pretend play town with a supermarket, ball pits, a dedicated 4-and-under toddler area, and a café (Fri–Sun). CKAR notes none of the play structures feel overwhelmingly big for toddlers.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-23; gobonkersallday.com
+- **Hours:** Mon–Thu 11:00 AM–8:00 PM; Fri–Sat 10:00 AM–8:00 PM; Sun 12:00–6:00 PM (holiday hours may vary; café open Fri–Sun)
+- **Cost:** $18 1-hour pass or $25 all-day pass (ages 1–10; same-day re-entry on all-day pass); first adult free per child, extra adults $5; babies under 1 free with paying sibling. Grip socks required ($3 or bring your own).
+- **Toddler tip:** Dedicated toddler area for kids 4 and under; walk-in open play with no reservation needed (online waiver available). Best entrance: mall entrance by Aurora Eatery, take the escalator up to Level 2. Small personal snacks allowed in the seating area (no outside meals).
+- [Colorado Kids Are Rad: Go Bonkers Aurora (Dec 23)](https://www.instagram.com/p/DhRirbrxxOv/)
+- [Go Bonkers: Plan Your Visit (hours & pricing)](https://gobonkersallday.com/plan-your-visit/)
 
 ## Clement Park (+ Columbine Library) (FARTHER)
 

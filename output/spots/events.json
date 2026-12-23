@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-18",
-    "as_of": "2026-12-18",
+    "updated": "2026-12-23",
+    "as_of": "2026-12-23",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -1663,6 +1663,85 @@
       "drive_note": "~13 min from the 64th & Ward base",
       "source": "Colorado Mama Life IG Dec 17 NYE roundup (https://www.instagram.com/p/DhD1ANVGMGK/); thegoldenmill.com",
       "note": "Family-friendly afternoon dance party with DJ & 1 spinning at 1 PM, hot bar all day, a 2,000-balloon drop at 4 PM, and complimentary 4 PM toast (Martinelli's sparkling apple juice for kids, mini High Life for adults)."
+    },
+    {
+      "id": "childrens-museum-noon-years-eve-2026",
+      "title": "Noon Year's Eve at Children's Museum of Denver",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "10:00 AM–3:00 PM (ball drop every hour)",
+      "place_id": "childrens-museum-denver",
+      "place": "Children's Museum of Denver at Marsico Campus, 2121 Children's Museum Dr, Denver, CO 80211",
+      "link": "https://www.mychildsmuseum.org/whats-happening",
+      "drive_note": "~20 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); mychildsmuseum.org",
+      "note": "Hourly ball drops from 10 AM to 3 PM so toddlers can catch a countdown before nap time; confirm admission/tickets on mychildsmuseum.org."
+    },
+    {
+      "id": "wow-childrens-museum-nye-2026",
+      "title": "New Year's Eve Party at WOW! Children's Museum",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "10:00 AM or 1:00 PM sessions (museum closed for regular open play on Dec 31)",
+      "place": "WOW! Children's Museum, 110 N Harrison Ave, Lafayette, CO 80026",
+      "lat": 39.998367,
+      "lng": -105.089275,
+      "link": "https://wowchildrensmuseum.org/calendar/",
+      "drive_note": "~24 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); wowchildrensmuseum.org",
+      "note": "Two daytime NYE sessions (10 AM & 1 PM) with balloon animals, face painting, and dancing. Museum is closed for regular open play on NYE; advance tickets/registration apply."
+    },
+    {
+      "id": "dmns-cosmic-countdown-2026",
+      "title": "Cosmic Countdown: A Stellar New Year's Eve Celebration at DMNS",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "Timed ticket sessions (daytime)",
+      "place_id": "dmns-nature-play",
+      "place": "Denver Museum of Nature & Science, 2001 Colorado Blvd, Denver, CO 80205",
+      "link": "https://www.dmns.org/purchase/tickets/events/cosmic-countdown-a-stellar-new-years-eve-celebration/",
+      "drive_note": "~24 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); dmns.org",
+      "note": "Space-themed daytime countdown with mini rockets, space crafts, and live demos. Event ticket does not require a separate General Admission ticket and lets you explore the museum before/after your session."
+    },
+    {
+      "id": "columbine-library-noon-years-eve-2026",
+      "title": "Noon Year's Eve Dance Party at Columbine Library (FREE)",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11:00 AM–12:30 PM",
+      "place_id": "clement-park",
+      "place": "Columbine Library, Littleton, CO",
+      "link": "https://jeffcolibrary.bibliocommons.com/v2/events?locations=CL&q=Noon+Year",
+      "drive_note": "~24 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); Jeffco Public Library",
+      "note": "Free Jefferson County Public Library event for babies, toddlers, preschoolers, and kids: crafts, dancing led by Tippi Toes, and a countdown to noon."
+    },
+    {
+      "id": "anythink-wright-farms-noon-years-eve-2026",
+      "title": "Noon Year's Eve Party at Anythink Wright Farms (FREE)",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11:00 AM–12:30 PM",
+      "place_id": "anythink-wright-farms",
+      "place": "Anythink Wright Farms, Thornton, CO",
+      "link": "https://www.anythinklibraries.org/news/anythink-libraries-brings-back-frost-fest-with-reindeer-ice-skating-fire-dancers-and-a-noon-years-eve-countdown-before-bedtime/",
+      "drive_note": "~24 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); anythinklibraries.org",
+      "note": "Free Frost Fest Noon Year's Eve countdown featuring a live family-friendly concert by Colorado hip-hop duo The Reminders (also simulcast online)."
+    },
+    {
+      "id": "downtown-aquarium-sharkeys-nye-2026",
+      "title": "Sharkey's New Year's Eve Kids' Bash at Downtown Aquarium",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11:00 AM or 2:00 PM seatings (reservations required)",
+      "place_id": "downtown-aquarium-sharkeys-fun-zone",
+      "place": "Downtown Aquarium, 700 Water St, Denver, CO 80211",
+      "link": "https://denver.kidsoutandabout.com/content/sharkeys-new-years-eve-bash-downtown-aquarium-denver-1",
+      "drive_note": "~20 min from the 64th & Ward base",
+      "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); Kids Out and About Denver",
+      "note": "Buffet, beach ball / balloon drop, contests, and aquarium admission included; advance reservations required."
     }
   ]
 }

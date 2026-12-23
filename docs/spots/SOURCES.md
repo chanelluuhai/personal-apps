@@ -12,6 +12,23 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-23 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 21 pass:
+  - @days.in.denver: Dec 22 NYE roundup ("20 ways to ring in 2027 with your kids on Dec 31") — verified and added 6 new daytime toddler-friendly Dec 31 events: **Noon Year's Eve at Children's Museum of Denver** (10am–3pm, hourly ball drops), **New Year's Eve Party at WOW! Children's Museum** in Lafayette (10am or 1pm), **Cosmic Countdown at DMNS** (timed daytime tickets), **Noon Year's Eve Dance Party at Columbine Library** (11am–12:30pm, free), **Noon Year's Eve Party at Anythink Wright Farms** (11am–12:30pm, free, live concert with The Reminders), and **Sharkey's NYE Kids' Bash at Downtown Aquarium** (11am or 2pm). Stanley Marketplace, Apex Center, The Eddy, The Golden Mill, and Tivoli Quad Mile High Drone Shows were already listed; evening/older-kid/farther options skipped.
+  - @colorado.kids.explore: embed returned `contextJSON: null` (login-walled); Facebook profile returned og:title/og:description only; TikTok profile HTML returned no public video captions. Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 23 **Go Bonkers**, 14200 E Alameda Ave, Unit 2043A, Aurora, CO 80012 (2nd floor of Town Center at Aurora) — indoor play space with slides, mini roadway, pretend play town, ball pits, dedicated 4-and-under toddler area, and Fri–Sun café; verified hours/pricing on gobonkersallday.com (new pin; ~32 min, flagged `farther_than_30min`). Dec 22 DEN airport holiday tips (#ad, airside; skipped).
+  - @coloradomamalife: Dec 22 Buzz Attack Experience (#ad, girls' night game show; skipped). Dec 20 Yeast Beast Bakery gluten-free holiday cookies (not a toddler outing venue; skipped). Dec 20 Boogie Monsters family rave (recap of past Dec 12 Denver event; no upcoming 2027 dates found).
+  - @littleradadventure: Dec 23 winter mountain road-trip reel (#TeamBronco_Ambassador, no specific local venue; skipped). Dec 21 skiing-with-kids tips (#TeamBronco_Ambassador) & mountain highway reel (skipped). Site littleradadventure.com checked (newest post Nov 5, 2026, Pennsylvania; no new Colorado posts).
+  - @destinationswithdrew: Dec 20 Wyoming population fact reel (not Colorado; skipped). Facebook (facebookexternalhit UA) returned profile og:title/og:description only (no reel captions; none guessed).
+- Days.in.denver beehiiv: sitemap checked; latest posts remain Dec 1, 2026 (already scrubbed).
+- City of Arvada calendar (Dec 2026 & Jan 2027) and Olde Town Arvada events page: nothing new (only government meetings on Dec/Jan calendar; Olde Town Arvada shows "No events at the moment").
+
+**Material changes**
+- Added 1 new pin: **Go Bonkers (Town Center at Aurora)** (`go-bonkers-aurora`, CKAR Dec 23).
+- Added 6 new Dec 31 Noon Year's Eve events from Days.in.denver's Dec 22 roundup: Children's Museum of Denver, WOW! Children's Museum (Lafayette), DMNS Cosmic Countdown, Columbine Library (free), Anythink Wright Farms (free), and Downtown Aquarium Sharkey's NYE Bash.
+
 ## Scrub window (2026-12-21 Mon/Wed/Fri pass)
 
 **Checked**

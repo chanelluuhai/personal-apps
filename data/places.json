@@ -53,7 +53,7 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "scrub_window": "2026-12-21 Mon/Wed/Fri pass: Instagram posts from Dec 18–21 via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; @colorado.kids.explore embed returned contextJSON: null / login-walled), plus City of Arvada calendar (Dec 2026 & Jan 2027), Olde Town Arvada events, Days beehiiv sitemap, Little Rad site, Destinations with Drew FB og meta, and TikTok checks. New pin: Pioneer Park Playground, Arvada (CKAR Dec 21; newly renovated Dec 10, 2026; ~7 min). No new local events. No closures or moves found. Facebook and TikTok captions were login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
@@ -5408,6 +5408,41 @@
       "farther_than_30min": false,
       "approx_drive_minutes": 7,
       "straight_line_miles": 2.3
+    },
+    {
+      "id": "go-bonkers-aurora",
+      "name": "Go Bonkers (Town Center at Aurora)",
+      "lat": 39.711091,
+      "lng": -104.822895,
+      "address": "14200 E Alameda Ave, Unit 2043A (2nd floor, Town Center at Aurora), Aurora, CO 80012",
+      "why": "Colorado Kids Are Rad Dec 23: indoor play space on the 2nd floor of Town Center at Aurora with slides, a mini roadway for cruising, pretend play town with a supermarket, ball pits, a dedicated 4-and-under toddler area, and a café (Fri–Sun). CKAR notes none of the play structures feel overwhelmingly big for toddlers.",
+      "source": "Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-23; gobonkersallday.com",
+      "source_accounts": [
+        "@coloradokidsarerad"
+      ],
+      "links": [
+        {
+          "label": "Colorado Kids Are Rad: Go Bonkers Aurora (Dec 23)",
+          "url": "https://www.instagram.com/p/DhRirbrxxOv/"
+        },
+        {
+          "label": "Go Bonkers: Plan Your Visit (hours & pricing)",
+          "url": "https://gobonkersallday.com/plan-your-visit/"
+        }
+      ],
+      "hours": "Mon–Thu 11:00 AM–8:00 PM; Fri–Sat 10:00 AM–8:00 PM; Sun 12:00–6:00 PM (holiday hours may vary; café open Fri–Sun)",
+      "cost": "$18 1-hour pass or $25 all-day pass (ages 1–10; same-day re-entry on all-day pass); first adult free per child, extra adults $5; babies under 1 free with paying sibling. Grip socks required ($3 or bring your own).",
+      "toddler_notes": "Dedicated toddler area for kids 4 and under; walk-in open play with no reservation needed (online waiver available). Best entrance: mall entrance by Aurora Eatery, take the escalator up to Level 2. Small personal snacks allowed in the seating area (no outside meals).",
+      "tags": [
+        "indoor",
+        "play-cafe",
+        "toddler-area",
+        "aurora"
+      ],
+      "drive_note": "~32 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~18.2 mi straight-line)",
+      "farther_than_30min": true,
+      "approx_drive_minutes": 32,
+      "straight_line_miles": 18.2
     }
   ]
 }
