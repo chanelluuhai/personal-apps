@@ -12,6 +12,24 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-25 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 23 pass:
+  - @days.in.denver: Dec 24 holiday recap / Merry Christmas greeting (no new venue or event).
+  - @colorado.kids.explore: embed returned `contextJSON: null` (login-walled); Facebook profile ("Colorado Kids Explore - Big Rig Little Crew") returned og:title/og:description only; TikTok profile HTML returned generic title only (no captions). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 24 Michigan hometown trip recap (not Colorado; skipped).
+  - @coloradomamalife: Dec 25 holiday mental-health check-in (no venue/event). Dec 24 Hotel Polaris in Colorado Springs (~1 hr 15 min+ overnight hotel stay; skipped). Dec 23 "three Denver Christmas Day options" reel — caption tags @aquariumdenver (Downtown Aquarium, already pinned) plus @visitdenver / @onyxcoffeelab / @drinkorgain without naming other venues in text; video-only options not guessed.
+  - @littleradadventure: Dec 24 *A Christmas Carol* at Wolf Theatre / Denver Center for the Performing Arts (gift-idea post, runs through Dec 27; sit-down stage theater for older kids, skipped for ~20-month-old). Site littleradadventure.com checked (newest dated post remains Nov 5, 2026, Pennsylvania; no new Colorado posts).
+  - @destinationswithdrew: Dec 22 Crested Butte, CO (~4+ hr mountain town; skipped). Facebook (facebookexternalhit UA) returned profile og:title/og:description only (no reel captions; none guessed).
+- Days.in.denver beehiiv: sitemap checked; latest posts remain Dec 1, 2026 (already scrubbed).
+- City of Arvada calendar (Dec 2026 & Jan 2027) and Olde Town Arvada events page: nothing new (Dec shows only government meetings; Jan 2027 has no events listed yet; Olde Town Arvada shows "No events at the moment").
+- TikTok @colorado.kids.explore / @coloradomamalife: profile HTML returned titles only (no video captions). Facebook (other accounts): login-walled.
+- Closed/moved check: no closure or move came up in any feed or organizer page this pass.
+
+**Material changes**
+- None (no new pins, no new events, no closures or moves).
+
 ## Scrub window (2026-12-23 Mon/Wed/Fri pass)
 
 **Checked**
