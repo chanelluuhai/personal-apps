@@ -19606,6 +19606,168 @@
 },
 "yield": "6"
 },
+"pe-chocolate-covered-pretzel-rods": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "finger",
+"color": "#947f66",
+"creator": "thepickyeater",
+"date": "2026-12-22",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-26T15:43:30+00:00",
+"id": "pe-chocolate-covered-pretzel-rods",
+"ingredients": [
+"12 oz bag of chocolate chips",
+"12 oz bag of pretzel rods (30 pretzel rods)",
+"holiday sprinkles",
+"chopped nuts",
+"mini marshmallows"
+],
+"kind": "creator",
+"mealPrep": true,
+"mealPrep_basis": [
+"batch"
+],
+"minutes": 30,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-chocolate-covered-pretzel-rods.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/chocolate-covered-pretzel-rods/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Pour the chocolate chips into a medium glass mixing bowl. Microwave in 30-second increments, stirring between each increment, until the chocolate is melted.",
+"Dip the pretzel rods into the melted chocolate. Use a spatula to help you cover 3/4 of the rod. Lightly shake to remove any extra chocolate.",
+"Place the dipped rod over the baking sheet lined with parchment paper, sprinkle with your choice of sprinkles, nuts, or candies, gently twisting the rod to ensure all sides are covered.",
+"Place the pretzel rod on a baking sheet lined with parchment paper. Repeat for the rest of the pretzel rods until all chocolate or pretzels are used. The recipe will make about 30 pretzel rods.",
+"Place the baking sheets in the refrigerator for 10 minutes to set. Remove from the fridge and enjoy!"
+],
+"summary": "Making attractive and delicious little treats full of festive color does not get any easier than these chocolate pretzel rods. I dip the pretzels in melted dark chocolate and dress them up with colorf…",
+"tags": [
+"snack",
+"sweet",
+"finger food"
+],
+"thumb": "thumbs/pe-chocolate-covered-pretzel-rods.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 30 min total",
+"title": "Chocolate Covered Pretzel Rods",
+"url": "https://pickyeaterblog.com/chocolate-covered-pretzel-rods/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-22",
+"description": "Making attractive and delicious little treats full of festive color does not get any easier than these chocolate pretzel rods. I dip the pretzels in melted dark chocolate and dress them up with colorful sprinkles, chopped nuts, and mini marshmallows. I can make a whole batch in just 30 minutes, so they are ideal for holiday parties, homemade gifts, or an afternoon of decorating with the kids.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/chocolate-covered-pretzel-rods-8.jpg",
+"ingredients": [
+"12 oz bag of chocolate chips",
+"12 oz bag of pretzel rods (30 pretzel rods)",
+"holiday sprinkles",
+"chopped nuts",
+"mini marshmallows"
+],
+"keywords": [
+"chocolate covered pretzel rods"
+],
+"minutes": 30,
+"name": "Chocolate Covered Pretzel Rods",
+"recipeCategory": [
+"Dessert",
+"Snack"
+],
+"steps": [
+"Pour the chocolate chips into a medium glass mixing bowl. Microwave in 30-second increments, stirring between each increment, until the chocolate is melted.",
+"Dip the pretzel rods into the melted chocolate. Use a spatula to help you cover 3/4 of the rod. Lightly shake to remove any extra chocolate.",
+"Place the dipped rod over the baking sheet lined with parchment paper, sprinkle with your choice of sprinkles, nuts, or candies, gently twisting the rod to ensure all sides are covered.",
+"Place the pretzel rod on a baking sheet lined with parchment paper. Repeat for the rest of the pretzel rods until all chocolate or pretzels are used. The recipe will make about 30 pretzel rods.",
+"Place the baking sheets in the refrigerator for 10 minutes to set. Remove from the fridge and enjoy!"
+],
+"yield": "30"
+},
+"yield": "30"
+},
+"pe-chocolate-snowflakes": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#93898a",
+"creator": "thepickyeater",
+"date": "2026-12-22",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-26T15:43:33+00:00",
+"id": "pe-chocolate-snowflakes",
+"ingredients": [
+"2 cups vegan chocolate chips",
+"1 cup brown rice cereal"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 490,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-chocolate-snowflakes.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/chocolate-snowflakes/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Melt the chocolate chips in a glass bowl in the microwave in 30-second intervals, stirring in between each, until the chocolate is melted.",
+"Stir in the rice cereal until coated.",
+"Scoop into the molds. Make sure the chocolate is evenly distributed. Place in the refrigerator for at least one hour to set.",
+"Pop out of molds and enjoy."
+],
+"summary": "All I need are 2 simple ingredients to create these adorable vegan chocolate snowflakes. Made with dark vegan chocolate and crispy brown rice cereal, these treats are perfect for holiday parties, cook…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-chocolate-snowflakes.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 490 min total",
+"title": "Vegan Chocolate Snowflakes",
+"url": "https://pickyeaterblog.com/chocolate-snowflakes/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-22",
+"description": "All I need are 2 simple ingredients to create these adorable vegan chocolate snowflakes. Made with dark vegan chocolate and crispy brown rice cereal, these treats are perfect for holiday parties, cookie trays, and edible gifts. Each little snowflake has a crisp crunch tucked into the rich chocolate, and the shapes make them extra special for winter celebrations.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/chocolate-snowflakes-15.jpg",
+"ingredients": [
+"2 cups vegan chocolate chips",
+"1 cup brown rice cereal"
+],
+"keywords": [
+"chocolate snowflakes"
+],
+"minutes": 490,
+"name": "Vegan Chocolate Snowflakes",
+"recipeCategory": [
+"Dessert"
+],
+"steps": [
+"Melt the chocolate chips in a glass bowl in the microwave in 30-second intervals, stirring in between each, until the chocolate is melted.",
+"Stir in the rice cereal until coated.",
+"Scoop into the molds. Make sure the chocolate is evenly distributed. Place in the refrigerator for at least one hour to set.",
+"Pop out of molds and enjoy."
+],
+"yield": "10"
+},
+"yield": "10"
+},
 "pe-chocolate-sweet-potato-muffins": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -31830,6 +31992,94 @@
 },
 "yield": "12"
 },
+"pe-vegan-hot-chocolate-bombs": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#b5afa8",
+"creator": "thepickyeater",
+"date": "2026-12-21",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-26T15:43:35+00:00",
+"id": "pe-vegan-hot-chocolate-bombs",
+"ingredients": [
+"1 cup vegan dark chocolate",
+"1/2 cup cacao bits",
+"1 cup vegan marshmallows",
+"1/4 cup cocoa powder",
+"1/2 cup coconut sugar"
+],
+"kind": "creator",
+"mealPrep": true,
+"mealPrep_basis": [
+"steps mention freezing / make-ahead"
+],
+"minutes": 60,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-hot-chocolate-bombs.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-hot-chocolate-bombs/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Melt the chocolate chips or chocolate bar until melted. Brush the chocolate into the molds. If you chocolate goes on thick you can just do one coat. If you feel it is too thin, you can do two coats, placing in the fridge for 10 minutes in-between.",
+"Pop out of the chocolate from the molds. Even out the half circle on a warm pan so that the tops are not ragged. Do this carefully so you don’t melt the whole sphere. This should only take a couple seconds.",
+"In one side of the sphere, place in 1 tbsp of cacao bits. Top with marshmallows.If you want your ball to be super chocolatey you can place in 1 tsp of cocoa powder and 1 tbsp of sugar as well.",
+"Warm the other half of the sphere so that the edges are a bit melty and place it immediately onto the other half of the sphere. Press gently and place back into the freezer for 5 minutes to set. If you are not in a rush, this can be done in the fridge as well.",
+"You should have a bit of chocolate left over, drizzle that on top of the balls and let set.",
+"When you are ready to serve place the ball in a mug and pour hot plant based milk on top and watch the marshmallows pop out! Almond milk is delicious, but you can use any plant based milk."
+],
+"summary": "Chilly evenings just got more delicious and entertaining with these vegan hot chocolate bombs. Instead of spending excessive amounts on store-bought versions, all I need is 1 hour, dark chocolate, veg…",
+"tags": [
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-hot-chocolate-bombs.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 60 min total",
+"title": "Vegan Hot Chocolate Bombs",
+"url": "https://pickyeaterblog.com/vegan-hot-chocolate-bombs/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-21",
+"description": "Chilly evenings just got more delicious and entertaining with these vegan hot chocolate bombs. Instead of spending excessive amounts on store-bought versions, all I need is 1 hour, dark chocolate, vegan marshmallows, cacao nibs, cocoa powder, and coconut sugar. Pouring steaming hot plant milk over the chocolate shells creates an unbeatably creamy cup of homemade hot cocoa.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/11/vegan-hot-chocolate-bombs-12.jpg",
+"ingredients": [
+"1 cup vegan dark chocolate",
+"1/2 cup cacao bits",
+"1 cup vegan marshmallows",
+"1/4 cup cocoa powder",
+"1/2 cup coconut sugar"
+],
+"keywords": [
+"vegan hot chocolate bombs"
+],
+"minutes": 60,
+"name": "Vegan Hot Chocolate Bombs",
+"recipeCategory": [
+"Dessert",
+"Drinks"
+],
+"steps": [
+"Melt the chocolate chips or chocolate bar until melted. Brush the chocolate into the molds. If you chocolate goes on thick you can just do one coat. If you feel it is too thin, you can do two coats, placing in the fridge for 10 minutes in-between.",
+"Pop out of the chocolate from the molds. Even out the half circle on a warm pan so that the tops are not ragged. Do this carefully so you don’t melt the whole sphere. This should only take a couple seconds.",
+"In one side of the sphere, place in 1 tbsp of cacao bits. Top with marshmallows.If you want your ball to be super chocolatey you can place in 1 tsp of cocoa powder and 1 tbsp of sugar as well.",
+"Warm the other half of the sphere so that the edges are a bit melty and place it immediately onto the other half of the sphere. Press gently and place back into the freezer for 5 minutes to set. If you are not in a rush, this can be done in the fridge as well.",
+"You should have a bit of chocolate left over, drizzle that on top of the balls and let set.",
+"When you are ready to serve place the ball in a mug and pour hot plant based milk on top and watch the marshmallows pop out! Almond milk is delicious, but you can use any plant based milk."
+],
+"yield": "6"
+},
+"yield": "6"
+},
 "pe-vegan-lemon-pancakes": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -34593,6 +34843,100 @@
 },
 "yield": "6"
 },
+"pe-vegan-stuffed-butternut-squash": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#937242",
+"creator": "thepickyeater",
+"date": "2026-12-21",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-26T15:43:34+00:00",
+"id": "pe-vegan-stuffed-butternut-squash",
+"ingredients": [
+"1 whole butternut squash",
+"15 oz can of organic black beans",
+"15 oz can of fire roasted tomatoes",
+"1/2 cup quinoa",
+"1 cup vegetable stock",
+"1 cup frozen corn",
+"1/2 avocado (diced)",
+"1/4 cup cilantro (chopped)",
+"1 tsp chili powder",
+"1 tsp cumin",
+"1/2 tsp garlic powder",
+"1/2 tsp onion powder"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 65,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-stuffed-butternut-squash.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-stuffed-butternut-squash/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Preheat the oven to 400° F. Cut the butternut squash in half lengthwise. Scoop out the pulp and seeds from the center. Place the halves on a baking sheet lined with aluminum foil or parchment paper cut side down. Bake for 55-60 minutes.",
+"While the butternut squash is baking, prepare the quinoa. In a saucepan, bring 1/2 cup of quinoa and 1 cup of vegetable stock to a boil. Cover with a lid. Simmer on low for 15 minutes or until all liquid has been absorbed. Remove from heat and set aside.",
+"In a large skillet, combine the black beans and fire-roasted tomatoes over medium heat. Add the cooked quinoa. Stir to combine. Heat for 5 minutes. Add the frozen corn and spices. Stir to combine. Set aside.",
+"When the butternut squash is done roasting, remove it from the oven. Squash will be extremely hot to handle out of the oven. Flip the squash to check that it's cooked through. It should be golden brown and soft when pierced with a fork. Scoop squash out of the center while leaving a half inch border around the shell.",
+"Spoon the black bean quinoa filling into the butternut squash halves. Serve topped with cilantro and diced avocado."
+],
+"summary": "These vegan butternut squash boats will change the way you look at squash. I turn roasted butternut halves into a hearty meal filled with black beans, quinoa, fire-roasted tomatoes, and plenty of Sout…",
+"tags": [],
+"thumb": "thumbs/pe-vegan-stuffed-butternut-squash.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 65 min total",
+"title": "Vegan Stuffed Butternut Squash Boats",
+"url": "https://pickyeaterblog.com/vegan-stuffed-butternut-squash/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-21",
+"description": "These vegan butternut squash boats will change the way you look at squash. I turn roasted butternut halves into a hearty meal filled with black beans, quinoa, fire-roasted tomatoes, and plenty of Southwestern-inspired flavor.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/11/stuffed-butternut-squash-4.jpg",
+"ingredients": [
+"1 whole butternut squash",
+"15 oz can of organic black beans",
+"15 oz can of fire roasted tomatoes",
+"1/2 cup quinoa",
+"1 cup vegetable stock",
+"1 cup frozen corn",
+"1/2 avocado (diced)",
+"1/4 cup cilantro (chopped)",
+"1 tsp chili powder",
+"1 tsp cumin",
+"1/2 tsp garlic powder",
+"1/2 tsp onion powder"
+],
+"keywords": [
+"vegan stuffed butternut squash"
+],
+"minutes": 65,
+"name": "Vegan Stuffed Butternut Squash Boats",
+"recipeCategory": [
+"Main Course"
+],
+"steps": [
+"Preheat the oven to 400° F. Cut the butternut squash in half lengthwise. Scoop out the pulp and seeds from the center. Place the halves on a baking sheet lined with aluminum foil or parchment paper cut side down. Bake for 55-60 minutes.",
+"While the butternut squash is baking, prepare the quinoa. In a saucepan, bring 1/2 cup of quinoa and 1 cup of vegetable stock to a boil. Cover with a lid. Simmer on low for 15 minutes or until all liquid has been absorbed. Remove from heat and set aside.",
+"In a large skillet, combine the black beans and fire-roasted tomatoes over medium heat. Add the cooked quinoa. Stir to combine. Heat for 5 minutes. Add the frozen corn and spices. Stir to combine. Set aside.",
+"When the butternut squash is done roasting, remove it from the oven. Squash will be extremely hot to handle out of the oven. Flip the squash to check that it's cooked through. It should be golden brown and soft when pierced with a fork. Scoop squash out of the center while leaving a half inch border around the shell.",
+"Spoon the black bean quinoa filling into the butternut squash halves. Serve topped with cilantro and diced avocado."
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-vegetarian-fajita-bowl": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -34719,6 +35063,95 @@
 "yield": "4"
 },
 "yield": "4"
+},
+"pe-veggie-tray-christmas-tree": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#897e45",
+"creator": "thepickyeater",
+"date": "2026-12-22",
+"extraction": "recipe-page",
+"fetched_at": "2026-12-26T15:43:31+00:00",
+"id": "pe-veggie-tray-christmas-tree",
+"ingredients": [
+"5 pretzel sticks",
+"1 starfruit",
+"1 English cucumber (cut into thin slices)",
+"1 green bell pepper (cut into medium and small sticks)",
+"1/4 cup grape tomatoes",
+"1/2 cup sugar snap peas",
+"6 sprigs fresh dill"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-veggie-tray-christmas-tree.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/veggie-tray-christmas-tree/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Prepare your vegetables. Wash all of your vegetables. Slice the cucumber into thin rounds. Cut the green pepper into medium and small sticks. Cut the ends off of the snap peas. Slice the starfruit (you won't use the entire starfruit).",
+"Arrange the vegetables in rows starting with the cucumber slices, then the medium green pepper sticks, and the snap peas, repeat. Each row will be slightly more narrow than the one before. Arrange the small green peppers at the top to create a point.",
+"Arrange a few grape tomatoes around the tree. Place one slice of the starfruit on the top of the tree, and a few smaller slices around the tree. Add a few sprigs of dill around the edges.",
+"Place pretzels sticks on the bottom center underneath the cucumber slices. Serve with a side of hummus or veggie dip, and enjoy!"
+],
+"summary": "Holiday platters can be healthy and fun, and I use cucumber, sugar snap peas, grape tomatoes, and strawberries to create the cutest veggie tray Christmas tree. I love how quickly I can arrange this fe…",
+"tags": [
+"snack",
+"veggies"
+],
+"thumb": "thumbs/pe-veggie-tray-christmas-tree.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Veggie Tray Christmas Tree",
+"url": "https://pickyeaterblog.com/veggie-tray-christmas-tree/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-22",
+"description": "Holiday platters can be healthy and fun, and I use cucumber, sugar snap peas, grape tomatoes, and strawberries to create the cutest veggie tray Christmas tree. I love how quickly I can arrange this festive appetizer and still leave a lasting impression. It takes just 10 minutes to prepare, making it perfect for a last-minute holiday gathering.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2020/10/christmas-tree-veggie-tray-2.jpg",
+"ingredients": [
+"5 pretzel sticks",
+"1 starfruit",
+"1 English cucumber (cut into thin slices)",
+"1 green bell pepper (cut into medium and small sticks)",
+"1/4 cup grape tomatoes",
+"1/2 cup sugar snap peas",
+"6 sprigs fresh dill"
+],
+"keywords": [
+"Christmas Tree Veggie Tray",
+"Christmas Veggie Tray",
+"Holiday Veggie Tray",
+"veggie tray Christmas Tree"
+],
+"minutes": 10,
+"name": "Veggie Tray Christmas Tree",
+"recipeCategory": [
+"Appetizer",
+"Snack"
+],
+"steps": [
+"Prepare your vegetables. Wash all of your vegetables. Slice the cucumber into thin rounds. Cut the green pepper into medium and small sticks. Cut the ends off of the snap peas. Slice the starfruit (you won't use the entire starfruit).",
+"Arrange the vegetables in rows starting with the cucumber slices, then the medium green pepper sticks, and the snap peas, repeat. Each row will be slightly more narrow than the one before. Arrange the small green peppers at the top to create a point.",
+"Arrange a few grape tomatoes around the tree. Place one slice of the starfruit on the top of the tree, and a few smaller slices around the tree. Add a few sprigs of dill around the edges.",
+"Place pretzels sticks on the bottom center underneath the cucumber slices. Serve with a side of hummus or veggie dip, and enjoy!"
+],
+"yield": "8"
+},
+"yield": "8"
 },
 "pe-whole-wheat-penne-walnut-sage-pesto": {
 "account": "thepickyeater",
@@ -47238,6 +47671,18 @@
 "time_basis": "",
 "title": "Green Goddess Avocado Green Dressing recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7253927382971616554",
+"video": {
+"checked_at": "2026-12-26T15:46:27+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7253928861858008362": {
@@ -47277,6 +47722,18 @@
 "time_basis": "",
 "title": "Pink Sauce Pasta recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7253928861858008362",
+"video": {
+"checked_at": "2026-12-26T15:46:37+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Yeah, you got that yummy, yummy, yummy, yummy, yummy Yeah, you got that yummy, yummy, yummy, yummy, yummy, yummy, yummy It's a work I'm not waiting for",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7253930752424004910": {
@@ -47316,6 +47773,18 @@
 "time_basis": "",
 "title": "Cookie Monster Cookies",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7253930752424004910",
+"video": {
+"checked_at": "2026-12-26T15:46:45+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Good enough for me, see is for cookie, that's good enough for me, see is for cookie, that's good enough for me Oh, cookie, cookie, cookie start to see, you know what, a round cookie with one bite out of it looks like a sea A round donut with one bite out of it also looks like a sea, but it is not as good as a cookie",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7253932532671171886": {
@@ -47466,6 +47935,18 @@
 "time_basis": "",
 "title": "Dried Fruit Cookies are do eady and delicious",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7254478902842756398",
+"video": {
+"checked_at": "2026-12-26T15:46:24+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7260971047220956459": {
@@ -47503,6 +47984,18 @@
 "time_basis": "",
 "title": "Baked Malibu Barbie Strawberry Donuts recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7260971047220956459",
+"video": {
+"checked_at": "2026-12-26T15:46:13+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "And I'm bad like the Barbie I'm a dog but I still wanna party Pink felt like I'm ready to bend I'm a 10 so I pull in a can Boy, Dazzy, Stacey, Mickey All of the Barbies pretty All of the Barbies is bad It girls, and we in plain tech Red, but he spanked me when I get bad I'm an LA, both they'll drive I'm a New York medicine F I'm a Barbie girl Pink Barbie dream house",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7260972850788437290": {
@@ -47540,6 +48033,18 @@
 "time_basis": "",
 "title": "Strawberry Banana Boba Smoothie",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7260972850788437290",
+"video": {
+"checked_at": "2026-12-26T15:46:17+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7264205896622853418": {
@@ -47579,6 +48084,18 @@
 "time_basis": "",
 "title": "Mozzarella stick waffle",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7264205896622853418",
+"video": {
+"checked_at": "2026-12-26T15:46:07+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7264600897097829678": {
@@ -47590,22 +48107,30 @@
 "color": "#9ea08a",
 "creator": "mini.tiger.zen",
 "date": "2023-08-07",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:32+00:00",
 "id": "tt-7264600897097829678",
-"ingredients": [],
+"ingredients": [
+"zucchini",
+"olive oil",
+"cheese"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
+"merged_into": "tt-7691780037204249887",
 "minutes": 35,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
-"status": "ok",
-"steps": [],
+"recipe_from": "video",
+"status": "merged",
+"steps": [
+"First cut a zucchini into slices then add zucchini slices on a puff pastry, drizzle olive oil, add cheese and herbs of your choice, bake until it gets golden brown.",
+"For adults you can add more cheese and seasoning and enjoy this as a family."
+],
 "summary": "All you need is a zucchini, olive oil, cheese and puff pastry! (+herbs and other seasonings of your choice of course ).",
 "tags": [
 "veggies"
@@ -47617,6 +48142,25 @@
 "time_basis": "says 35 min",
 "title": "Zucchini day for my one year old toddler Zen",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7264600897097829678",
+"video": {
+"checked_at": "2026-12-26T15:46:03+00:00",
+"ingredients": [
+"zucchini",
+"olive oil",
+"cheese"
+],
+"kind": "video",
+"narration": "It is zucchini day for zenith and I made this super easy zucchini tart for my one-year-old which can also be served to younger babies. First cut a zucchini into slices then add zucchini slices on a puff pastry, drizzle olive oil, add cheese and herbs of your choice, bake until it gets golden brown. For adults you can add more cheese and seasoning and enjoy this as a family.",
+"onscreen": [],
+"steps": [
+"First cut a zucchini into slices then add zucchini slices on a puff pastry, drizzle olive oil, add cheese and herbs of your choice, bake until it gets golden brown.",
+"For adults you can add more cheese and seasoning and enjoy this as a family."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7265765404369276202": {
@@ -47696,6 +48240,18 @@
 "time_basis": "",
 "title": "Vegan Walnut Taco Meat",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268077628647591210",
+"video": {
+"checked_at": "2026-12-26T15:45:14+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Compá, ¿qué le parece esa morra? La cana bailando sola, me gusta Que está buena, que a todos andan verán Tiro todo un verbo, tomamos tragos imperos Solo tenta, con que está...",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268079752953515306": {
@@ -47733,6 +48289,18 @@
 "time_basis": "",
 "title": "Vegan Satay Noodles recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268079752953515306",
+"video": {
+"checked_at": "2026-12-26T15:45:17+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268087142079909162": {
@@ -47770,6 +48338,18 @@
 "time_basis": "",
 "title": "Pickle Grill Cheese recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268087142079909162",
+"video": {
+"checked_at": "2026-12-26T15:45:20+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268350966389345578": {
@@ -47781,10 +48361,14 @@
 "color": "#866a5b",
 "creator": "thepickyeater",
 "date": "2023-08-17",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:35+00:00",
 "id": "tt-7268350966389345578",
-"ingredients": [],
+"ingredients": [
+"banana",
+"pumpkin",
+"bread"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -47794,7 +48378,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -47807,6 +48391,22 @@
 "time_basis": "",
 "title": "Vegan Banana Pumpkin Bread",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268350966389345578",
+"video": {
+"checked_at": "2026-12-26T15:45:26+00:00",
+"ingredients": [
+"banana",
+"pumpkin",
+"bread"
+],
+"kind": "video-partial",
+"narration": "바이라라라라라",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268354260495109419": {
@@ -47844,6 +48444,18 @@
 "time_basis": "",
 "title": "Vegan Minestrone Soup",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268354260495109419",
+"video": {
+"checked_at": "2026-12-26T15:45:29+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268355295477370155": {
@@ -47881,6 +48493,18 @@
 "time_basis": "",
 "title": "Sugar Free Strawberry Yogurt",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268355295477370155",
+"video": {
+"checked_at": "2026-12-26T15:45:32+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268423293382855982": {
@@ -47918,6 +48542,18 @@
 "time_basis": "",
 "title": "Croffle Recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268423293382855982",
+"video": {
+"checked_at": "2026-12-26T15:45:37+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268424491502488875": {
@@ -47955,6 +48591,18 @@
 "time_basis": "",
 "title": "Try this recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268424491502488875",
+"video": {
+"checked_at": "2026-12-26T15:45:40+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268425217410665774": {
@@ -47992,6 +48640,18 @@
 "time_basis": "overnight",
 "title": "Overnight Weetabix recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268425217410665774",
+"video": {
+"checked_at": "2026-12-26T15:45:44+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7268432281180638506": {
@@ -48003,10 +48663,13 @@
 "color": "#736037",
 "creator": "thepickyeater",
 "date": "2023-08-17",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:33+00:00",
 "id": "tt-7268432281180638506",
-"ingredients": [],
+"ingredients": [
+"pumpkin",
+"quinoa"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -48016,7 +48679,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -48029,6 +48692,21 @@
 "time_basis": "",
 "title": "Roasted Pumpkin Quinoa Salad recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7268432281180638506",
+"video": {
+"checked_at": "2026-12-26T15:45:49+00:00",
+"ingredients": [
+"pumpkin",
+"quinoa"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7275318937015815466": {
@@ -48154,6 +48832,18 @@
 "time_basis": "",
 "title": "Black Sesame Cookies recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7280280492912545066",
+"video": {
+"checked_at": "2026-12-26T15:45:04+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7282866746682379563": {
@@ -48228,6 +48918,18 @@
 "time_basis": "",
 "title": "Homemade Cranberry Sauce recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7282868217125604654",
+"video": {
+"checked_at": "2026-12-26T15:44:48+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7282870170400574766": {
@@ -48239,10 +48941,19 @@
 "color": "#b99f63",
 "creator": "thepickyeater",
 "date": "2023-09-25",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:31+00:00",
 "id": "tt-7282870170400574766",
-"ingredients": [],
+"ingredients": [
+"olive oil",
+"garlic",
+"butternut squash",
+"carrots",
+"broth",
+"salt",
+"pepper",
+"heavy cream"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -48252,12 +48963,14 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
 "summary": "! Fall just got even better!",
-"tags": [],
+"tags": [
+"veggies"
+],
 "thumb": "thumbs/tt-7282870170400574766.webp",
 "thumb_h": 711,
 "thumb_w": 400,
@@ -48265,6 +48978,27 @@
 "time_basis": "",
 "title": "Butternut Squash Bisque recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7282870170400574766",
+"video": {
+"checked_at": "2026-12-26T15:44:54+00:00",
+"ingredients": [
+"olive oil",
+"garlic",
+"butternut squash",
+"carrots",
+"broth",
+"salt",
+"pepper",
+"heavy cream"
+],
+"kind": "video-partial",
+"narration": "Fall just got better with this butternut squash bisque. All you need is olive oil, onions, garlic, butternut squash, carrots, vegetable broth, salt, pepper, nutmeg, and heavy cream. Talk about a cozy, nourishing, delicious bisque that you will be wanting and craving time and time again. Head to picky-eaterblog.com to get the full recipe. Happy Fall!",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7282871395007106346": {
@@ -48302,6 +49036,18 @@
 "time_basis": "",
 "title": "Vegan Black Bean Soup recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7282871395007106346",
+"video": {
+"checked_at": "2026-12-26T15:45:01+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Enjoy soup season with this vegan black bean soup recipe. All you need is a few ingredients and delicious vegetables and herbs and seasonings and you'll finish with a delicious black bean soup. Get the full recipe by going to pickyeaterblog.com for more.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7283927823893564718": {
@@ -48649,6 +49395,18 @@
 "time_basis": "",
 "title": "Vegan Egg Salad Sandwich",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7286206143104339231",
+"video": {
+"checked_at": "2026-12-26T15:44:36+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "You",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7286210589041478943": {
@@ -48686,6 +49444,18 @@
 "time_basis": "",
 "title": "Pumpkin Protein Balls",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7286210589041478943",
+"video": {
+"checked_at": "2026-12-26T15:44:40+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7286212378679610655": {
@@ -48697,10 +49467,13 @@
 "color": "#906f45",
 "creator": "thepickyeater",
 "date": "2023-10-04",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:27+00:00",
 "id": "tt-7286212378679610655",
-"ingredients": [],
+"ingredients": [
+"pumpkin",
+"sweet potato"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -48710,7 +49483,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -48725,6 +49498,21 @@
 "time_basis": "",
 "title": "Pumpkin And Sweet Potato Soup",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7286212378679610655",
+"video": {
+"checked_at": "2026-12-26T15:44:44+00:00",
+"ingredients": [
+"pumpkin",
+"sweet potato"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7286448375988358443": {
@@ -68240,7 +69028,8 @@
 "mango",
 "potato",
 "broccoli",
-"avocado"
+"avocado",
+"beef"
 ],
 "kind": "creator",
 "links": [],
@@ -68278,7 +69067,8 @@
 "mango",
 "potato",
 "broccoli",
-"avocado"
+"avocado",
+"beef"
 ],
 "kind": "video-partial",
 "narration": "",
@@ -75545,7 +76335,13 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
-"minutes": null,
+"minutes": 35,
+"mirror": {
+"caption": "Zucchini day for my one year old toddler Zen ✌️ All you need is a zucchini, olive oil, cheese and puff pastry! (+herbs and other seasonings of your choice of course 👀). I used grated parmesan cheese and oregano.  This recipe is baby-friendly, and for adults, I recommend adding more cheese & seasoning of your choice to enhance flavor!✨ Bake time depends on your puff pastry type! I used @dufourpastrykitchens vegan pastry dough which suggested 30-35 min at 400F. 🙂 Also if you’re looking for good olive oil, I recommend @kosterina for rich fragrance!🫒 . . . . #babyledweaning#weaning#weaningbaby#mukbang#cookingvideo#babyrecipes#toddlerfood#healthysnacksforkids #healthybreakfast#healthyrecipes#babyfood#babymeals#blw#blwideas #blwrecipes #blwtips#momtips#nycmom#momvlog",
+"id": "tt-7264600897097829678",
+"platform": "tiktok",
+"url": "https://www.tiktok.com/@mini.tiger.zen/video/7264600897097829678"
+},
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
@@ -75565,8 +76361,8 @@
 "thumb": "thumbs/tt-7691780037204249887.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "long",
+"time_basis": "says 35 min",
 "title": "Baby-led weaning recipes, and easy toddler meal idea",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7691780037204249887",
 "video": {
@@ -78905,6 +79701,419 @@
 "time_basis": "says 10 min",
 "title": "My toddler is 21 months old and loves these homemade shrimp balls",
 "url": "https://www.tiktok.com/@busymamaeasybites/video/7721013714085760269",
+"yield": null
+},
+"tt-7721375017908407565": {
+"account": "soniamazri",
+"account_name": "Sonia | Baby Meal Plan",
+"account_url": "https://www.tiktok.com/@soniamazri",
+"caption": "#Ad If you’ve ever called your kids’ leftovers breakfast, this avocado toast is for you 🥑 I mash fresh avocado with a hard-boiled egg, then mix in cottage cheese, sweet corn, parsley, and a squeeze of lemon. I pile it onto toasted sourdough and finish with more avocado slices and chili flakes. The sweet corn with the avocado is my favorite part. Avocados are a good source of fiber. Dietary fiber adds bulk to the diet and can help you feel fuller faster and help manage weight. In a clinical trial of 72 Hispanic American (97% Mexican) families consisting of at least three people, researchers assessed two avocado intake levels (3 avocados/family/week vs. 14 avocados/family/week) combined with MyPlate nutrition education. Despite the extra calories, families eating 3 (720 extra calories) or 14 (3,360 extra calories) avocados per week experienced no changes in body weight, BMI, or waist circumference. The Avocado Nutrition Center funded the study, and study limitations, including drawbacks of all validated food frequency questionnaires, prevent the generalization of the findings. The results support including fresh avocados in nutrition education to support weight management while reducing the overconsumption of saturated fat and sodium for Hispanic families. https://doi.org/10.3390/nu13114021 Save this for the next time you’re making breakfast for everyone, including yourself 🤍 @Aguacates - Love One Today #LoveOneToday ",
+"category": "sweet",
+"color": "#a39770",
+"creator": "soniamazri_",
+"date": "2026-12-20",
+"extraction": "video",
+"fetched_at": "2026-12-26T15:41:49+00:00",
+"id": "tt-7721375017908407565",
+"ingredients": [
+"eggs",
+"avocado",
+"cottage cheese",
+"corn",
+"lime",
+"bread"
+],
+"kind": "creator",
+"links": [
+"https://doi.org/10.3390/nu13114021"
+],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7721375017908407565.html",
+"recipeSourceUrl": null,
+"recipe_from": "video",
+"status": "ok",
+"steps": [
+"Then I mash fresh avocado with a hard-boiled egg and mix in cottage cheese, sweet corn, parsley, and a squeeze of lime.",
+"You can play around with it and add whatever your heart desired.",
+"I toast my sourdough bread, then I pile on the avocado and egg mix, add a few more slices of avocado and finish with chili flakes."
+],
+"summary": "I mash fresh avocado with a hard-boiled egg, then mix in cottage cheese, sweet corn, parsley, and a squeeze of lemon. I pile it onto toasted sourdough and finish with more avocado slices and chili flakes.",
+"tags": [
+"breakfast",
+"sweet",
+"veggies"
+],
+"thumb": "thumbs/tt-7721375017908407565.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "I mash fresh avocado with a hard-boiled egg, then mix in cottage cheese,…",
+"url": "https://www.tiktok.com/@soniamazri/video/7721375017908407565",
+"video": {
+"checked_at": "2026-12-26T15:44:23+00:00",
+"ingredients": [
+"eggs",
+"avocado",
+"cottage cheese",
+"corn",
+"lime",
+"bread"
+],
+"kind": "video",
+"narration": "Do you ever make breakfast for your kids and then just eat whatever it's left because you don't have the energy to make your own? Yeah, that was me too, but today I'm working with Aguacadas, love one today on this paid partnership to show you how I make these avocado toasts. And once you try them, I promise you're gonna want to make your own breakfast, they're so good. I start by boiling my eggs, I like to use sourdough for this because it adds so much flavor. Then I mash fresh avocado with a hard-boiled egg and mix in cottage cheese, sweet corn, parsley, and a squeeze of lime. You can play around with it and add whatever your heart desired. If you're trying to manage your weight, here's something to keep in mind. Avocados are a good source of fiber, dietary fiber adds bulk to the diet and can help you feel fuller, faster, and help manage weight. I toast my sourdough bread, then I pile on the avocado and egg mix, add a few more slices of avocado and finish with chili flakes. 1 third of an avocado contains 80 calories, naturally good fats, and fiber to help you stay full longer. Save this for the next time you're about to call your toddler's leftovers breakfast.",
+"onscreen": [],
+"steps": [
+"Then I mash fresh avocado with a hard-boiled egg and mix in cottage cheese, sweet corn, parsley, and a squeeze of lime.",
+"You can play around with it and add whatever your heart desired.",
+"I toast my sourdough bread, then I pile on the avocado and egg mix, add a few more slices of avocado and finish with chili flakes."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7721501570289945887": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "We live over an hour from the closest Costco, so I’ve always been on the fence about whether the drive is actually worth it. We just got an electric vehicle though, which makes the whole thing feel a little more doable (and less painful on gas). A lot of what ended up in the cart was stuff you guys recommended in my recent story, so thank you for that! I tried to grab a good mix of things that’ll actually get used in recipes and meals. Shopping at Costco with little kids is already a sport, and trying to film it on top of that makes it even more chaotic… but it’s also kind of fun? I’m thinking of trying to make the trip once a month if it feels worth it. Do you guys think the drive is worth it? What do you always end up getting when you go? #costco #costcohaul #familyof5 #christmascountdown #healthyrecipe ",
+"category": "meal",
+"color": "#6a737b",
+"creator": "mountain_mothering",
+"date": "2026-12-20",
+"extraction": "none",
+"fetched_at": "2026-12-26T15:42:14+00:00",
+"id": "tt-7721501570289945887",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "We live over an hour from the closest Costco, so I’ve always been on the fence about whether the drive is actually worth it. We just got an electric vehicle though, which makes the whole thing feel a little more doable (…",
+"tags": [],
+"thumb": "thumbs/tt-7721501570289945887.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "We live over an hour from the closest Costco, so I’ve always been on the…",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7721501570289945887",
+"video": {
+"checked_at": "2026-12-26T15:44:27+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7721858960906571038": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Let me know if you want our top recipes of 2026 lost! #healthyrecipe #momof3 #homemadefood ",
+"category": "meal",
+"color": "#97806c",
+"creator": "mountain_mothering",
+"date": "2026-12-21",
+"extraction": "none",
+"fetched_at": "2026-12-26T15:42:13+00:00",
+"id": "tt-7721858960906571038",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "",
+"tags": [],
+"thumb": "thumbs/tt-7721858960906571038.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Let me know if you want our top recipes of 2026 lost",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7721858960906571038",
+"video": {
+"checked_at": "2026-12-26T15:44:08+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Chasing the shadows, did these go, is this the life I used to know? The price of the dream is high, you know?",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7721880331019701518": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Soft Toddler Cornbread 🌽💛 I had a bag of frozen sweet corn and decided to turn it into this super soft, moist cornbread! It’s so lightly sweet and made without any cornmeal. If you prefer yours sweeter, feel free to add more maple syrup, but this was perfect for us! Save this easy recipe for your little one! 🫶 Ingredients: * 1½ cups cooked sweet corn * ¾ cup all-purpose flour * 1½ tsp baking powder * ½ cup plain whole milk yogurt * 2 large eggs * 3 tbsp melted unsalted butter * 1 tbsp maple syrup Instructions: 1. Preheat oven to 350°F. 2. Steam frozen corn in the microwave, drain and let cool slightly. 3. Blend the corn and yogurt until smooth. 4. Mix in the eggs, melted butter and maple syrup. 5. Gently mix in the flour and baking powder until combined. 6. Pour into a greased baking dish. 7. Bake for 30–35 minutes or until lightly golden and the center is fully set. Mine was perfect at 30 minutes! 8. Let cool before slicing and serving. Perfect for breakfast, a snack or a side dish! Follow @busymamaeasybites for more easy toddler-friendly recipes! 💛 #EasyRecipe #ToddlerRecipes #ToddlerFood #ToddlerSnack #Cornbread",
+"category": "sweet",
+"color": "#a38058",
+"creator": "busymamaeasybites",
+"date": "2026-12-21",
+"extraction": "caption",
+"fetched_at": "2026-12-26T15:41:58+00:00",
+"id": "tt-7721880331019701518",
+"ingredients": [
+"1½ cups cooked sweet corn",
+"¾ cup all-purpose flour",
+"1½ tsp baking powder",
+"½ cup plain whole milk yogurt",
+"2 large eggs",
+"3 tbsp melted unsalted butter",
+"1 tbsp maple syrup"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 35,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7721880331019701518.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Preheat oven to 350°F.",
+"Steam frozen corn in the microwave, drain and let cool slightly.",
+"Blend the corn and yogurt until smooth.",
+"Mix in the eggs, melted butter and maple syrup.",
+"Gently mix in the flour and baking powder until combined.",
+"Pour into a greased baking dish.",
+"Bake for 30–35 minutes or until lightly golden and the center is fully set. Mine was perfect at 30 minutes!"
+],
+"summary": "Soft Toddler Cornbread I had a bag of frozen sweet corn and decided to turn it into this super soft, moist cornbread! It’s so lightly sweet and made without any cornmeal.",
+"tags": [
+"breakfast",
+"snack",
+"sweet"
+],
+"thumb": "thumbs/tt-7721880331019701518.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 35 min",
+"title": "I had a bag of frozen sweet corn and decided to turn it into this super soft,…",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7721880331019701518",
+"yield": null
+},
+"tt-7722574015222779149": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Save this recipe for the next time you have chicken and green onions! 🫶 Padak-jeon (파닭전) is a Korean-style savory pancake made with chicken and green onions. I made a simple, toddler-friendly version with no added salt, and it comes out so nicely moist and soft! Ingredients (makes 5–6 mini pancakes): * ½ cup finely chopped raw chicken breast * 1 egg * 1 tbsp + 1 tsp potato starch * 1 tbsp finely chopped green onions * 1 tbsp grated carrots * ⅛ tsp garlic powder * ⅛ tsp onion powder * ½ tsp sesame oil * Olive oil for pan-frying Instructions: 1. Finely chop the chicken breast into very small pieces. 2. Add all the ingredients to a bowl and mix until well combined. 3. Heat a little olive oil in a pan over medium-low heat. 4. Scoop tablespoon-sized portions into the pan and gently flatten. 5. Cook for 3–5 minutes on each side until golden and fully cooked through (165°F internally). 6. Let cool and serve in age-appropriate pieces. Simple, protein-packed and perfect for an easy toddler lunch or dinner! 🤍 Follow @busymamaeasybites for more easy toddler recipes! #EasyRecipe #ToddlerMeals #ToddlerFood #KoreanFood #ToddlerRecipes",
+"category": "finger",
+"color": "#9a7f67",
+"creator": "busymamaeasybites",
+"date": "2026-12-23",
+"extraction": "caption",
+"fetched_at": "2026-12-26T15:41:58+00:00",
+"id": "tt-7722574015222779149",
+"ingredients": [
+"½ cup finely chopped raw chicken breast",
+"1 egg",
+"1 tbsp + 1 tsp potato starch",
+"1 tbsp finely chopped green onions",
+"1 tbsp grated carrots",
+"⅛ tsp garlic powder",
+"⅛ tsp onion powder",
+"½ tsp sesame oil",
+"Olive oil for pan-frying"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 5,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7722574015222779149.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Finely chop the chicken breast into very small pieces.",
+"Add all the ingredients to a bowl and mix until well combined.",
+"Heat a little olive oil in a pan over medium-low heat.",
+"Scoop tablespoon-sized portions into the pan and gently flatten.",
+"Cook for 3–5 minutes on each side until golden and fully cooked through (165°F internally).",
+"Let cool and serve in age-appropriate pieces. Simple, protein-packed and perfect for an easy toddler lunch or dinner!"
+],
+"summary": "Save this recipe for the next time you have chicken and green onions! Padak-jeon (파닭전) is a Korean-style savory pancake made with chicken and green onions.",
+"tags": [
+"lunch",
+"dinner",
+"finger food"
+],
+"thumb": "thumbs/tt-7722574015222779149.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 5 min",
+"title": "Padak-jeon (파닭전) is a Korean-style savory pancake made with chicken and green…",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7722574015222779149",
+"yield": null
+},
+"tt-7722644437397966094": {
+"account": "pickyeaterblog",
+"account_name": "Anjali",
+"account_url": "https://www.tiktok.com/@pickyeaterblog",
+"caption": "Dinner goes better when the whole day has a rhythm. Planned meals and snacks, a comfy seat, and a clear start and end to the meal. If you want my full breakdown on how to get your kids to the table actually hungry, go to the link in my bio. For the average picky eater. Not medical advice.",
+"category": "sweet",
+"color": "#7c665c",
+"creator": "thepickyeater",
+"date": "2026-12-23",
+"extraction": "none",
+"fetched_at": "2026-12-26T15:42:48+00:00",
+"id": "tt-7722644437397966094",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 30,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"strict_food": true,
+"summary": ". Planned meals and snacks, a comfy seat, and a clear start and end to the meal.",
+"tags": [
+"breakfast",
+"lunch",
+"dinner",
+"snack"
+],
+"thumb": "thumbs/tt-7722644437397966094.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "says 30 min",
+"title": "Dinner goes better when the whole day has a rhythm",
+"url": "https://www.tiktok.com/@pickyeaterblog/video/7722644437397966094",
+"video": {
+"checked_at": "2026-12-26T15:44:03+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If your kid barely touches dinner, the problem might not be the dinner. It might be what they ate at three o'clock. Here's the routine I use to make sure my kids come to the table hungry for dinner every night. In my house, there are no snacks between lunch and dinner. If my kids are starving at 3.30, I just serve dinner at 3.30, and the snacks come after. That way, they come to the table hungry instead of already full of crackers. And this is big. The kitchen isn't open all day. They get three meals and one or two snacks at set times, and the rest of the time, it's closed. And since they're not grazing, I make the meals bigger, so they're still getting enough food. Between meals, it's water, no juice, and only milk at breakfast, so they're not filling up on drinks to eat. Then, I make dinner super predictable, the same spot every night, a comfortable seat, and a plate and fork that fit their hand. And it has a clear start and a clear end. If they're eating well and they're done, dinner's over in 30 minutes. It doesn't have to drag on. If you want my full breakdown on how I get your kids to the table actually hungry, go to the link in my bio.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7723365211930971406": {
+"account": "pickyeaterblog",
+"account_name": "Anjali",
+"account_url": "https://www.tiktok.com/@pickyeaterblog",
+"caption": "Safe foods are so overemphasized these days, and most of the time the safe food is junk. If it's actually healthy, like carrots, fruit or one slice of toast with peanut butter, it can go on the plate. If it's goldfish, pretzels, granola bars or candy, it becomes the reward: when you eat this, then you get that. If you want my guide to doing alternating bites with your picky eater, grab it at the link in my bio. For the average picky eater. Not medical advice.",
+"category": "finger",
+"color": "#7a6151",
+"creator": "thepickyeater",
+"date": "2026-12-25",
+"extraction": "video",
+"fetched_at": "2026-12-26T15:42:48+00:00",
+"id": "tt-7723365211930971406",
+"ingredients": [
+"carrots",
+"crackers",
+"peanut butter",
+"bread",
+"banana",
+"apple"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7723365211930971406.html",
+"recipeSourceUrl": null,
+"recipe_from": "video",
+"status": "ok",
+"steps": [
+"Carrots on the plate if they really like carrots great let them eat them goldfish crackers save it use it as a bribe to get them to eat the food you want them to eat whole grain toast with peanut butter on the plate you don't want them eating a bazillion slices of it but one is fine white bread rolls save it if you let them eat as much as they want they will just eat the bread rolls a banana or apple on the plate those are both great granola bar save it it's too sugary but it's a good option for alternating bites if you want my guide to doing alternating bites with your picky eater you can grab it at the link in my bio"
+],
+"strict_food": true,
+"summary": "Safe foods are so overemphasized these days, and most of the time the safe food is junk. If it's actually healthy, like carrots, fruit or one slice of toast with peanut butter, it can go on the plate.",
+"tags": [
+"snack",
+"finger food"
+],
+"thumb": "thumbs/tt-7723365211930971406.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "If it's actually healthy, like carrots, fruit or one slice of toast with…",
+"url": "https://www.tiktok.com/@pickyeaterblog/video/7723365211930971406",
+"video": {
+"checked_at": "2026-12-26T15:43:51+00:00",
+"ingredients": [
+"carrots",
+"crackers",
+"peanut butter",
+"bread",
+"banana",
+"apple"
+],
+"kind": "video",
+"narration": "carrots on the plate if they really like carrots great let them eat them goldfish crackers save it use it as a bribe to get them to eat the food you want them to eat whole grain toast with peanut butter on the plate you don't want them eating a bazillion slices of it but one is fine white bread rolls save it if you let them eat as much as they want they will just eat the bread rolls a banana or apple on the plate those are both great granola bar save it it's too sugary but it's a good option for alternating bites if you want my guide to doing alternating bites with your picky eater you can grab it at the link in my bio",
+"onscreen": [],
+"steps": [
+"Carrots on the plate if they really like carrots great let them eat them goldfish crackers save it use it as a bribe to get them to eat the food you want them to eat whole grain toast with peanut butter on the plate you don't want them eating a bazillion slices of it but one is fine white bread rolls save it if you let them eat as much as they want they will just eat the bread rolls a banana or apple on the plate those are both great granola bar save it it's too sugary but it's a good option for alternating bites if you want my guide to doing alternating bites with your picky eater you can grab it at the link in my bio"
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "wee-apple-sausage-stuffing-bites": {
@@ -84695,6 +85904,45 @@
 },
 "yield": null
 },
+"yt-SMSe40Ht5cs": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah",
+"account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
+"caption": "Look at the Hours Before Dinner\nDinner goes better when the whole day has a rhythm. Planned meals and snacks, a comfy seat, and a clear start and end to the meal.\n\nIf you want my full breakdown on how to get your kids to the table actually hungry, go to the link in my bio.\n\nFor the average picky eater. Not medical advice.",
+"category": "sweet",
+"color": "#6f5e52",
+"creator": "thepickyeater",
+"date": null,
+"extraction": "none",
+"fetched_at": "2026-12-26T15:43:09+00:00",
+"id": "yt-SMSe40Ht5cs",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "Dinner goes better when the whole day has a rhythm. Planned meals and snacks, a comfy seat, and a clear start and end to the meal.",
+"tags": [
+"dinner",
+"snack"
+],
+"thumb": "thumbs/yt-SMSe40Ht5cs.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Look at the Hours Before Dinner",
+"url": "https://www.youtube.com/shorts/SMSe40Ht5cs",
+"yield": null
+},
 "yt-SZ6F74PMja4": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah",
@@ -90114,6 +91362,7 @@
 "tt-7719601412128263454": "not a food post",
 "tt-7719948521238957326": "not a food post",
 "tt-7719991778169883918": "not a food post",
+"tt-7721922905038294285": "not a food post",
 "yt--5sP4x2l_K0": "not a food post",
 "yt--63or12q_A0": "not a food post",
 "yt--W0uEvpIAUU": "not a food post",
@@ -90177,6 +91426,7 @@
 "yt-Ia63MHNrI4I": "not a food post",
 "yt-IvB4K-Jyol0": "not a food post",
 "yt-JEd-snovssA": "not a food post",
+"yt-JXXWtLqk3d8": "not a food post",
 "yt-KFhKSzvs9ck": "not a food post",
 "yt-KayMWrO9oVc": "not a food post",
 "yt-KhYIqmlwPiQ": "not a food post",
@@ -90302,6 +91552,7 @@
 "yt-rojaNfD-0p4": "not a food post",
 "yt-rx-cx6W0WZs": "not a food post",
 "yt-s8eb1yzMu0E": "not a food post",
+"yt-sCV18_DHWV8": "not a food post",
 "yt-smraO8uhUac": "not a food post",
 "yt-t4StWH63mYk": "not a food post",
 "yt-tUdWifiytWA": "not a food post",
@@ -90321,6 +91572,7 @@
 "yt-xGxr5WTLf9w": "not a food post",
 "yt-xO4TqgsOtNc": "not a food post",
 "yt-xToiKFhtZNU": "not a food post",
+"yt-xXEHy5TRR4c": "not a food post",
 "yt-xZ-qo7AZAvo": "not a food post",
 "yt-xbVKhjwmWTM": "not a food post",
 "yt-xkXeajiWws4": "not a food post",
@@ -90337,207 +91589,207 @@
 },
 "sources": {
 "instagram_profile https://www.instagram.com/babymealsfreezer/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/busymamaeasybites/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/kidfriendly.meals/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mini.tiger.zen/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mountain_mothering/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/soniamazri_/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/thepickyeater/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/toddler.snack.therapy/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/tuankil28/": {
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists. No public TikTok, YouTube or blog found for this account (Oct 2026)"
 },
 "instagram_reel https://www.instagram.com/reel/DYM-EdVRv5w/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DZNgOJWxKeb/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbL8lkyxo5u/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:18+00:00",
+"checked_at": "2026-12-26T15:41:22+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbbXt7wpuIX/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/Dbq5xTqNN8Y/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcFDtQDv_7p/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcbRdMQoCC2/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdObMJ6SGYA/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:18+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdnIx7EugPm/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:19+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DeQGbyevSm9/": {
 "added": 0,
-"checked_at": "2026-12-19T15:44:18+00:00",
+"checked_at": "2026-12-26T15:41:23+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@babymealsfreezer": {
 "added": 0,
-"checked_at": "2026-12-19T15:45:05+00:00",
+"checked_at": "2026-12-26T15:42:10+00:00",
 "detail": "listed 31 posts (oldest 2026-03-10)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@busymamaeasybites": {
-"added": 4,
-"checked_at": "2026-12-19T15:44:52+00:00",
-"detail": "listed 86 posts (oldest 2026-04-14)",
+"added": 2,
+"checked_at": "2026-12-26T15:41:58+00:00",
+"detail": "listed 88 posts (oldest 2026-04-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mini.tiger.zen": {
 "added": 0,
-"checked_at": "2026-12-19T15:45:01+00:00",
+"checked_at": "2026-12-26T15:42:06+00:00",
 "detail": "listed 103 posts (oldest 2023-04-08)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mountain_mothering": {
-"added": 3,
-"checked_at": "2026-12-19T15:45:10+00:00",
-"detail": "listed 26 posts (oldest 2026-09-23)",
+"added": 2,
+"checked_at": "2026-12-26T15:42:14+00:00",
+"detail": "listed 28 posts (oldest 2026-09-23)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@pickyeaterblog": {
-"added": 3,
-"checked_at": "2026-12-19T15:45:49+00:00",
-"detail": "listed 617 posts (oldest 2022-01-02)",
+"added": 2,
+"checked_at": "2026-12-26T15:42:48+00:00",
+"detail": "listed 620 posts (oldest 2022-01-02)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@soniamazri": {
-"added": 0,
-"checked_at": "2026-12-19T15:44:43+00:00",
-"detail": "listed 393 posts (oldest 2022-11-14)",
+"added": 1,
+"checked_at": "2026-12-26T15:41:49+00:00",
+"detail": "listed 394 posts (oldest 2022-11-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@toddler.snack.therapy": {
 "added": 0,
-"checked_at": "2026-12-19T15:45:52+00:00",
+"checked_at": "2026-12-26T15:42:51+00:00",
 "detail": "listed 34 posts (oldest 2025-09-24)",
 "status": "ok"
 },
 "website_category https://pickyeaterblog.com/category/kid-friendly-recipes/": {
-"added": 7,
-"checked_at": "2026-12-19T15:46:37+00:00",
-"detail": "listed 115 pages, considered newest 115",
+"added": 5,
+"checked_at": "2026-12-26T15:43:35+00:00",
+"detail": "listed 116 pages, considered newest 116",
 "status": "ok"
 },
 "website_category https://www.mjandhungryman.com/category/baby-kid-friendly-recipes/": {
-"added": 1,
-"checked_at": "2026-12-19T15:46:25+00:00",
+"added": 0,
+"checked_at": "2026-12-26T15:43:26+00:00",
 "detail": "listed 178 pages, considered newest 150",
 "status": "ok"
 },
 "website_sitemap https://babyfoode.com/post-sitemap.xml": {
-"added": 1,
-"checked_at": "2026-12-19T15:46:40+00:00",
+"added": 0,
+"checked_at": "2026-12-26T15:43:37+00:00",
 "detail": "listed 116 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://weelicious.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-19T15:46:41+00:00",
+"checked_at": "2026-12-26T15:43:38+00:00",
 "detail": "listed 108 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://www.healthylittlefoodies.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-19T15:46:38+00:00",
+"checked_at": "2026-12-26T15:43:36+00:00",
 "detail": "listed 85 pages, considered newest 18",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@busymamaeasybites/shorts": {
 "added": 0,
-"checked_at": "2026-12-19T15:46:12+00:00",
+"checked_at": "2026-12-26T15:43:13+00:00",
 "detail": "listed 2 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@kidfriendlymeals/shorts": {
 "added": 0,
-"checked_at": "2026-12-19T15:46:11+00:00",
+"checked_at": "2026-12-26T15:43:13+00:00",
 "detail": "listed 8 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@mountain_mothering/shorts": {
 "added": 0,
-"checked_at": "2026-12-19T15:45:53+00:00",
+"checked_at": "2026-12-26T15:42:54+00:00",
 "detail": "listed 38 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@thepickyeater/shorts": {
-"added": 4,
-"checked_at": "2026-12-19T15:46:11+00:00",
-"detail": "listed 303 videos",
+"added": 1,
+"checked_at": "2026-12-26T15:43:12+00:00",
+"detail": "listed 307 videos",
 "status": "ok"
 }
 },
-"updated_at": "2026-12-19T15:49:37+00:00",
-"video_pending": 321
+"updated_at": "2026-12-26T15:47:01+00:00",
+"video_pending": 297
 }
