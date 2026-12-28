@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-23  
+Updated: 2026-12-28  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 127
+Places: 128
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -108,7 +108,7 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - **Drive:** ~7 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~2.3 mi straight-line)
 - **Why:** City of Arvada nature center (found via the arvadaco.gov community calendar, now a tracked source): 3,000 sq ft of hands-on displays, wildlife exhibits, a kids' activity area, an augmented-reality sandbox and a beaver lodge, plus a 25,000 sq ft demonstration garden in Majestic View Park. Free toddler-friendly programs like Nature Playdate (ages 2–12) and Nature Storytime (all ages).
 - **Source:** City of Arvada (arvadaco.gov) Majestic View Nature Center page + community calendar, checked 2026-11-09; Colorado Kids Are Rad Instagram post 2026-11-10 (crawl-in beaver lodge, trails)
-- **Hours:** Winter hours Sep 15–May 15: Thu–Sat 9 AM–1 PM (closed Sun–Wed). Summer: Wed–Fri 9–1, Sat 9–4. Park grounds open daily.
+- **Hours:** Winter hours Sep 15–May 15: Thu–Sat 9 AM–1 PM (closed Sun–Wed). Summer: Wed–Fri 9–1, Sat 9–4. Park grounds open daily. Holiday closure: Nature Center closed Dec 31, 2026–Jan 2, 2027 (park grounds open dawn to dusk).
 - **Cost:** Free drop-in; some programs need registration via CivicRec
 - **Toddler tip:** Small indoor stop that fits a morning before the ~2pm nap wake-up window. Winter hours are short (Thu–Sat mornings only), so check before going. Pair with the park outside.
 - [City of Arvada: Majestic View Nature Center](https://www.arvadaco.gov/1215/Majestic-View-Nature-Center)
@@ -154,6 +154,19 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [Days in Denver Oct newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-october-newsletter)
 - [Pumpkin Fest (Prospect)](https://prospectdistrict.org/events/pumpkin-fest/)
 - [Fairmount Park](https://prospectdistrict.org/parksfacilities/parks/fairmount-park/)
+
+## Arvada Volunteer Firefighters Park (near)
+
+- **Address:** 8990 W 84th Ave, Arvada, CO 80005
+- **Drive:** ~9 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~3.4 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 27: firefighter-themed playground with a fire engine toddler play structure, a larger play structure for big kids, lots to climb and slide on, swings for all ages, and plenty of steering wheels for imaginative play.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram reel 2026-12-27; City of Arvada Park Inventory and Amenities
+- **Hours:** Public park, open dawn to dusk
+- **Cost:** Free public park (pavilion reservations are separate and paid)
+- **Toddler tip:** Separate fire engine toddler play structure and swings for all ages. The city also lists picnic tables, a pavilion, and the Rainbow Trail connecting to Rainbow Park East. No permanent restrooms; portalets may be available seasonally.
+- [Colorado Kids Are Rad: Arvada Volunteer Firefighters Park (Dec 27)](https://www.instagram.com/p/DhedNUNxBNA/)
+- [City of Arvada: Park Inventory and Amenities](https://www.arvadaco.gov/1039/Park-Inventory-and-Amenities)
+- [City of Arvada: Park Pavilion Rentals (park hours)](https://www.arvadaco.gov/518)
 
 ## Surfside Spray Park (near)
 

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-23",
-    "as_of": "2026-12-23",
+    "updated": "2026-12-28",
+    "as_of": "2026-12-28",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -1742,6 +1742,63 @@
       "drive_note": "~20 min from the 64th & Ward base",
       "source": "Days.in.denver IG Dec 22 NYE roundup (https://www.instagram.com/p/DhQvH1shOIj/); Kids Out and About Denver",
       "note": "Buffet, beach ball / balloon drop, contests, and aquarium admission included; advance reservations required."
+    },
+    {
+      "id": "majestic-view-nature-playdate-2027-01-14",
+      "title": "Nature Playdate at Majestic View",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "time": "10:00–11:00 AM",
+      "place_id": "majestic-view-nature-center",
+      "place": "Majestic View Nature Center, 7030 Garrison St, Arvada, CO 80004",
+      "lat": 39.824117,
+      "lng": -105.0995581,
+      "link": "https://www.arvadaco.gov/calendar.aspx?EID=4062",
+      "drive_note": "~7 min from the 64th & Ward base",
+      "source": "City of Arvada community calendar (arvadaco.gov), checked 2026-12-28",
+      "note": "Free; register in advance. Geared toward ages 2–12. Activities and free play in the Nature Explore Space with wood cookies, forts, and more. Outdoors only; dress for the weather."
+    },
+    {
+      "id": "majestic-view-nature-storytime-2027-01-21",
+      "title": "Nature Storytime at Majestic View",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "10:00–10:30 AM",
+      "place_id": "majestic-view-nature-center",
+      "place": "Majestic View Nature Center, 7030 Garrison St, Arvada, CO 80004",
+      "lat": 39.824117,
+      "lng": -105.0995581,
+      "link": "https://www.arvadaco.gov/calendar.aspx?view=list&year=2027&month=1&day=21",
+      "drive_note": "~7 min from the 64th & Ward base",
+      "source": "City of Arvada community calendar (arvadaco.gov), checked 2026-12-28",
+      "note": "All ages; short 30-minute story time."
+    },
+    {
+      "id": "majestic-view-indoor-astronomy-2027-01-29",
+      "title": "Indoor Astronomy Night at Majestic View",
+      "date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "time": "5:30–6:30 PM",
+      "place_id": "majestic-view-nature-center",
+      "place": "Majestic View Nature Center, 7030 Garrison St, Arvada, CO 80004",
+      "lat": 39.824117,
+      "lng": -105.0995581,
+      "link": "https://www.arvadaco.gov/calendar.aspx?view=list&year=2027&month=1&day=29",
+      "drive_note": "~7 min from the 64th & Ward base",
+      "source": "City of Arvada community calendar (arvadaco.gov), checked 2026-12-28",
+      "note": "All-ages indoor evening program; check the city calendar for registration and cost."
+    },
+    {
+      "id": "arvada-winterfest-2027",
+      "title": "Arvada Winterfest",
+      "date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "time": "11:00 AM–4:00 PM",
+      "place": "Olde Town Arvada Square, 5726 Olde Wadsworth Blvd, Arvada, CO",
+      "link": "https://www.arvadaco.gov/winterfest",
+      "drive_note": "~7 min from the 64th & Ward base",
+      "source": "City of Arvada Winterfest page (arvadaco.gov), checked 2026-12-28",
+      "note": "Cultural family festival with games, performances, music, vendors, food and drinks. The city describes Winterfest activities such as dragon and lion dances, live ice sculpting, craft vendors, and food trucks; the 2026 edition featured free all-ages activities. Parking in Olde Town is limited; the city suggests the Olde Town transit hub."
     }
   ]
 }
