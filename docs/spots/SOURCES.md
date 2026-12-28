@@ -12,25 +12,25 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
-`## Scrub window (2026-12-28 Mon/Wed/Fri pass)
-`
-`**Checked**
-`- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 25 pass:
-`  - @days.in.denver: Dec 27 reel about Denver places to get a drink that are more than just a bar (cover image shows a drink; adult-oriented; skipped).
-`  - @colorado.kids.explore: embed returned \`contextJSON: null\` (login-walled); Facebook profile ("Colorado Kids Explore - Big Rig Little Crew") returned og:title/og:description only; TikTok profile HTML returned generic title only (no captions). Not scrubbed, no captions guessed.
-`  - @coloradokidsarerad: Dec 27 **Arvada Volunteer Firefighters Park**, 8990 W 84th Ave, Arvada, CO 80005 — fire engine toddler play structure, larger play structure, slides, and swings for all ages; verified address/amenities and dawn-to-dusk hours on arvadaco.gov (new pin; ~9 min).
-`  - @coloradomamalife: Dec 25 gluten-free gingerbread house at home (no venue/event).
-`  - @littleradadventure: Dec 28 Dream Lake and Lake Haiyaha in Rocky Mountain National Park (far mountain hike with icy trails; skipped). Dec 26 off-road adventure post (no specific local venue; skipped) and Backcountry store discount post (shopping promo; skipped). Site littleradadventure.com checked (newest dated post remains Nov 5, 2026, Pennsylvania; no new Colorado posts).
-`  - @destinationswithdrew: no new posts (latest remains Dec 22 Crested Butte, CO). Facebook (facebookexternalhit UA) returned profile og:title/og:description only (no reel captions; none guessed). TikTok @destinationswithdrew returned profile metadata only (no video captions).
-`- Days.in.denver beehiiv: sitemap checked; latest posts remain Dec 1, 2026 (already scrubbed).
-`- City of Arvada calendar (Dec 2026, Jan 2027 & Feb 2027): Dec has no remaining family events; Jan lists mostly government meetings and adult/older-kid programs, plus three Majestic View Nature Center programs added below; Feb lists only government meetings. Special-events pages: added **Arvada Winterfest** (Feb 27, 2027); Food Trucks and Fireworks page covers the past Nov 6, 2026 event; Festivals Commission and Arvada Festivals pages list no other newly dated family events. Olde Town Arvada events page shows "No events at the moment".
-`- TikTok @colorado.kids.explore / @coloradomamalife: profile HTML returned titles/profile metadata only (no video captions). Facebook: Colorado Kids Explore, Colorado Mama Life, and Little Rad Adventure returned profile og:title/og:description only; Colorado Kids Are Rad redirected to login; Days.in.denver has no verified Facebook URL on file (the same-name URL is an unrelated profile). No Facebook or TikTok captions guessed.
-`- Closed/moved check: no permanent closure or move came up in any feed or organizer page this pass. Noted Majestic View Nature Center's holiday closure Dec 31, 2026–Jan 2, 2027 on its existing pin; park grounds remain open dawn to dusk.
-`- Drive time via public OSRM from the 64th & Ward base (geocoded with US Census geocoder).
-`
-`**Material changes**
-`- Added 1 new pin: **Arvada Volunteer Firefighters Park** (\`arvada-volunteer-firefighters-park\`, CKAR Dec 27).
-`- Added 4 City of Arvada events: Majestic View Nature Playdate (Jan 14), Nature Storytime (Jan 21), Indoor Astronomy Night (Jan 29), and Arvada Winterfest (Feb 27, 2027).
+## Scrub window (2026-12-28 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 25 pass:
+  - @days.in.denver: Dec 27 reel about Denver places to get a drink that are more than just a bar (cover image shows a drink; adult-oriented; skipped).
+  - @colorado.kids.explore: embed returned `contextJSON: null` (login-walled); Facebook profile ("Colorado Kids Explore - Big Rig Little Crew") returned og:title/og:description only; TikTok profile HTML returned generic title only (no captions). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 27 **Arvada Volunteer Firefighters Park**, 8990 W 84th Ave, Arvada, CO 80005 — fire engine toddler play structure, larger play structure, slides, and swings for all ages; verified address/amenities and dawn-to-dusk hours on arvadaco.gov (new pin; ~9 min).
+  - @coloradomamalife: Dec 25 gluten-free gingerbread house at home (no venue/event).
+  - @littleradadventure: Dec 28 Dream Lake and Lake Haiyaha in Rocky Mountain National Park (far mountain hike with icy trails; skipped). Dec 26 off-road adventure post (no specific local venue; skipped) and Backcountry store discount post (shopping promo; skipped). Site littleradadventure.com checked (newest dated post remains Nov 5, 2026, Pennsylvania; no new Colorado posts).
+  - @destinationswithdrew: no new posts (latest remains Dec 22 Crested Butte, CO). Facebook (facebookexternalhit UA) returned profile og:title/og:description only (no reel captions; none guessed). TikTok @destinationswithdrew returned profile metadata only (no video captions).
+- Days.in.denver beehiiv: sitemap checked; latest posts remain Dec 1, 2026 (already scrubbed).
+- City of Arvada calendar (Dec 2026, Jan 2027 & Feb 2027): Dec has no remaining family events; Jan lists mostly government meetings and adult/older-kid programs, plus three Majestic View Nature Center programs added below; Feb lists only government meetings. Special-events pages: added **Arvada Winterfest** (Feb 27, 2027); Food Trucks and Fireworks page covers the past Nov 6, 2026 event; Festivals Commission and Arvada Festivals pages list no other newly dated family events. Olde Town Arvada events page shows "No events at the moment".
+- TikTok @colorado.kids.explore / @coloradomamalife: profile HTML returned titles/profile metadata only (no video captions). Facebook: Colorado Kids Explore, Colorado Mama Life, and Little Rad Adventure returned profile og:title/og:description only; Colorado Kids Are Rad redirected to login; Days.in.denver has no verified Facebook URL on file (the same-name URL is an unrelated profile). No Facebook or TikTok captions guessed.
+- Closed/moved check: no permanent closure or move came up in any feed or organizer page this pass. Noted Majestic View Nature Center's holiday closure Dec 31, 2026–Jan 2, 2027 on its existing pin; park grounds remain open dawn to dusk.
+- Drive time via public OSRM from the 64th & Ward base (geocoded with US Census geocoder).
+
+**Material changes**
+- Added 1 new pin: **Arvada Volunteer Firefighters Park** (`arvada-volunteer-firefighters-park`, CKAR Dec 27).
+- Added 4 City of Arvada events: Majestic View Nature Playdate (Jan 14), Nature Storytime (Jan 21), Indoor Astronomy Night (Jan 29), and Arvada Winterfest (Feb 27, 2027).
 - Updated 1 pin: **Majestic View Nature Center + Park (Arvada)** — added holiday closure note.
 
 ## Scrub window (2026-12-25 Mon/Wed/Fri pass)
