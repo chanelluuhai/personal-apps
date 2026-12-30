@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-28",
-    "as_of": "2026-12-28",
+    "updated": "2026-12-30",
+    "as_of": "2026-12-30",
     "timezone": "America/Denver",
     "notes": "Upcoming, dated family events kept separate from map pins. Confirm times, access, and weather with the linked organizer before heading out."
   },
@@ -1799,6 +1799,34 @@
       "drive_note": "~7 min from the 64th & Ward base",
       "source": "City of Arvada Winterfest page (arvadaco.gov), checked 2026-12-28",
       "note": "Cultural family festival with games, performances, music, vendors, food and drinks. The city describes Winterfest activities such as dragon and lion dances, live ice sculpting, craft vendors, and food trucks; the 2026 edition featured free all-ages activities. Parking in Olde Town is limited; the city suggests the Olde Town transit hub."
+    },
+    {
+      "id": "standley-lake-library-noon-years-eve-2026",
+      "title": "Noon Year's Eve Dance Party at Standley Lake Library",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11:30 AM–12:15 PM",
+      "place": "Standley Lake Library, 8485 Kipling St, Arvada, CO 80005",
+      "lat": 39.851009,
+      "lng": -105.110118,
+      "link": "https://jeffcolibrary.bibliocommons.com/v2/events/6aff54b732ce6d08d54c16e7",
+      "drive_note": "~8 min from the 64th & Ward base",
+      "source": "Colorado Mama Life IG Dec 26 NYE roundup (https://www.instagram.com/p/DhapER-TncZ/); Jeffco Public Library",
+      "note": "For toddlers, preschoolers, and school-age kids. Instructors from Tippi Toes Denver lead families through music and dance moves. No registration is listed on the library's event page; the event page does not state a cost."
+    },
+    {
+      "id": "westminster-central-plaza-noon-years-eve-2026",
+      "title": "Downtown Westminster Noon Year's Eve Celebration (FREE)",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "10:00 AM–1:00 PM",
+      "place": "Central Plaza Park, 5845 W 89th Ave, Westminster, CO 80031",
+      "lat": 39.858815,
+      "lng": -105.06023,
+      "link": "https://www.westminsterco.gov/Calendar.aspx?EID=1784&month=12&year=2026&day=31",
+      "drive_note": "~13 min from the 64th & Ward base",
+      "source": "Colorado Mama Life IG Dec 26 NYE roundup (https://www.instagram.com/p/DhapER-TncZ/); City of Westminster calendar",
+      "note": "Free family-friendly outdoor celebration with magic shows, face painting, music and entertainment, bubbles (weather permitting), kids' champagne, and a countdown to noon. May be modified or canceled in inclement weather. The park lists restrooms."
     }
   ]
 }

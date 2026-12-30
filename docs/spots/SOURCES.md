@@ -12,6 +12,26 @@
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
 | Destinations with Drew - Travel Tips & Hidden Gems | https://www.instagram.com/destinationswithdrew/ | https://www.facebook.com/profile.php?id=61576835055380 (login-walled; og meta only) | Added 2026-11-15 at Chanel's request; mostly Colorado Springs and national road trips |
 
+## Scrub window (2026-12-30 Mon/Wed/Fri pass)
+
+**Checked**
+- Instagram: public profile embed pages (facebookexternalhit UA). Posts since the Dec 28 pass:
+  - @days.in.denver: Dec 28 Rally Hotel in downtown Denver, with a heated rooftop pool and hot tub (overnight hotel stay; skipped). The post also mentions ice skating at McGregor Square; McGregor Skate is already on the map.
+  - @colorado.kids.explore: embed returned `contextJSON: null` (login-walled); Facebook profile ("Colorado Kids Explore - Big Rig Little Crew") returned og:title/og:description only; TikTok profile HTML returned generic title only (no captions). Not scrubbed, no captions guessed.
+  - @coloradokidsarerad: Dec 29 personal 2026 career recap (no venue/event). Dec 28 Florida Christmas family vacation (not Colorado; skipped).
+  - @coloradomamalife: Dec 29 Noon Year's Eve PJ brunch at The Eddy Taproom & Hotel in Golden, Dec 31 at 11 AM & 1 PM (already listed; not duplicated). Dec 29 Abe's gluten-free muffins from Sprouts (#ad; skipped). Dec 26 Colorado family NYE roundup, which was not recorded in the Dec 28 pass, was also checked: added **Noon Year's Eve Dance Party at Standley Lake Library** in Arvada (Dec 31, 11:30 AM–12:15 PM; ~8 min; verified on Jeffco Public Library's site) and **Downtown Westminster Noon Year's Eve Celebration** (Dec 31, 10 AM–1 PM, free; ~13 min; verified on westminsterco.gov). Children's Museum of Denver, Downtown Aquarium, Apex Center, The Eddy, and Anythink Wright Farms were already listed. Skipped Wayfair Denver Noon Year's Eve (retail store event; organizer's Eventbrite page says sold out), Cherry Creek State Park Lake House (~38 min), and Brighton, Fort Collins, Greeley, Timnath, Elizabeth, Colorado Springs, and mountain events (too far).
+  - @littleradadventure: Dec 29 Dream Lake in Rocky Mountain National Park (far mountain hike with icy trails; skipped). Site littleradadventure.com checked (newest dated post remains Nov 5, 2026, Pennsylvania; no new Colorado posts).
+  - @destinationswithdrew: Dec 27 Leadville, CO (not recorded in the Dec 28 pass; far mountain town about two hours away; skipped). Facebook (facebookexternalhit UA) returned profile og:title/og:description only (no reel captions; none guessed). TikTok @destinationswithdrew returned profile metadata only (no video captions).
+- Days.in.denver beehiiv: sitemap checked; latest posts remain Dec 1, 2026 (already scrubbed).
+- City of Arvada calendar (Dec 2026, Jan 2027 & Feb 2027): Dec has no remaining family events; Jan lists government meetings and adult/older-kid programs, plus the three Majestic View Nature Center programs already added (Jan 14, 21 & 29), which are unchanged; Feb lists only government meetings. Special-events pages: Arvada Winterfest remains Feb 27, 2027, 11 AM–4 PM at Olde Town Arvada Square (already listed); Food Trucks and Fireworks page covers the past Nov 6, 2026 event; Festivals Commission, Arvada Festivals Schedule of Events, and Summerfest pages list no other newly dated family events. Olde Town Arvada events page shows "No events at the moment".
+- TikTok @colorado.kids.explore / @coloradomamalife: profile HTML returned a generic title only for @colorado.kids.explore and profile metadata only for @coloradomamalife (no video captions). Facebook: Colorado Kids Explore and Colorado Mama Life returned profile og:title/og:description only; Little Rad Adventure redirected to login. No Facebook or TikTok captions guessed.
+- Closed/moved check: no permanent closure or move came up in any feed or organizer page this pass. Majestic View Nature Center's official hours page still lists its holiday closure Dec 31, 2026–Jan 2, 2027, already noted on its pin; park grounds remain open dawn to dusk.
+- Drive time via public OSRM from the 64th & Ward base (Standley Lake Library geocoded with US Census geocoder; Central Plaza Park coordinates from the City of Westminster facility page).
+
+**Material changes**
+- Added 2 Dec 31, 2026 Noon Year's Eve events from Colorado Mama Life's Dec 26 roundup: **Noon Year's Eve Dance Party at Standley Lake Library** (`standley-lake-library-noon-years-eve-2026`) and **Downtown Westminster Noon Year's Eve Celebration** (`westminster-central-plaza-noon-years-eve-2026`).
+- No new pins; no closures or moves.
+
 ## Scrub window (2026-12-28 Mon/Wed/Fri pass)
 
 **Checked**
