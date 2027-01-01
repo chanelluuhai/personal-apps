@@ -1,9 +1,9 @@
 # Denver/Arvada Toddler Outing Spots
 
-Updated: 2026-12-30  
+Updated: 2027-01-01  
 Base: W 64th Ave & Ward Rd, Arvada, CO 80004  
 Audience: Toddler ~20 months; prefer ~30 min drive  
-Places: 128
+Places: 129
 
 Each pin has a why-note from a named social/newsletter source. Drive times are rough estimates.
 
@@ -698,6 +698,18 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - [SweetPlay Broomfield hours & pricing](https://broomfield.sweetplay.fun/hours-pricing/)
 - [SweetPlay toddler area](https://broomfield.sweetplay.fun/activities/toddler-area/)
 
+## Foxshire Park (Westminster) (near)
+
+- **Address:** 10819 Alcott St, Westminster, CO 80234
+- **Drive:** ~22 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~8.6 mi straight-line)
+- **Why:** Colorado Kids Are Rad Dec 30: new playground with a dedicated toddler play structure, a larger structure for big kids, an interactive memory and reaction game, swings for all ages, a built-in car track, and a sand play area.
+- **Source:** Colorado Kids Are Rad (@coloradokidsarerad) Instagram post 2026-12-30; City of Westminster Foxshire Park
+- **Hours:** Park hours not listed on the City of Westminster park page
+- **Cost:** Public city park; no admission fee listed by City of Westminster
+- **Toddler tip:** Dedicated toddler play structure, swings for all ages, and sand play. Bring toy cars for the built-in car track. The city lists a pavilion, picnic tables, walking tracks, and portable restrooms. The city's park page still shows its earlier notice about the playground update, which was estimated to finish in December 2026.
+- [Colorado Kids Are Rad: Foxshire Park (Dec 30)](https://www.instagram.com/p/DhmFU6UR7Hc/)
+- [City of Westminster: Foxshire Park](https://www.westminsterco.gov/Facilities/Facility/Details/FoxshirePark-22)
+
 ## Denver Rock Park (near)
 
 - **Address:** Denver Rock Park / Central Park area boulder playground (approx)
@@ -867,9 +879,9 @@ Each pin has a why-note from a named social/newsletter source. Drive times are r
 - **Drive:** ~26 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~11.0 mi straight-line)
 - **Why:** Days.in.denver June favorite: Children's Garden + Springmelt Stream — 'one of the best hidden gems in Denver' with water play, nature exploration, space to roam. Suited to ages ~12 months–8 years.
 - **Source:** Days.in.denver (@days.in.denver)
-- **Hours:** Typically 9am–5pm (seasonal hours vary)
+- **Hours:** CLOSED FOR THE SEASON (checked 2027-01-01): Mordecai Children's Garden reopens March 1 and is open through Sept. 30, per Denver Botanic Gardens. Springmelt Stream is also closed for the season.
 - **Cost:** Included with Botanic Gardens admission (SCFD free days)
-- **Toddler tip:** Digging, stream splash, natural play — messy-friendly for toddlers.
+- **Toddler tip:** Seasonal closure: Mordecai Children's Garden and Springmelt Stream are closed for the season; the Children's Garden reopens March 1. When open: digging, stream splash, natural play — messy-friendly for toddlers.
 - [Instagram @days.in.denver](https://www.instagram.com/days.in.denver/)
 - [Days in Denver June newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-june-newsletter-6e6b3c54ee90a522)
 - [Days in Denver April newsletter](https://days-in-denver.beehiiv.com/p/days-in-denver-april-newsletter-c7d0)

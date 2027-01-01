@@ -4,9 +4,9 @@
 
 | Account | Instagram | Facebook | Other |
 |---------|-----------|----------|-------|
-| Days.in.denver | https://www.instagram.com/days.in.denver/ | Days.in.denver | https://days-in-denver.beehiiv.com/ |
+| Days.in.denver | https://www.instagram.com/days.in.denver/ | https://www.facebook.com/profile.php?id=61552482996277 | https://days-in-denver.beehiiv.com/ |
 | Colorado Kids Explore | https://www.instagram.com/colorado.kids.explore/ | https://www.facebook.com/profile.php?id=61575843462964 (Colorado Kids Explore - Adventure Guide) | https://www.tiktok.com/@colorado.kids.explore |
-| Colorado Kids Are Rad | https://www.instagram.com/coloradokidsarerad/ | Colorado Kids Are Rad | |
+| Colorado Kids Are Rad | https://www.instagram.com/coloradokidsarerad/ | https://www.facebook.com/profile.php?id=61584047463557 | |
 | Colorado Mama Life (Angelica) | https://www.instagram.com/coloradomamalife/ | https://www.facebook.com/profile.php?id=61577651781310 | https://www.tiktok.com/@coloradomamalife |
 | Little Rad Adventure | https://www.instagram.com/littleradadventure/ | https://www.facebook.com/LittleRadAdventure | https://littleradadventure.com/ |
 | City of Arvada community events | | | https://www.arvadaco.gov/calendar.aspx (calendar incl. Majestic View Nature Center); example https://www.arvadaco.gov/1589/Food-Trucks-and-Fireworks; Olde Town events via https://www.oldetownarvada.org/events |
@@ -1156,6 +1156,29 @@ Cheyenne-Arapaho, Bates-Logan, Washington Park, City View, La Raza, Paco Sanchez
 - Instagram public pages only expose follower counts in OG tags (login wall for captions/reels).
 - Facebook pages often return empty/login interstitial for automated fetch; mobile reel OG tags + headless dump used for caption/page id.
 - Primary deep content for this scrub: Days.in.denver beehiiv (fully readable) + prior CKAR 10-park list + CKE Belleview + CKE McFall reel.
+
+## Scrub 2027-01-01
+
+**Checked**
+- Days.in.denver beehiiv: homepage and sitemap checked; no new issues since 2026-12-30. Latest posts remain the December newsletter and holiday guide from Dec 1, 2026 (already scrubbed).
+- Instagram: public profile embed pages (facebookexternalhit UA).
+  - @days.in.denver: Dec 31 2026 family recap (no venue/event; skipped).
+  - @colorado.kids.explore: embed returned `contextJSON: null` and the profile page exposed no captions (login-walled). Not scrubbed; no captions guessed.
+  - @coloradokidsarerad: Dec 31 motherhood philosophies post (no venue/event; skipped). Dec 30 **Foxshire Park**, 10819 Alcott St, Westminster, CO 80234 — dedicated toddler play structure, swings, car track, and sand play; address, amenities, and coordinates verified on the City of Westminster park page (new pin; ~22 min).
+  - @coloradomamalife: Dec 30 personal 2026 thank-you post (no specific new venue/event; skipped). Dec 29 Colorado January free-days post, which was not recorded in the Dec 30 pass, was also checked: added six free days after verifying them on organizer pages — Buffalo Bill Museum (Jan 6), Denver Zoo (Jan 8 & 18), Denver Museum of Nature & Science (Jan 10), Denver Art Museum (Jan 12), and Denver Botanic Gardens York Street (Jan 18). Skipped Longmont Museum (outside the ~30-minute area) and Chatfield Farms (~38 min).
+  - @littleradadventure: Dec 31 Treasure Falls near Pagosa Springs (far mountain hike; skipped). Dec 30 onX Offroad mountain roads recap (not toddler-oriented; skipped). Site littleradadventure.com checked via web fetch after direct curl returned 403: newest dated post remains Nov 5, 2026 (Pennsylvania); the undated posts shown above it are Bend, Oregon; Tulum; and a general toddler-packing article. No new local Colorado posts.
+  - @destinationswithdrew: no new posts (latest remains Dec 27 Leadville, CO). Matching Instagram and TikTok accounts are both @destinationswithdrew. Facebook (facebookexternalhit UA) returned profile og:title/og:description only.
+- City of Arvada: direct curl to arvadaco.gov returned 403; pages were read through the city's alternate domain arvada.org. January and February 2027 month calendars and the Majestic View Nature Center calendars checked. January toddler/family programs (Majestic View Jan 14, 21 & 29) are already listed and unchanged. February added three newly listed Majestic View programs: Nature Playdate (Feb 12), Nature Storytime (Feb 18), and Indoor Astronomy Night (Feb 26). Other calendar entries are government meetings or programs for adults and older children. Winterfest remains Feb 27, 2027, 11 AM–4 PM at Olde Town Arvada Square (already listed). Food Trucks and Fireworks page covers the past Nov 6, 2026 one-time event. Festivals Commission, Schedule of Events, and Summerfest pages list no other newly dated family events. Olde Town Arvada events page shows "No events at the moment"; Visit Arvada events page exposed no event listings.
+- Facebook: all six accounts checked with the facebookexternalhit UA — Days.in.denver, Colorado Kids Explore, Colorado Kids Are Rad, Colorado Mama Life, Little Rad Adventure, and Destinations with Drew. Each returned profile og:title/og:description only; post and reel captions were not available without logging in. No captions guessed. Verified and added the matching Facebook URLs for Days.in.denver (its profile names Instagram @days.in.denver) and Colorado Kids Are Rad (its profile matches the kid-friendly Colorado account) to the Accounts table and data/places.json.
+- TikTok @colorado.kids.explore, @coloradomamalife, and @destinationswithdrew: generic or profile metadata only; no video captions available. No captions guessed.
+- Closed/moved check: no permanent closure or move came up in any feed or organizer page this pass. Seasonal closure noted on the existing **Denver Botanic Gardens — Mordecai Children's Garden** pin: the official page says the Children's Garden is closed for the season and reopens March 1 (through Sept. 30); Springmelt Stream is also closed for the season. Majestic View Nature Center's official hours page still lists its holiday closure Dec 31, 2026–Jan 2, 2027, already noted on its pin; park grounds remain open dawn to dusk.
+- Drive times via public OSRM from the 64th & Ward base. Foxshire Park coordinates from the City of Westminster facility page; Buffalo Bill Museum and Denver Art Museum geocoded with Nominatim.
+
+**Material changes**
+- Added 1 new pin: **Foxshire Park (Westminster)** (`foxshire-park-westminster`, CKAR Dec 30).
+- Added 9 events: 6 January free days from Colorado Mama Life and 3 February Majestic View programs from City of Arvada.
+- Updated 1 pin: **Denver Botanic Gardens — Mordecai Children's Garden** — added seasonal closure note.
+- No permanent closures or moves.
 
 ## Weekly update notes
 

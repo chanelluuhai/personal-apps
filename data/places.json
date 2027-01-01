@@ -11,7 +11,7 @@
       {
         "name": "Days.in.denver",
         "instagram": "https://www.instagram.com/days.in.denver/",
-        "facebook": "Days.in.denver",
+        "facebook": "https://www.facebook.com/profile.php?id=61552482996277",
         "newsletter": "https://days-in-denver.beehiiv.com/"
       },
       {
@@ -24,7 +24,7 @@
       {
         "name": "Colorado Kids Are Rad",
         "instagram": "https://www.instagram.com/coloradokidsarerad/",
-        "facebook": "Colorado Kids Are Rad"
+        "facebook": "https://www.facebook.com/profile.php?id=61584047463557"
       },
       {
         "name": "Colorado Mama Life",
@@ -53,8 +53,8 @@
         "note": "Destinations with Drew - Travel Tips & Hidden Gems. Colorado-based family travel reels, mostly around Colorado Springs plus national road trips. Added at Chanel's request 2026-11-15. Facebook og meta is readable with the facebookexternalhit UA, but reel captions are not, so Instagram @destinationswithdrew is the caption source."
       }
     ],
-    "updated": "2026-12-30",
-    "scrub_window": "2026-12-30 Mon/Wed/Fri pass: Instagram posts from Dec 28–30 via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; @colorado.kids.explore embed returned contextJSON: null / login-walled), plus a previously unrecorded CML Dec 26 NYE roundup and a Drew Dec 27 post, City of Arvada calendar (Dec 2026–Feb 2027), Arvada special-events pages, Olde Town Arvada events, Days beehiiv sitemap, Little Rad site, Facebook og meta, and TikTok checks. No new pins. Added 2 Dec 31 Noon Year's Eve events from CML. No permanent closures or moves found. Facebook and TikTok captions were login-walled.",
+    "updated": "2027-01-01",
+    "scrub_window": "Scrub 2027-01-01: Instagram posts since Dec 30 via public profile embeds (Days, CKAR, CML, Little Rad, Destinations with Drew; @colorado.kids.explore embed returned contextJSON: null / login-walled), plus a previously unrecorded CML Dec 29 January free-days post, City of Arvada calendar (Jan–Feb 2027), Arvada special-events pages, Olde Town Arvada events, Days beehiiv, Little Rad site, Facebook og meta, and TikTok checks. Added 1 pin (Foxshire Park) and 9 events; noted the seasonal closure of Mordecai Children's Garden. No permanent closures or moves found. Facebook and TikTok captions were login-walled.",
     "notes": "Why-notes paraphrased/quoted from source captions and newsletters. Drive times are rough estimates from Arvada 80004; verify in Google Maps. Do not invent venues — every pin cites a named source. Seasonal spots kept if still relevant for fall 2026 or evergreen otherwise. Home base updated to W 64th Ave & Ward Rd; drive times refreshed via public OSRM routing on 2026-10-02."
   },
   "places": [
@@ -732,14 +732,15 @@
           "url": "https://www.botanicgardens.org/york-street/mordecai-childrens-garden"
         }
       ],
-      "hours": "Typically 9am–5pm (seasonal hours vary)",
+      "hours": "CLOSED FOR THE SEASON (checked 2027-01-01): Mordecai Children's Garden reopens March 1 and is open through Sept. 30, per Denver Botanic Gardens. Springmelt Stream is also closed for the season.",
       "cost": "Included with Botanic Gardens admission (SCFD free days)",
-      "toddler_notes": "Digging, stream splash, natural play — messy-friendly for toddlers.",
+      "toddler_notes": "Seasonal closure: Mordecai Children's Garden and Springmelt Stream are closed for the season; the Children's Garden reopens March 1. When open: digging, stream splash, natural play — messy-friendly for toddlers.",
       "tags": [
         "garden",
         "outdoor",
         "water-play",
-        "nature"
+        "nature",
+        "seasonal"
       ],
       "drive_note": "~26 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~11.0 mi straight-line)",
       "farther_than_30min": false,
@@ -5483,6 +5484,43 @@
       "farther_than_30min": false,
       "approx_drive_minutes": 9,
       "straight_line_miles": 3.4
+    },
+    {
+      "id": "foxshire-park-westminster",
+      "name": "Foxshire Park (Westminster)",
+      "lat": 39.893243,
+      "lng": -105.017118,
+      "address": "10819 Alcott St, Westminster, CO 80234",
+      "why": "Colorado Kids Are Rad Dec 30: new playground with a dedicated toddler play structure, a larger structure for big kids, an interactive memory and reaction game, swings for all ages, a built-in car track, and a sand play area.",
+      "source": "Colorado Kids Are Rad (@coloradokidsarerad) Instagram post 2026-12-30; City of Westminster Foxshire Park",
+      "source_accounts": [
+        "@coloradokidsarerad"
+      ],
+      "links": [
+        {
+          "label": "Colorado Kids Are Rad: Foxshire Park (Dec 30)",
+          "url": "https://www.instagram.com/p/DhmFU6UR7Hc/"
+        },
+        {
+          "label": "City of Westminster: Foxshire Park",
+          "url": "https://www.westminsterco.gov/Facilities/Facility/Details/FoxshirePark-22"
+        }
+      ],
+      "hours": "Park hours not listed on the City of Westminster park page",
+      "cost": "Public city park; no admission fee listed by City of Westminster",
+      "toddler_notes": "Dedicated toddler play structure, swings for all ages, and sand play. Bring toy cars for the built-in car track. The city lists a pavilion, picnic tables, walking tracks, and portable restrooms. The city's park page still shows its earlier notice about the playground update, which was estimated to finish in December 2026.",
+      "tags": [
+        "outdoor",
+        "playground",
+        "free",
+        "westminster",
+        "new",
+        "toddler-area"
+      ],
+      "drive_note": "~22 min drive from W 64th Ave & Ward Rd, Arvada, CO 80004 (~8.6 mi straight-line)",
+      "farther_than_30min": false,
+      "approx_drive_minutes": 22,
+      "straight_line_miles": 8.6
     }
   ]
 }
