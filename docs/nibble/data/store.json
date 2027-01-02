@@ -21419,6 +21419,133 @@
 },
 "yield": "8"
 },
+"pe-gluten-free-vegan-lasagna-with-cashew-ricotta": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#d09d71",
+"creator": "thepickyeater",
+"date": "2026-12-28",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:42:05+00:00",
+"id": "pe-gluten-free-vegan-lasagna-with-cashew-ricotta",
+"ingredients": [
+"32 oz jar of marinara sauce",
+"1 box gluten-free lasagna sheets",
+"3 medium zucchini (sliced thinly )",
+"16 oz bag of spinach",
+"1 1/2 cup raw cashews",
+"1/2 cup water",
+"1 tbsp nutritional yeast",
+"1 tbsp apple cider vinegar",
+"1 clove garlic",
+"1/2 tsp onion powder",
+"1/4 tsp salt",
+"1/4 tsp pepper",
+"3 tbsp vegan butter",
+"2 tbsp gluten-free flour",
+"2 cups soy milk",
+"1/4 tsp nutmeg",
+"1/4 tsp salt",
+"1/4 tsp pepper"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 65,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-gluten-free-vegan-lasagna-with-cashew-ricotta.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/gluten-free-vegan-lasagna-with-cashew-ricotta/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Boil cashews in hot water for 10 minutes. Drain and rinse.",
+"In a food processor combine all ingredients for the ricotta (drained and soaked cashews, water, apple cider vinegar, nutritional yeast, garlic, onion powder, salt, and pepper). Pulse until smooth",
+"Melt vegan butter over low heat in a medium saucepan.",
+"Once the butter is completely melted add the flour. Increase the heat to medium. Whisk together the butter and flour, and allow to cook for about 2 minutes to cut the raw flour flavor.",
+"Add the soy milk all at once. Whisk together continuously. When it comes to a simmer it will thicken. It has reached the right consistency once it coats a wooden spoon. Season nutmeg, salt, and pepper. Whisk until incorporated.",
+"Preheat oven to 425 F.",
+"Thinly slice zucchini lengthwise using a mandolin or knife. A mandolin will give you a more even slice.",
+"Pour 1 cup of tomato sauce on the bottom of your baking dish. Use a 9x13 or 11x11.",
+"Layer with 4 lasagna sheets, spread another cup of sauce over the sheets.",
+"Top with one layer of ricotta, a layer of béchamel, one layer of sliced zucchini, one layer of fresh spinach, and another layer of sauce.",
+"Repeat layering 2 more times.Top with one layer of lasagna noodles and any leftover tomato sauce, and a dollop of béchamel over the top (don't smooth out the top, so that the tomato sauce and béchamel don't mix together. Dot it over the top as evenly as possible.",
+"Cover with foil and bake for 40 minutes. Top with chopped fresh parsley when the lasagna comes out of the oven and serve."
+],
+"summary": "For a hearty and wholesome Italian-inspired dinner, I make my gluten-free vegan lasagna with cashew ricotta. It is layered with tender zucchini, fresh spinach, homemade cashew ricotta, and a creamy ve…",
+"tags": [
+"dinner",
+"veggies"
+],
+"thumb": "thumbs/pe-gluten-free-vegan-lasagna-with-cashew-ricotta.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 65 min total",
+"title": "Gluten-Free Vegan Lasagna with Cashew Ricotta",
+"url": "https://pickyeaterblog.com/gluten-free-vegan-lasagna-with-cashew-ricotta/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"Italian"
+],
+"date": "2026-12-28",
+"description": "For a hearty and wholesome Italian-inspired dinner, I make my gluten-free vegan lasagna with cashew ricotta. It is layered with tender zucchini, fresh spinach, homemade cashew ricotta, and a creamy vegan bechamel. The combination of savory tomato sauce and rich plant-based fillings makes every slice satisfying!",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/11/gluten-free-lasagna-17.jpg",
+"ingredients": [
+"32 oz jar of marinara sauce",
+"1 box gluten-free lasagna sheets",
+"3 medium zucchini (sliced thinly )",
+"16 oz bag of spinach",
+"1 1/2 cup raw cashews",
+"1/2 cup water",
+"1 tbsp nutritional yeast",
+"1 tbsp apple cider vinegar",
+"1 clove garlic",
+"1/2 tsp onion powder",
+"1/4 tsp salt",
+"1/4 tsp pepper",
+"3 tbsp vegan butter",
+"2 tbsp gluten-free flour",
+"2 cups soy milk",
+"1/4 tsp nutmeg",
+"1/4 tsp salt",
+"1/4 tsp pepper"
+],
+"keywords": [
+"gluten free lasagna",
+"gluten-free vegan lasagna",
+"spinach lasagna",
+"vegan lasagna",
+"zucchini lasagna"
+],
+"minutes": 65,
+"name": "Gluten-Free Vegan Lasagna with Cashew Ricotta",
+"recipeCategory": [
+"Main Course"
+],
+"steps": [
+"Boil cashews in hot water for 10 minutes. Drain and rinse.",
+"In a food processor combine all ingredients for the ricotta (drained and soaked cashews, water, apple cider vinegar, nutritional yeast, garlic, onion powder, salt, and pepper). Pulse until smooth",
+"Melt vegan butter over low heat in a medium saucepan.",
+"Once the butter is completely melted add the flour. Increase the heat to medium. Whisk together the butter and flour, and allow to cook for about 2 minutes to cut the raw flour flavor.",
+"Add the soy milk all at once. Whisk together continuously. When it comes to a simmer it will thicken. It has reached the right consistency once it coats a wooden spoon. Season nutmeg, salt, and pepper. Whisk until incorporated.",
+"Preheat oven to 425 F.",
+"Thinly slice zucchini lengthwise using a mandolin or knife. A mandolin will give you a more even slice.",
+"Pour 1 cup of tomato sauce on the bottom of your baking dish. Use a 9x13 or 11x11.",
+"Layer with 4 lasagna sheets, spread another cup of sauce over the sheets.",
+"Top with one layer of ricotta, a layer of béchamel, one layer of sliced zucchini, one layer of fresh spinach, and another layer of sauce.",
+"Repeat layering 2 more times.Top with one layer of lasagna noodles and any leftover tomato sauce, and a dollop of béchamel over the top (don't smooth out the top, so that the tomato sauce and béchamel don't mix together. Dot it over the top as evenly as possible.",
+"Cover with foil and bake for 40 minutes. Top with chopped fresh parsley when the lasagna comes out of the oven and serve."
+],
+"yield": "10"
+},
+"yield": "10"
+},
 "pe-gluten-free-vegan-sausage-balls": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -21741,6 +21868,100 @@
 "yield": "5"
 },
 "yield": "5"
+},
+"pe-green-pasta-with-spinach-and-swiss-chard": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "pasta",
+"color": "#989a6f",
+"creator": "thepickyeater",
+"date": "2026-12-28",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:42:06+00:00",
+"id": "pe-green-pasta-with-spinach-and-swiss-chard",
+"ingredients": [
+"10 ounce leaf spinach",
+"1 bunch Swiss Chard (about 3 cups chopped)",
+"3 cloves garlic",
+"2 tbsp extra virgin olive oil",
+"1/2 tsp fine sea salt",
+"1/4 tsp black pepper",
+"1/3 cup nutritional yeast",
+"2 tbsp fresh lemon juice",
+"14 ounces silken tofu",
+"16 ounces rigatoni pasta (or other pasta of choice)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 20,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-green-pasta-with-spinach-and-swiss-chard.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/green-pasta-with-spinach-and-swiss-chard/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Wash the Swiss chard well, remove the stems, and roughly chop.",
+"Bring a large pot of water to a boil, adding a healthy spoonful of salt. Add the pasta and cook according to package directions for al dente. Reserve 1 cup of pasta water before draining.",
+"Add the spinach, Swiss chard, garlic, sea salt, pepper, nutritional yeast, lemon juice, tofu, and reserved pasta water to a blender. Blend until smooth.",
+"Pour the sauce into a large saucepan and bring to a simmer for 5 minutes, stirring consistently. Remove from the heat.",
+"Add the cooked pasta to the pot with the sauce and gently fold together. Serve with a sprinkle of vegan parmesan."
+],
+"summary": "Nothing gives me greater satisfaction than finding creative ways to add more leafy greens to family dinners, and this green pasta with spinach and Swiss chard is one of my favorite ways. Spinach, Swis…",
+"tags": [
+"dinner",
+"pasta & noodles",
+"veggies"
+],
+"thumb": "thumbs/pe-green-pasta-with-spinach-and-swiss-chard.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 20 min total",
+"title": "Green Pasta with Spinach and Swiss Chard",
+"url": "https://pickyeaterblog.com/green-pasta-with-spinach-and-swiss-chard/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"Italian"
+],
+"date": "2026-12-28",
+"description": "Nothing gives me greater satisfaction than finding creative ways to add more leafy greens to family dinners, and this green pasta with spinach and Swiss chard is one of my favorite ways. Spinach, Swiss chard, and silken tofu blend into a creamy green sauce that coats every bite of pasta. The best part is that I can have this veggie-packed dinner on the table in just 20 minutes!",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2025/01/green-pasta-4.jpg",
+"ingredients": [
+"10 ounce leaf spinach",
+"1 bunch Swiss Chard (about 3 cups chopped)",
+"3 cloves garlic",
+"2 tbsp extra virgin olive oil",
+"1/2 tsp fine sea salt",
+"1/4 tsp black pepper",
+"1/3 cup nutritional yeast",
+"2 tbsp fresh lemon juice",
+"14 ounces silken tofu",
+"16 ounces rigatoni pasta (or other pasta of choice)"
+],
+"keywords": [
+"green pasta"
+],
+"minutes": 20,
+"name": "Green Pasta with Spinach and Swiss Chard",
+"recipeCategory": [
+"Main Course"
+],
+"steps": [
+"Wash the Swiss chard well, remove the stems, and roughly chop.",
+"Bring a large pot of water to a boil, adding a healthy spoonful of salt. Add the pasta and cook according to package directions for al dente. Reserve 1 cup of pasta water before draining.",
+"Add the spinach, Swiss chard, garlic, sea salt, pepper, nutritional yeast, lemon juice, tofu, and reserved pasta water to a blender. Blend until smooth.",
+"Pour the sauce into a large saucepan and bring to a simmer for 5 minutes, stirring consistently. Remove from the heat.",
+"Add the cooked pasta to the pot with the sauce and gently fold together. Serve with a sprinkle of vegan parmesan."
+],
+"yield": "6"
+},
+"yield": "6"
 },
 "pe-grinch-cookies": {
 "account": "thepickyeater",
@@ -28075,6 +28296,107 @@
 },
 "yield": "4"
 },
+"pe-sweet-potato-and-red-pepper-soup": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#dbba79",
+"creator": "thepickyeater",
+"date": "2026-12-28",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:42:04+00:00",
+"id": "pe-sweet-potato-and-red-pepper-soup",
+"ingredients": [
+"2 cups cubed sweet potato (about 2 whole sweet potatoes)",
+"1 cup chopped carrots",
+"1 red pepper",
+"1 small white or purple onion",
+"3 cloves garlic",
+"4 cups vegetable broth (divided)",
+"1 tsp chili powder",
+"1 tsp cumin",
+"1 tsp paprika",
+"1/2 tsp salt",
+"1/4 tsp red pepper flakes (optional)",
+"1/4 cup chopped cilantro (optional)",
+"2 tbsp chopped cashews or other nut (optional)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 30,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-sweet-potato-and-red-pepper-soup.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/sweet-potato-and-red-pepper-soup/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Bring a 5 qt pot of water to a boil. Peel and dice the sweet potatoes. Chop the carrots, red pepper, and onion. When water comes to a boil, add sweet potatoes and carrots. Cover and simmer for 15 minutes or until carrots and sweet potatoes are soft and easily pierced with a fork.",
+"While sweet potatoes and carrots are boiling. Sauté onions in 1/4 cup of vegetable broth until softened. Add red peppers and sauté for an additional 2 minutes. Add garlic and sauté for an additional minute.",
+"When sweet potatoes and carrots are done, drain water, and add to the pot with the onions and red peppers. Pour the remainder of the vegetable stock (3 3/4 cup) over the vegetables. Bring to a boil.",
+"Turn off the heat. Add the chili powder, paprika, cumin, salt, and pepper. If using an immersion blender. Puree the soup until smooth. If using a high speed blender, pour the contents of the pot into the blender and puree until smooth.",
+"Serve in bowls garnished with cilantro, chopped cashews or other nut, and red pepper flakes. Enjoy!"
+],
+"summary": "Smoky spices and naturally sweet vegetables make this sweet potato and red pepper soup a favorite at my table! I blend tender sweet potatoes, red bell pepper, carrots, and garlic into a creamy bowl of…",
+"tags": [
+"sweet"
+],
+"thumb": "thumbs/pe-sweet-potato-and-red-pepper-soup.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 30 min total",
+"title": "Sweet Potato and Red Pepper Soup",
+"url": "https://pickyeaterblog.com/sweet-potato-and-red-pepper-soup/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-28",
+"description": "Smoky spices and naturally sweet vegetables make this sweet potato and red pepper soup a favorite at my table! I blend tender sweet potatoes, red bell pepper, carrots, and garlic into a creamy bowl of soup that I can have ready for my family in just 30 minutes.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2019/11/sweet-potato-red-pepper-soup-4.jpg",
+"ingredients": [
+"2 cups cubed sweet potato (about 2 whole sweet potatoes)",
+"1 cup chopped carrots",
+"1 red pepper",
+"1 small white or purple onion",
+"3 cloves garlic",
+"4 cups vegetable broth (divided)",
+"1 tsp chili powder",
+"1 tsp cumin",
+"1 tsp paprika",
+"1/2 tsp salt",
+"1/4 tsp red pepper flakes (optional)",
+"1/4 cup chopped cilantro (optional)",
+"2 tbsp chopped cashews or other nut (optional)"
+],
+"keywords": [
+"sweet potato and red pepper soup",
+"sweet potato soup",
+"vegan sweet potato soup"
+],
+"minutes": 30,
+"name": "Sweet Potato and Red Pepper Soup",
+"recipeCategory": [
+"Main Course",
+"Soup"
+],
+"steps": [
+"Bring a 5 qt pot of water to a boil. Peel and dice the sweet potatoes. Chop the carrots, red pepper, and onion. When water comes to a boil, add sweet potatoes and carrots. Cover and simmer for 15 minutes or until carrots and sweet potatoes are soft and easily pierced with a fork.",
+"While sweet potatoes and carrots are boiling. Sauté onions in 1/4 cup of vegetable broth until softened. Add red peppers and sauté for an additional 2 minutes. Add garlic and sauté for an additional minute.",
+"When sweet potatoes and carrots are done, drain water, and add to the pot with the onions and red peppers. Pour the remainder of the vegetable stock (3 3/4 cup) over the vegetables. Bring to a boil.",
+"Turn off the heat. Add the chili powder, paprika, cumin, salt, and pepper. If using an immersion blender. Puree the soup until smooth. If using a high speed blender, pour the contents of the pot into the blender and puree until smooth.",
+"Serve in bowls garnished with cilantro, chopped cashews or other nut, and red pepper flakes. Enjoy!"
+],
+"yield": "4"
+},
+"yield": "4"
+},
 "pe-sweet-potato-casserole-without-eggs": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -28825,6 +29147,102 @@
 "yield": "9"
 },
 "yield": "9"
+},
+"pe-vegan-apple-butter": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#a87f66",
+"creator": "thepickyeater",
+"date": "2026-11-07",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:41:58+00:00",
+"id": "pe-vegan-apple-butter",
+"ingredients": [
+"5 lbs apples (peeled and cored)",
+"1 tbsp lemon juice",
+"1/2 cup coconut sugar",
+"1/4 cup water",
+"1 tsp ground cinnamon",
+"1/2 tsp ground ginger",
+"1/2 tsp ground nutmeg",
+"1 tsp vanilla extract"
+],
+"kind": "creator",
+"mealPrep": true,
+"mealPrep_basis": [
+"batch"
+],
+"minutes": 55,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-apple-butter.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-apple-butter/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Place apples into the Instant Pot and stir in the lemon juice.",
+"Add coconut sugar, water, cinnamon, ginger, nutmeg, and vanilla extract to the apples. Stir to combine.",
+"Secure the lid. Set the valve to sealing. Set to Pressure Cook on HIGH for 8 minutes.",
+"When cooking time is up, allow to naturally resease the pressure for 15 minutes. Manually release any remaining pressure. Remove the lid.",
+"Using an immersion blender, blend the apple mixture until smooth.",
+"Turn Instant Pot to Sauté. Bring the mixture to a simmer. Continue to cook for 12 to 15 minutes, or until thickened to desired consistency.",
+"Turn the Instant Pot off. Allow the apple butter to completely cool inside the Instant Pot. Once cooled, spoon the apple butter into an airtight container and keep refrigerated for 3 weeks."
+],
+"summary": "I turn a big batch of apples, warm cinnamon, ginger, and nutmeg into homemade vegan apple butter in under an hour. Naturally sweet and full of autumn flavor, this thick and spreadable fruit butter is …",
+"tags": [
+"breakfast",
+"snack",
+"sweet"
+],
+"thumb": "thumbs/pe-vegan-apple-butter.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 55 min total",
+"title": "Vegan Apple Butter (Instant Pot)",
+"url": "https://pickyeaterblog.com/vegan-apple-butter/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-11-07",
+"description": "I turn a big batch of apples, warm cinnamon, ginger, and nutmeg into homemade vegan apple butter in under an hour. Naturally sweet and full of autumn flavor, this thick and spreadable fruit butter is delicious on toast, stirred into oatmeal, or swirled into your favorite dessert.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2021/12/instant-pot-apple-butter-9.jpg",
+"ingredients": [
+"5 lbs apples (peeled and cored)",
+"1 tbsp lemon juice",
+"1/2 cup coconut sugar",
+"1/4 cup water",
+"1 tsp ground cinnamon",
+"1/2 tsp ground ginger",
+"1/2 tsp ground nutmeg",
+"1 tsp vanilla extract"
+],
+"keywords": [
+"vegan apple butter"
+],
+"minutes": 55,
+"name": "Vegan Apple Butter (Instant Pot)",
+"recipeCategory": [
+"spreads"
+],
+"steps": [
+"Place apples into the Instant Pot and stir in the lemon juice.",
+"Add coconut sugar, water, cinnamon, ginger, nutmeg, and vanilla extract to the apples. Stir to combine.",
+"Secure the lid. Set the valve to sealing. Set to Pressure Cook on HIGH for 8 minutes.",
+"When cooking time is up, allow to naturally resease the pressure for 15 minutes. Manually release any remaining pressure. Remove the lid.",
+"Using an immersion blender, blend the apple mixture until smooth.",
+"Turn Instant Pot to Sauté. Bring the mixture to a simmer. Continue to cook for 12 to 15 minutes, or until thickened to desired consistency.",
+"Turn the Instant Pot off. Allow the apple butter to completely cool inside the Instant Pot. Once cooled, spoon the apple butter into an airtight container and keep refrigerated for 3 weeks."
+],
+"yield": "48"
+},
+"yield": "48"
 },
 "pe-vegan-apple-cake": {
 "account": "thepickyeater",
@@ -29920,6 +30338,132 @@
 },
 "yield": "6"
 },
+"pe-vegan-charcuterie-board": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "sweet",
+"color": "#957252",
+"creator": "thepickyeater",
+"date": "2026-12-30",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:41:59+00:00",
+"id": "pe-vegan-charcuterie-board",
+"ingredients": [
+"1/2 cup salted nuts (cashews, peanuts, almonds, pecans, walnuts, pistachios)",
+"1/2 cup olives (or tapenade)",
+"8 ounces pickeled vegetables",
+"1/2 cup candied nuts",
+"1/4 cup fruit jam (strawberry, orange, apricot, blackberry, raspberry)",
+"8 ounces dark chocolate squares",
+"1/4 cup dates",
+"12 ounces Fresh Fruit (strawberries, grapes, apples, blackberries, raspberries)",
+"1/2 cup dried fruit (figs, apricots, cranberries, raisins)",
+"1 cup hummus",
+"1 cup baba ganoush",
+"1 cup vegan tzatziki",
+"1/2 cup guacamole",
+"1/2 cup salsa",
+"1/2 cup vegan pesto",
+"vegan cheese ball",
+"vegan cheese spread",
+"vegan cheese slices",
+"vegan deli meat (homemade or store-bought)",
+"1/2 cup spiced nuts",
+"8 ounces vegan pepperoni",
+"8 ounces spicy eggplant dip",
+"8 ounces buffalo cauliflower",
+"10 ounces gluten-free crackers",
+"10 ounces whole wheat crackers",
+"1 loaf French Baguette (thinly sliced)",
+"12 ounces assorted vegetables (carrots, celery, cucumber slices, snap peas, cherry tomatoes, green beans, radishes)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 20,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-charcuterie-board.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-charcuterie-board/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Start with a wooden board or another flat surface such as a marble board or serving tray. Your platter can be round or square. Depending on the number of people you want to serve, consider the size of your serving tray. Use a larger tray for a large gathering, or a small board for a small gathering. When placing your snack selections on the serving board, you want the board to look bountiful. Therefore the size of your board is dependent on the quantity of food you plan to serve.",
+"Place your largest selections on the board first. Start in the middle of the board with your larger bowls first. Arrange them in a diagonal or an \"S\" shape.",
+"Next, add the smaller bowls filled with nuts, dried fruits, jams, or cheese rounds.",
+"Fill in the empty spaces with your dipping selections. This is when you'll add vegetables, fruit slices, gluten-free crackers, and sliced bread."
+],
+"summary": "A vegan charcuterie board is one of my favorite ways to feed a crowd during the holidays! I fill a large serving board with hummus, vegan cheeses, fresh fruit, olives, crackers, and plenty of colorful…",
+"tags": [
+"snack",
+"dip & spread"
+],
+"thumb": "thumbs/pe-vegan-charcuterie-board.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 20 min total",
+"title": "Vegan Charcuterie Board",
+"url": "https://pickyeaterblog.com/vegan-charcuterie-board/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"French"
+],
+"date": "2026-12-30",
+"description": "A vegan charcuterie board is one of my favorite ways to feed a crowd during the holidays! I fill a large serving board with hummus, vegan cheeses, fresh fruit, olives, crackers, and plenty of colorful vegetables, creating a stunning spread in just 20 minutes.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2022/12/vegan-charcuterie-board-5.jpg",
+"ingredients": [
+"1/2 cup salted nuts (cashews, peanuts, almonds, pecans, walnuts, pistachios)",
+"1/2 cup olives (or tapenade)",
+"8 ounces pickeled vegetables",
+"1/2 cup candied nuts",
+"1/4 cup fruit jam (strawberry, orange, apricot, blackberry, raspberry)",
+"8 ounces dark chocolate squares",
+"1/4 cup dates",
+"12 ounces Fresh Fruit (strawberries, grapes, apples, blackberries, raspberries)",
+"1/2 cup dried fruit (figs, apricots, cranberries, raisins)",
+"1 cup hummus",
+"1 cup baba ganoush",
+"1 cup vegan tzatziki",
+"1/2 cup guacamole",
+"1/2 cup salsa",
+"1/2 cup vegan pesto",
+"vegan cheese ball",
+"vegan cheese spread",
+"vegan cheese slices",
+"vegan deli meat (homemade or store-bought)",
+"1/2 cup spiced nuts",
+"8 ounces vegan pepperoni",
+"8 ounces spicy eggplant dip",
+"8 ounces buffalo cauliflower",
+"10 ounces gluten-free crackers",
+"10 ounces whole wheat crackers",
+"1 loaf French Baguette (thinly sliced)",
+"12 ounces assorted vegetables (carrots, celery, cucumber slices, snap peas, cherry tomatoes, green beans, radishes)"
+],
+"keywords": [
+"vegan charcuterie board"
+],
+"minutes": 20,
+"name": "Vegan Charcuterie Board",
+"recipeCategory": [
+"Appetizer",
+"Snack"
+],
+"steps": [
+"Start with a wooden board or another flat surface such as a marble board or serving tray. Your platter can be round or square. Depending on the number of people you want to serve, consider the size of your serving tray. Use a larger tray for a large gathering, or a small board for a small gathering. When placing your snack selections on the serving board, you want the board to look bountiful. Therefore the size of your board is dependent on the quantity of food you plan to serve.",
+"Place your largest selections on the board first. Start in the middle of the board with your larger bowls first. Arrange them in a diagonal or an \"S\" shape.",
+"Next, add the smaller bowls filled with nuts, dried fruits, jams, or cheese rounds.",
+"Fill in the empty spaces with your dipping selections. This is when you'll add vegetables, fruit slices, gluten-free crackers, and sliced bread."
+],
+"yield": "12"
+},
+"yield": "12"
+},
 "pe-vegan-chicken-noodle-soup": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah · The Picky Eater",
@@ -30976,6 +31520,111 @@
 "yield": "6"
 },
 "yield": "6"
+},
+"pe-vegan-focaccia-recipe": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#ccac7e",
+"creator": "thepickyeater",
+"date": "2026-12-30",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:42:00+00:00",
+"id": "pe-vegan-focaccia-recipe",
+"ingredients": [
+"2 cups white whole wheat flour (or all purpose flour)",
+"1/2 cup whole wheat flour",
+"2 1/4 tsp active dry yeast",
+"1 tsp sea salt",
+"1 1/2 tbsp fresh rosemary (coarsely chopped)",
+"3/4 cup + 2 tbsp lukwarm water",
+"1/4 cup olive oil",
+"1 medium lemon (think skin or Meyer lemon works best)",
+"1/4 tsp Kosher salt",
+"1 tsp fresh rosemary"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 192,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-focaccia-recipe.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-focaccia-recipe/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"In a large bowl, combine the white whole wheat flour, wheat flour, dry yeast, and finely chopped fresh rosemary whisking together to combine. Create a well in the flour mixture and add warm water (no more than 115° F) and oil.",
+"Create a well in the center of the flour mixture. and add the warm water (no more than 115 F) and olive oil.",
+"Stir vigorously until a sticky dough forms and all of the flour is incorporated.",
+"Turn dough out onto a lightly floured surface.",
+"Knead by stretching and folding the dough back on itself. Continue for about 5 minutes or 60 turns. The dough should become smoother and fully pull away from the surface. Alternatively: Process the dough in a stand mixer with a dough hook for 5-6 minutes.",
+"Form the dough into a ball.",
+"Oil a large bowl. Roll the dough so that it is covered in oil. Cover with a damp cloth or cling wrap.",
+"Allow the dough to rise at room temperature until 2 ½ to 3 times its size, about 1 ½ to 2 hours depending on the room temperature. Preheat the oven to 425° F. Line a baking sheet with parchment paper.",
+"Turn the risen dough out onto the parchment paper. Stretch with your fingers to a 9 inch by 14-inch rectangle. Cover with a damp cloth or cling wrap and allow to rest for 15-20 minutes. Uncover the dough. Using your finger push dimples into the dough about 2 inches apart.",
+"Slice lemon into extremely thin rounds, less than 1/8th inch. A mandoline is the best tool for this task, but a very sharp knife also works.",
+"Finely chop the fresh rosemary.",
+"Top with thinly sliced lemon rounds sprinkle with finely chopped rosemary and kosher salt."
+],
+"summary": "When I want to make an easy bread that looks like it came straight from a bakery, I make this vegan focaccia. I use fresh rosemary, tart lemon, and hearty whole wheat flour to create a beautiful golde…",
+"tags": [],
+"thumb": "thumbs/pe-vegan-focaccia-recipe.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 192 min total",
+"title": "Vegan Focaccia Recipe",
+"url": "https://pickyeaterblog.com/vegan-focaccia-recipe/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"Italian"
+],
+"date": "2026-12-30",
+"description": "When I want to make an easy bread that looks like it came straight from a bakery, I make this vegan focaccia. I use fresh rosemary, tart lemon, and hearty whole wheat flour to create a beautiful golden loaf complete with the iconic dimples.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2022/02/vegan-focaccia-FI.jpg",
+"ingredients": [
+"2 cups white whole wheat flour (or all purpose flour)",
+"1/2 cup whole wheat flour",
+"2 1/4 tsp active dry yeast",
+"1 tsp sea salt",
+"1 1/2 tbsp fresh rosemary (coarsely chopped)",
+"3/4 cup + 2 tbsp lukwarm water",
+"1/4 cup olive oil",
+"1 medium lemon (think skin or Meyer lemon works best)",
+"1/4 tsp Kosher salt",
+"1 tsp fresh rosemary"
+],
+"keywords": [
+"lemon rosemary focaccia",
+"vegan focaccia"
+],
+"minutes": 192,
+"name": "Vegan Focaccia Recipe",
+"recipeCategory": [
+"Bread"
+],
+"steps": [
+"In a large bowl, combine the white whole wheat flour, wheat flour, dry yeast, and finely chopped fresh rosemary whisking together to combine. Create a well in the flour mixture and add warm water (no more than 115° F) and oil.",
+"Create a well in the center of the flour mixture. and add the warm water (no more than 115 F) and olive oil.",
+"Stir vigorously until a sticky dough forms and all of the flour is incorporated.",
+"Turn dough out onto a lightly floured surface.",
+"Knead by stretching and folding the dough back on itself. Continue for about 5 minutes or 60 turns. The dough should become smoother and fully pull away from the surface. Alternatively: Process the dough in a stand mixer with a dough hook for 5-6 minutes.",
+"Form the dough into a ball.",
+"Oil a large bowl. Roll the dough so that it is covered in oil. Cover with a damp cloth or cling wrap.",
+"Allow the dough to rise at room temperature until 2 ½ to 3 times its size, about 1 ½ to 2 hours depending on the room temperature. Preheat the oven to 425° F. Line a baking sheet with parchment paper.",
+"Turn the risen dough out onto the parchment paper. Stretch with your fingers to a 9 inch by 14-inch rectangle. Cover with a damp cloth or cling wrap and allow to rest for 15-20 minutes. Uncover the dough. Using your finger push dimples into the dough about 2 inches apart.",
+"Slice lemon into extremely thin rounds, less than 1/8th inch. A mandoline is the best tool for this task, but a very sharp knife also works.",
+"Finely chop the fresh rosemary.",
+"Top with thinly sliced lemon rounds sprinkle with finely chopped rosemary and kosher salt."
+],
+"yield": "16"
+},
+"yield": "16"
 },
 "pe-vegan-ginger-cake": {
 "account": "thepickyeater",
@@ -32438,6 +33087,113 @@
 "yield": "6"
 },
 "yield": "6"
+},
+"pe-vegan-matzo-ball-soup": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#cdab7c",
+"creator": "thepickyeater",
+"date": "2026-12-29",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:42:03+00:00",
+"id": "pe-vegan-matzo-ball-soup",
+"ingredients": [
+"1 tbsp olive oil",
+"2 cloves garlic (minced)",
+"1 small yellow onion (diced)",
+"3 carrots (peeled and chopped)",
+"3 celery stalks (chopped)",
+"4 cups low-sodium vegetable broth",
+"2 tbsp fresh dill (finely chopped)",
+"1/4 tsp black pepper",
+"3 tbsp ground flax",
+"1/2 cup water",
+"3/4 cup matzo meal",
+"1 tsp salt",
+"3 tbsp club soda",
+"2 tbsp olive oil",
+"1/4 tsp black pepper"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 75,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-matzo-ball-soup.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-matzo-ball-soup/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"In a small bowl, combine the ground flax, and water. Whisk together and allow to sit for 10 minutes.",
+"While the flax eggs are setting, combine the matzo meal, salt, and pepper. Once the flax eggs have reached a gel-like consistency, add them to the matzo meal bowl, and stir to combine. Add the olive oil and the club soda. Fold together to combine. The mixture shouldn't be dry, but it also shouldn't be too wet. It should have a paste-like consistency. If it's too dry, add an additional tablespoon of club soda. Refrigerate for 30 minutes.",
+"While the matzo meal is cooling, prepare the vegetables. Mince the garlic, peel and chop the carrots, and dice the celery and onion.",
+"Add 1 tablespoon of olive oil to a heavy bottom pan over medium heat. Add the garlic, onion, carrots, and celery. Sauté until onions are translucent, about 3-5 minutes.",
+"Add the vegetable stock, chopped dill, and black pepper to the pot. Increase the heat, and bring to a boil.",
+"Once the matzo meal mixture has chilled and stiffened. Use a cookie scoop, to scoop the matzo meal and form it into balls. Add each ball to the broth. Once all of the balls have been added, cover with a lid, reduce the heat, and simmer for 20 minutes.",
+"When ready to serve, add three matzo balls to each bowl of soup with the broth and vegetables. Top with fresh dill and serve."
+],
+"summary": "There is something so undeniably comforting about a big bowl of vegan matzo ball soup filled with tender carrots, celery, and plump matzo balls swimming in a savory vegetable broth. I first fell in lo…",
+"tags": [
+"veggies"
+],
+"thumb": "thumbs/pe-vegan-matzo-ball-soup.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "long",
+"time_basis": "recipe says 75 min total",
+"title": "Vegan Matzo Ball Soup",
+"url": "https://pickyeaterblog.com/vegan-matzo-ball-soup/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"Jewish"
+],
+"date": "2026-12-29",
+"description": "There is something so undeniably comforting about a big bowl of vegan matzo ball soup filled with tender carrots, celery, and plump matzo balls swimming in a savory vegetable broth. I first fell in love with this classic soup through my best friend, and this vegan version has become such a special way for me to enjoy those familiar flavors.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2022/03/matzo-ball-soup-11.jpg",
+"ingredients": [
+"1 tbsp olive oil",
+"2 cloves garlic (minced)",
+"1 small yellow onion (diced)",
+"3 carrots (peeled and chopped)",
+"3 celery stalks (chopped)",
+"4 cups low-sodium vegetable broth",
+"2 tbsp fresh dill (finely chopped)",
+"1/4 tsp black pepper",
+"3 tbsp ground flax",
+"1/2 cup water",
+"3/4 cup matzo meal",
+"1 tsp salt",
+"3 tbsp club soda",
+"2 tbsp olive oil",
+"1/4 tsp black pepper"
+],
+"keywords": [
+"vegan matzah ball soup"
+],
+"minutes": 75,
+"name": "Vegan Matzo Ball Soup",
+"recipeCategory": [
+"Soup",
+"Soups"
+],
+"steps": [
+"In a small bowl, combine the ground flax, and water. Whisk together and allow to sit for 10 minutes.",
+"While the flax eggs are setting, combine the matzo meal, salt, and pepper. Once the flax eggs have reached a gel-like consistency, add them to the matzo meal bowl, and stir to combine. Add the olive oil and the club soda. Fold together to combine. The mixture shouldn't be dry, but it also shouldn't be too wet. It should have a paste-like consistency. If it's too dry, add an additional tablespoon of club soda. Refrigerate for 30 minutes.",
+"While the matzo meal is cooling, prepare the vegetables. Mince the garlic, peel and chop the carrots, and dice the celery and onion.",
+"Add 1 tablespoon of olive oil to a heavy bottom pan over medium heat. Add the garlic, onion, carrots, and celery. Sauté until onions are translucent, about 3-5 minutes.",
+"Add the vegetable stock, chopped dill, and black pepper to the pot. Increase the heat, and bring to a boil.",
+"Once the matzo meal mixture has chilled and stiffened. Use a cookie scoop, to scoop the matzo meal and form it into balls. Add each ball to the broth. Once all of the balls have been added, cover with a lid, reduce the heat, and simmer for 20 minutes.",
+"When ready to serve, add three matzo balls to each bowl of soup with the broth and vegetables. Top with fresh dill and serve."
+],
+"yield": "4"
+},
+"yield": "4"
 },
 "pe-vegan-melted-snowman-truffles": {
 "account": "thepickyeater",
@@ -34842,6 +35598,96 @@
 "yield": "6"
 },
 "yield": "6"
+},
+"pe-vegan-soy-milk-eggnog": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah · The Picky Eater",
+"account_url": "https://pickyeaterblog.com/",
+"category": "meal",
+"color": "#9c7955",
+"creator": "thepickyeater",
+"date": "2026-12-29",
+"extraction": "recipe-page",
+"fetched_at": "2027-01-02T15:42:01+00:00",
+"id": "pe-vegan-soy-milk-eggnog",
+"ingredients": [
+"2 cups unsweeneted soy milk",
+"1 cup silken tofu",
+"1/4 cup pure maple syrup",
+"1 tsp vanilla extract",
+"1/2 tsp ground nutmeg",
+"1/2 tsp ground ginger",
+"1 tsp cinnamon",
+"1/4 tsp turmeric (optional)",
+"2 ounces brandy or rum (optional)",
+"cinnamon sticks (for serving)"
+],
+"kind": "creator",
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 10,
+"notes": [],
+"platform": "web",
+"recipePage": "r/pe-vegan-soy-milk-eggnog.html",
+"recipeSourceUrl": "https://pickyeaterblog.com/vegan-soy-milk-eggnog/",
+"recipe_from": "recipe page",
+"site": "The Picky Eater",
+"site_url": "https://pickyeaterblog.com/",
+"status": "ok",
+"steps": [
+"Add the soy milk, silken tofu, maple syrup, vanilla extract, nutmeg, ginger, cinnamon, and turmeric (if using) to a blender. Blend until completely smooth and creamy.",
+"Serve it cold or transfer the contents to a saucepan and heat over medium-low to a gentle simmer.",
+"If using, add a splash of brandy to your mug or glass, pour the eggnog on top, and give it a gentle stir.",
+"Top with a dash of nutmeg and a cinnamon stick.",
+"Serve the drink hot or cold."
+],
+"summary": "December holidays would not be the same without a glass of vegan soy milk eggnog. I make it with silken tofu, warm spices, and maple syrup.",
+"tags": [],
+"thumb": "thumbs/pe-vegan-soy-milk-eggnog.webp",
+"thumb_h": 400,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "recipe says 10 min total",
+"title": "Vegan Soy Milk Eggnog",
+"url": "https://pickyeaterblog.com/vegan-soy-milk-eggnog/",
+"web": {
+"author": "Anjali Shah",
+"cuisine": [
+"American"
+],
+"date": "2026-12-29",
+"description": "December holidays would not be the same without a glass of vegan soy milk eggnog. I make it with silken tofu, warm spices, and maple syrup. It is rich, silky, comforting, a little boozy, and only takes 10 minutes to make.",
+"image": "https://pickyeaterblog.com/wp-content/uploads/2024/12/vegan-eggnog-7.jpg",
+"ingredients": [
+"2 cups unsweeneted soy milk",
+"1 cup silken tofu",
+"1/4 cup pure maple syrup",
+"1 tsp vanilla extract",
+"1/2 tsp ground nutmeg",
+"1/2 tsp ground ginger",
+"1 tsp cinnamon",
+"1/4 tsp turmeric (optional)",
+"2 ounces brandy or rum (optional)",
+"cinnamon sticks (for serving)"
+],
+"keywords": [
+"vegan eggnog"
+],
+"minutes": 10,
+"name": "Vegan Soy Milk Eggnog",
+"recipeCategory": [
+"Drinks"
+],
+"steps": [
+"Add the soy milk, silken tofu, maple syrup, vanilla extract, nutmeg, ginger, cinnamon, and turmeric (if using) to a blender. Blend until completely smooth and creamy.",
+"Serve it cold or transfer the contents to a saucepan and heat over medium-low to a gentle simmer.",
+"If using, add a splash of brandy to your mug or glass, pour the eggnog on top, and give it a gentle stir.",
+"Top with a dash of nutmeg and a cinnamon stick.",
+"Serve the drink hot or cold."
+],
+"yield": "4"
+},
+"yield": "4"
 },
 "pe-vegan-stuffed-butternut-squash": {
 "account": "thepickyeater",
@@ -46515,34 +47361,74 @@
 "color": "#b49f94",
 "creator": "mini.tiger.zen",
 "date": "2023-04-27",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:35+00:00",
 "id": "tt-7226717044027182379",
-"ingredients": [],
+"ingredients": [
+"sweet potato",
+"oats",
+"egg",
+"almond flour",
+"banana",
+"milk"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
-"minutes": 20,
+"minutes": 30,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7226717044027182379.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"For the crust, start with mashed sweet potato, add oats, two egg whites, and a cup of almond flour.",
+"Mix them all together and set aside.",
+"For fillings, start with mashed banana, add two yolks, a quarter cup of milk, and mix them all together.",
+"Grease up a muffin pan, add two spoonfuls of cross mix to make a cup using a spoon then fill up the shells.",
+"Bake at 370 for 20 to 30 minutes."
+],
 "summary": "With oversimplified pie crust and no added sugar, you can’t compare this to normal egg tarts, but Zenith loved them so much Make sure to cool them down for at least 20 minutes, and be careful when u take them out! Use sp…",
 "tags": [
+"breakfast",
 "snack",
 "sweet"
 ],
 "thumb": "thumbs/tt-7226717044027182379.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "quick",
-"time_basis": "says 20 min",
+"time": "long",
+"time_basis": "says 30 min",
 "title": "Egg tarts for dessert",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7226717044027182379",
+"video": {
+"checked_at": "2027-01-02T15:44:52+00:00",
+"ingredients": [
+"sweet potato",
+"oats",
+"egg",
+"almond flour",
+"banana",
+"milk"
+],
+"kind": "video",
+"narration": "I made egg tarts for my baby's dessert without added sugar and she absolutely loved it. For the crust, start with mashed sweet potato, add oats, two egg whites, and a cup of almond flour. Mix them all together and set aside. For fillings, start with mashed banana, add two yolks, a quarter cup of milk, and mix them all together. Grease up a muffin pan, add two spoonfuls of cross mix to make a cup using a spoon then fill up the shells. Bake at 370 for 20 to 30 minutes. Zenith enjoyed this so much and demanded more.",
+"onscreen": [],
+"steps": [
+"For the crust, start with mashed sweet potato, add oats, two egg whites, and a cup of almond flour.",
+"Mix them all together and set aside.",
+"For fillings, start with mashed banana, add two yolks, a quarter cup of milk, and mix them all together.",
+"Grease up a muffin pan, add two spoonfuls of cross mix to make a cup using a spoon then fill up the shells.",
+"Bake at 370 for 20 to 30 minutes."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7229164293659381034": {
@@ -46554,31 +47440,68 @@
 "color": "#cfb586",
 "creator": "mini.tiger.zen",
 "date": "2023-05-04",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:35+00:00",
 "id": "tt-7229164293659381034",
-"ingredients": [],
+"ingredients": [
+"carrots",
+"zucchini",
+"ground beef",
+"pork",
+"meatballs"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
-"minutes": null,
+"minutes": 35,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7229164293659381034.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"Add ground beef and pork and mix all together.",
+"Then turn them into a whatever shape you want.",
+"Bake at 400 for 25 to 35 minutes.",
+"At the end, flip them and bake for another 5 minutes."
+],
 "summary": "Zen’s been less interested in plain meatballs (which used to be her fav), so I added a twist to turn it into Easy, simple Mini hot dogs with pastry dough! I think this one will keep her interested for awhile .",
-"tags": [],
+"tags": [
+"veggies"
+],
 "thumb": "thumbs/tt-7229164293659381034.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "unknown",
-"time_basis": "",
+"time": "long",
+"time_basis": "says 35 min",
 "title": "Zen’s been less interested in plain meatballs (which used to be her fav), so…",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7229164293659381034",
+"video": {
+"checked_at": "2027-01-02T15:44:45+00:00",
+"ingredients": [
+"carrots",
+"zucchini",
+"ground beef",
+"pork",
+"meatballs"
+],
+"kind": "video",
+"narration": "I made mini hot dogs for my 11-month-old baby which was super easy and delicious. Start by chopping vegetables of your choice. I used carrots and zucchini. Add ground beef and pork and mix all together. Then turn them into a whatever shape you want. Grab a pastry dough. I bought one with low-sodium and no added sugar. Have fun with the shapes and wrap them around the meatballs. Bake at 400 for 25 to 35 minutes. At the end, flip them and bake for another 5 minutes. Then it's really a joy to this one.",
+"onscreen": [],
+"steps": [
+"Add ground beef and pork and mix all together.",
+"Then turn them into a whatever shape you want.",
+"Bake at 400 for 25 to 35 minutes.",
+"At the end, flip them and bake for another 5 minutes."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7231145558830828846": {
@@ -46586,7 +47509,7 @@
 "account_name": "mini.tiger.zen",
 "account_url": "https://www.tiktok.com/@mini.tiger.zen",
 "caption": "Tried this super easy & quick vegetable pies for Zenith today and it was a success! Also made apple pies for the 11 months old baby and us 🙌♥️ For pastry dough, I used relatively low sodium & no added sugar one by @dufourpastrykitchens from Whole Foods!  . . . #blw#weaning#weaningbaby#toddlersnacks#healthysnacks#cooking#cookwithme#toddlermeals#toddlerhacks#momhacks#babymeals#babyledweaning#healthy#healthyrecipes",
-"category": "meal",
+"category": "sweet",
 "color": "#a68f76",
 "creator": "mini.tiger.zen",
 "date": "2023-05-09",
@@ -46598,7 +47521,7 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
-"minutes": null,
+"minutes": 25,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
@@ -46608,15 +47531,29 @@
 "steps": [],
 "summary": "Tried this super easy & quick vegetable pies for Zenith today and it was a success! Also made apple pies for the 11 months old baby and us For pastry dough, I used relatively low sodium & no added sugar one by @dufourpas…",
 "tags": [
+"snack",
+"sweet",
 "veggies"
 ],
 "thumb": "thumbs/tt-7231145558830828846.webp",
 "thumb_h": 711,
 "thumb_w": 400,
-"time": "quick",
-"time_basis": "quick",
+"time": "long",
+"time_basis": "says 25 min",
 "title": "Also made apple pies for the 11 months old baby and us",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7231145558830828846",
+"video": {
+"checked_at": "2027-01-02T15:44:38+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If you're looking for new ways to serve veggies for your baby, try this easy vegetable pie I made for my 11 month old. Grab a pastry dough, cut into pieces, roll it out thin, and wrap it around brussel sprouts and carrots. I also made mini apple pies for dessert, which I enjoyed as well with my coffee. Bake at 400 for 20 to 25 minutes and you're done. Zenith really enjoyed this super easy pie.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7232563836035861802": {
@@ -46624,14 +47561,24 @@
 "account_name": "Anjali",
 "account_url": "https://www.tiktok.com/@pickyeaterblog",
 "caption": "HEALTHIER Alfredo Sauce Without Cream #vegancooking #healrhyrecipes #comfortfoods #easyrecipessimple #veganyummy #vegantiktok #easyrecipessimple #easycookingrecipes ",
-"category": "meal",
+"category": "pasta",
 "color": "#b49f74",
 "creator": "thepickyeater",
 "date": "2023-05-13",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:21:48+00:00",
 "id": "tt-7232563836035861802",
-"ingredients": [],
+"ingredients": [
+"milk",
+"corn",
+"flour",
+"water",
+"parmesan",
+"cream cheese",
+"garlic powder",
+"salt",
+"pepper"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -46640,13 +47587,21 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7232563836035861802.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"Heat milk in a pot over medium heat until it starts to simmer, while milk is heating combine the corn flour and cold water in a small mixing bowl, stir until well combined.",
+"Once milk has just started to simmer, pour the corn flour mixture into the milk, whisking continuously to ensure no lumps form.",
+"Add the grated Parmesan cheese, cream cheese, garlic powder, salt and pepper and whisk until smooth, adjust seasoning to your preference.",
+"Stir through the chopped parsley and serve immediately tossed over your favorite pasta."
+],
 "strict_food": true,
 "summary": "",
-"tags": [],
+"tags": [
+"pasta & noodles"
+],
 "thumb": "thumbs/tt-7232563836035861802.webp",
 "thumb_h": 711,
 "thumb_w": 400,
@@ -46654,6 +47609,33 @@
 "time_basis": "",
 "title": "HEALTHIER Alfredo Sauce Without Cream",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7232563836035861802",
+"video": {
+"checked_at": "2027-01-02T15:44:24+00:00",
+"ingredients": [
+"milk",
+"corn",
+"flour",
+"water",
+"parmesan",
+"cream cheese",
+"garlic powder",
+"salt",
+"pepper"
+],
+"kind": "video",
+"narration": "Let's make Alfredo sauce the healthy way. Heat milk in a pot over medium heat until it starts to simmer, while milk is heating combine the corn flour and cold water in a small mixing bowl, stir until well combined. Once milk has just started to simmer, pour the corn flour mixture into the milk, whisking continuously to ensure no lumps form. Add the grated Parmesan cheese, cream cheese, garlic powder, salt and pepper and whisk until smooth, adjust seasoning to your preference. Stir through the chopped parsley and serve immediately tossed over your favorite pasta. Follow for more delicious healthy recipes.",
+"onscreen": [],
+"steps": [
+"Heat milk in a pot over medium heat until it starts to simmer, while milk is heating combine the corn flour and cold water in a small mixing bowl, stir until well combined.",
+"Once milk has just started to simmer, pour the corn flour mixture into the milk, whisking continuously to ensure no lumps form.",
+"Add the grated Parmesan cheese, cream cheese, garlic powder, salt and pepper and whisk until smooth, adjust seasoning to your preference.",
+"Stir through the chopped parsley and serve immediately tossed over your favorite pasta."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7232564846733085995": {
@@ -46665,10 +47647,19 @@
 "color": "#99674a",
 "creator": "thepickyeater",
 "date": "2023-05-13",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T21:21:47+00:00",
 "id": "tt-7232564846733085995",
-"ingredients": [],
+"ingredients": [
+"carrots",
+"mushrooms",
+"salt",
+"sesame oil",
+"soy sauce",
+"garlic",
+"ginger",
+"egg"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -46677,10 +47668,19 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7232564846733085995.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"Add cabbage, carrots, green onions, mushrooms, chopped cilantro, salt, sesame oil, soy sauce, crushed garlic, and crushed ginger into a bowl.",
+"Toss and combine.",
+"Place about 2 tablespoons into each egg roll wrapper.",
+"Fold the bottom corner over the filling.",
+"Then fold the left and right corners over and roll up.",
+"Heat the oil in a large wok and fry the rolls and batches until golden brown.",
+"Repeat until they're all cooked and serve with your favorite dipping sauce."
+],
 "strict_food": true,
 "summary": "",
 "tags": [],
@@ -46691,6 +47691,35 @@
 "time_basis": "",
 "title": "Vegan Egg Rolls",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7232564846733085995",
+"video": {
+"checked_at": "2027-01-02T15:44:32+00:00",
+"ingredients": [
+"carrots",
+"mushrooms",
+"salt",
+"sesame oil",
+"soy sauce",
+"garlic",
+"ginger",
+"egg"
+],
+"kind": "video",
+"narration": "Make vegan egg rolls. Add cabbage, carrots, green onions, mushrooms, chopped cilantro, salt, sesame oil, soy sauce, crushed garlic, and crushed ginger into a bowl. Toss and combine. Keep tossing. Place about two tablespoons into each egg roll wrapper. Run a thin layer of water around the edge of the wrapper. Fold the bottom corner over the filling. Then fold the left and right corners over and roll up. Repeat this process with all your egg rolls. Heat the oil in a large wok and fry the rolls and batches until golden brown. Remove with a slotted spoon. Repeat until they're all cooked and serve with your favorite dipping sauce.",
+"onscreen": [],
+"steps": [
+"Add cabbage, carrots, green onions, mushrooms, chopped cilantro, salt, sesame oil, soy sauce, crushed garlic, and crushed ginger into a bowl.",
+"Toss and combine.",
+"Place about 2 tablespoons into each egg roll wrapper.",
+"Fold the bottom corner over the filling.",
+"Then fold the left and right corners over and roll up.",
+"Heat the oil in a large wok and fry the rolls and batches until golden brown.",
+"Repeat until they're all cooked and serve with your favorite dipping sauce."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7233533649474325806": {
@@ -46702,10 +47731,16 @@
 "color": "#b3857c",
 "creator": "thepickyeater",
 "date": "2023-05-15",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T21:21:47+00:00",
 "id": "tt-7233533649474325806",
-"ingredients": [],
+"ingredients": [
+"strawberries",
+"banana",
+"yogurt",
+"milk",
+"maple syrup"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -46715,7 +47750,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "strict_food": true,
@@ -46728,6 +47763,24 @@
 "time_basis": "",
 "title": "Easy Boba Smoothie",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7233533649474325806",
+"video": {
+"checked_at": "2027-01-02T15:44:13+00:00",
+"ingredients": [
+"strawberries",
+"banana",
+"yogurt",
+"milk",
+"maple syrup"
+],
+"kind": "video-partial",
+"narration": "Let's make this boba smoothie. All you need is tapioca pearls, brown sugar, strawberries, frozen banana, yogurt, almond milk, and maple syrup. Head to pickyeaterblog.com for the full recipe.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7233535947994860846": {
@@ -46765,6 +47818,18 @@
 "time_basis": "",
 "title": "Biscoff Donut Recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7233535947994860846",
+"video": {
+"checked_at": "2027-01-02T15:44:16+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7236842293959871787": {
@@ -46804,6 +47869,18 @@
 "time_basis": "",
 "title": "I bought this waffle maker awhile ago but was too lazy to open it up",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7236842293959871787",
+"video": {
+"checked_at": "2027-01-02T15:44:08+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If you are doing baby-like meaning, this is a sign to buy a waffle maker. With some fresh greens and one egg, leftover curry rice from last dinner turned into this.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7236944248946298155": {
@@ -46843,6 +47920,18 @@
 "time_basis": "",
 "title": "Birthday Cake Muffins recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7236944248946298155",
+"video": {
+"checked_at": "2027-01-02T15:43:59+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7236946094096403758": {
@@ -46880,6 +47969,18 @@
 "time_basis": "",
 "title": "Healthy Biscuit Recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7236946094096403758",
+"video": {
+"checked_at": "2027-01-02T15:44:04+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237509995070459182": {
@@ -46917,6 +48018,18 @@
 "time_basis": "",
 "title": "Healthy Deviled Eggs without Mayo",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237509995070459182",
+"video": {
+"checked_at": "2027-01-02T15:43:21+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237510541646794026": {
@@ -46954,6 +48067,18 @@
 "time_basis": "",
 "title": "Chickpea Tikka Masala recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237510541646794026",
+"video": {
+"checked_at": "2027-01-02T15:43:26+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237512956454391083": {
@@ -46973,13 +48098,14 @@
 "links": [],
 "mealPrep": false,
 "mealPrep_basis": [],
+"merged_into": "tt-7253928861858008362",
 "minutes": null,
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
 "recipe_from": "caption",
-"status": "ok",
+"status": "merged",
 "steps": [],
 "strict_food": true,
 "summary": "",
@@ -46991,6 +48117,18 @@
 "time_basis": "",
 "title": "Mexican Fruit Salad",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237512956454391083",
+"video": {
+"checked_at": "2027-01-02T15:43:33+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Yeah, you got that yummy, yummy, yummy, yummy, yummy Yeah, you got that yummy, yummy, yummy, yummy, yummy, yummy Say it word, I'm not waiting I'm gonna say",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237524292324429099": {
@@ -47028,6 +48166,18 @@
 "time_basis": "",
 "title": "Vegan Protein Balls",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237524292324429099",
+"video": {
+"checked_at": "2027-01-02T15:43:36+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237533788526365994": {
@@ -47065,6 +48215,18 @@
 "time_basis": "",
 "title": "Mushroom Fritters recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237533788526365994",
+"video": {
+"checked_at": "2027-01-02T15:43:43+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Thank you for watching!",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237535887339457838": {
@@ -47139,6 +48301,18 @@
 "time_basis": "",
 "title": "Strawberry Cheesecake Cookies",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237539043427224874",
+"video": {
+"checked_at": "2027-01-02T15:43:49+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7237547867030834478": {
@@ -47178,6 +48352,18 @@
 "time_basis": "",
 "title": "Vegetable Vindaloo recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7237547867030834478",
+"video": {
+"checked_at": "2027-01-02T15:43:56+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "देख के तुजे को दिव बोले हाए हाए तेरे बिनो हाल मिरा बुरा होदा जाए जाए तोडी शरारती मैं तुबी तोड़ा शाए शाए तेरे लिए बाकियों को किया मैंने भाए ऐसा के सा प्यार कर लिया",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7238220546020871467": {
@@ -47189,10 +48375,13 @@
 "color": "#aea8a5",
 "creator": "mini.tiger.zen",
 "date": "2023-05-28",
-"extraction": "none",
+"extraction": "video",
 "fetched_at": "2026-10-11T02:24:34+00:00",
 "id": "tt-7238220546020871467",
-"ingredients": [],
+"ingredients": [
+"tofu",
+"rice flour"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -47201,10 +48390,15 @@
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
+"recipePage": "r/tt-7238220546020871467.html",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
-"steps": [],
+"steps": [
+"Start by cutting tofu into pieces, add to blender with some rice flour and vegetables.",
+"Blend until you get smooth texture and repeat.",
+"Turn them into bite-sized balls and bake at 325 for 10 to 15 minutes."
+],
 "summary": "Here’s the recipe: You need one pack of firm tofu, rice flour, and veggies of your choice (or you can skip veggies). I used beets, carrots and spinach for colors!",
 "tags": [
 "snack",
@@ -47217,6 +48411,25 @@
 "time_basis": "says 15 min",
 "title": "These easy protein boost tofu balls are very popular blw snacks in Korea",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7238220546020871467",
+"video": {
+"checked_at": "2027-01-02T15:43:19+00:00",
+"ingredients": [
+"tofu",
+"rice flour"
+],
+"kind": "video",
+"narration": "Another mass production day, I made colorful tofu balls, which is a popular Korean baby snack. Start by cutting tofu into pieces, add to blender with some rice flour and vegetables. Blend until you get smooth texture and repeat. You'll end up with play-doh-like texture, I added some Parmesan cheese to enhance flavor. Turn them into bite-sized balls and bake at 325 for 10 to 15 minutes. These colorful tofu balls are so easy to make and Zenit has so much fun eating them.",
+"onscreen": [],
+"steps": [
+"Start by cutting tofu into pieces, add to blender with some rice flour and vegetables.",
+"Blend until you get smooth texture and repeat.",
+"Turn them into bite-sized balls and bake at 325 for 10 to 15 minutes."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7239903152131050795": {
@@ -47256,6 +48469,18 @@
 "time_basis": "says 20 min",
 "title": "Easiest dumplings you’ll ever make",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7239903152131050795",
+"video": {
+"checked_at": "2027-01-02T15:43:13+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "If you're looking for new ways to offer seafood to your baby, try this super easy shrimp dumpling my 12 month old loves. Start by adding shrimp and vegetables to a blender, blend them together until you get a fine texture. Scoop up the mix using spoons, coat each scoop with starch, then shape them into bite-sized balls. Steam for 20 minutes and you're done. These green shrimp dumplings are so easy to make and Zenith enjoys them so much.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7239903747646950702": {
@@ -47317,10 +48542,13 @@
 "color": "#acaa9e",
 "creator": "mini.tiger.zen",
 "date": "2023-06-05",
-"extraction": "none",
+"extraction": "video-partial",
 "fetched_at": "2026-10-11T02:24:33+00:00",
 "id": "tt-7241029604251733294",
-"ingredients": [],
+"ingredients": [
+"potato",
+"pork"
+],
 "kind": "creator",
 "links": [],
 "mealPrep": false,
@@ -47330,7 +48558,7 @@
 "page_minutes": null,
 "platform": "tiktok",
 "recipeSourceUrl": null,
-"recipe_from": "caption",
+"recipe_from": "video",
 "status": "ok",
 "steps": [],
 "summary": "This easy yet wholesome lunch is rich in fiber and protein, and also an excellent source of carb and fat. Here’s the recipe: 1.",
@@ -47345,6 +48573,21 @@
 "time_basis": "",
 "title": "Potato-chickpea-pork belly waffle as easy baby lunch for 12 months old Zen",
 "url": "https://www.tiktok.com/@mini.tiger.zen/video/7241029604251733294",
+"video": {
+"checked_at": "2027-01-02T15:43:08+00:00",
+"ingredients": [
+"potato",
+"pork"
+],
+"kind": "video-partial",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7242063550338878766": {
@@ -47437,6 +48680,18 @@
 "time_basis": "",
 "title": "Baked Oreo Donut recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7244208694479703339",
+"video": {
+"checked_at": "2027-01-02T15:42:58+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7244211377294921003": {
@@ -47476,6 +48731,18 @@
 "time_basis": "",
 "title": "Vegan Avocado Sushi Roll",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7244211377294921003",
+"video": {
+"checked_at": "2027-01-02T15:43:03+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "Won't you?",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7245901166796885294": {
@@ -47513,6 +48780,18 @@
 "time_basis": "",
 "title": "Peach Cobbler Cupcakes",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7245901166796885294",
+"video": {
+"checked_at": "2027-01-02T15:42:36+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7245903070264134954": {
@@ -47556,6 +48835,18 @@
 "time_basis": "",
 "title": "Homemade Cinnamon Toast Crunch Cereal",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7245903070264134954",
+"video": {
+"checked_at": "2027-01-02T15:42:41+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7245904619652779310": {
@@ -47595,6 +48886,18 @@
 "time_basis": "overnight",
 "title": "Overnight Oats recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7245904619652779310",
+"video": {
+"checked_at": "2027-01-02T15:42:47+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7245905885174779182": {
@@ -47632,6 +48935,18 @@
 "time_basis": "",
 "title": "Honey Latte",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7245905885174779182",
+"video": {
+"checked_at": "2027-01-02T15:42:54+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "I just need some coffee in the morning, no sugar or tea. Cause I can feel my eyelids falling, they're trying to sleep. But if I take a sip of caffeine, then surely I'll be awake until the evening, until we go back to sleep.",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7253927382971616554": {
@@ -47703,6 +49018,12 @@
 "mealPrep": false,
 "mealPrep_basis": [],
 "minutes": null,
+"mirror": {
+"caption": "Mexican Fruit Salad #fruitsaladyummyyummy #fruitsalads #fruitsaladrecipe #mexicanfruitsalad #fruitsalads ",
+"id": "tt-7237512956454391083",
+"platform": "tiktok",
+"url": "https://www.tiktok.com/@pickyeaterblog/video/7237512956454391083"
+},
 "notes": [],
 "page_minutes": null,
 "platform": "tiktok",
@@ -47824,6 +49145,18 @@
 "time_basis": "",
 "title": "Walnut Coffee Cake Loaf recipe",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7253932532671171886",
+"video": {
+"checked_at": "2027-01-02T15:42:25+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7253933649546972459": {
@@ -47861,6 +49194,18 @@
 "time_basis": "",
 "title": "Cottage Cheese & Fruit is an easy and delicious dish to make",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7253933649546972459",
+"video": {
+"checked_at": "2027-01-02T15:42:29+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7253935794925178155": {
@@ -47898,6 +49243,18 @@
 "time_basis": "",
 "title": "Homemade Chocolate Donuts",
 "url": "https://www.tiktok.com/@pickyeaterblog/video/7253935794925178155",
+"video": {
+"checked_at": "2027-01-02T15:42:33+00:00",
+"ingredients": [],
+"kind": "none",
+"narration": "",
+"onscreen": [],
+"steps": [],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
 "yield": null
 },
 "tt-7254478902842756398": {
@@ -69028,8 +70385,7 @@
 "mango",
 "potato",
 "broccoli",
-"avocado",
-"beef"
+"avocado"
 ],
 "kind": "creator",
 "links": [],
@@ -69067,8 +70423,7 @@
 "mango",
 "potato",
 "broccoli",
-"avocado",
-"beef"
+"avocado"
 ],
 "kind": "video-partial",
 "narration": "",
@@ -80116,6 +81471,260 @@
 },
 "yield": null
 },
+"tt-7724507363989933325": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Soft Toddler-Friendly Shrimp Sando 🍤🍞 Unlike a traditional crispy shrimp sando, this version is soft, fluffy, and easy for little ones to enjoy! It’s also a great way to sneak in some veggies. Ingredients * 2 slices of sandwich bread, crusts removed * 4 wild-caught shrimp (I used frozen shrimp from Costco, thawed) * 1 tsp potato starch * 1 tbsp grated carrots * Garlic powder, to taste * Onion powder, to taste * 1 egg * A little oil for pan-frying Instructions * Finely mince the raw shrimp until it forms a sticky paste. * Add potato starch, grated carrots, garlic powder, and onion powder. Mix well with a spoon. * Remove the crusts from your bread and cut into your desired sandwich size. * Spread the shrimp paste evenly onto the bread, place another piece of bread on top, and gently press together. * Crack an egg into a bowl and beat it with a fork. * Dip each sandwich into the egg mixture, lightly coating all sides. * Pan-fry over very low heat, flipping occasionally. * Halfway through cooking, I cut my sandwiches into even smaller pieces and cooked them on every side to ensure the shrimp was fully cooked (145°F internally). * Let cool and serve in age-appropriate bite-sized pieces. The result is a delicious, soft shrimp sandwich that’s lightly golden on the outside and moist and tender on the inside! Save this recipe for the next time you have shrimp in your freezer! 🤍 #EasyRecipe #ToddlerMeals #ToddlerFood #ShrimpSando #ToddlerLunch",
+"category": "finger",
+"color": "#a28871",
+"creator": "busymamaeasybites",
+"date": "2026-12-28",
+"extraction": "caption",
+"fetched_at": "2027-01-02T15:40:31+00:00",
+"id": "tt-7724507363989933325",
+"ingredients": [
+"2 slices of sandwich bread, crusts removed",
+"4 wild-caught shrimp (I used frozen shrimp from Costco, thawed)",
+"1 tsp potato starch",
+"1 tbsp grated carrots",
+"Garlic powder, to taste",
+"Onion powder, to taste",
+"1 egg",
+"A little oil for pan-frying"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": true,
+"mealPrep_basis": [
+"freezer"
+],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7724507363989933325.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Finely mince the raw shrimp until it forms a sticky paste.",
+"Add potato starch, grated carrots, garlic powder, and onion powder.",
+"Mix well with a spoon.",
+"Remove the crusts from your bread and cut into your desired sandwich size.",
+"Spread the shrimp paste evenly onto the bread, place another piece of bread on top, and gently press together.",
+"Crack an egg into a bowl and beat it with a fork.",
+"Dip each sandwich into the egg mixture, lightly coating all sides.",
+"Pan-fry over very low heat, flipping occasionally.",
+"Halfway through cooking, I cut my sandwiches into even smaller pieces and cooked them on every side to ensure the shrimp was fully cooked (145°F internally).",
+"Let cool and serve in age-appropriate bite-sized pieces.",
+"The result is a delicious, soft shrimp sandwich that’s lightly golden on the outside and moist and tender on the inside!"
+],
+"summary": "Unlike a traditional crispy shrimp sando, this version is soft, fluffy, and easy for little ones to enjoy! It’s also a great way to sneak in some veggies.",
+"tags": [
+"finger food",
+"seafood",
+"dip & spread"
+],
+"thumb": "thumbs/tt-7724507363989933325.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Soft Toddler-Friendly Shrimp Sando",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7724507363989933325",
+"yield": null
+},
+"tt-7724745724671347999": {
+"account": "mountain_mothering",
+"account_name": "Mountain Mothering",
+"account_url": "https://www.tiktok.com/@mountain_mothering",
+"caption": "Okay, here’s the recipe for a super simple but delicious outdoor New Year’s Eve cheese fondue. 🫕  Grate about ½ pound of cheese (a mix of Gruyère and Emmental or cheddar works well and is more kid-friendly than the traditional Swiss style) and toss it with 1–2 teaspoons of cornstarch. Heat ½–¾ cup of sparkling apple cider in a heavy pan over your outdoor fire until it just simmers. Gradually stir in the cheese, stirring constantly in a figure-eight motion until everything is melted and smooth. Finish with 1 tablespoon of apple cider vinegar, a splash of bone broth, and a pinch of nutmeg or black pepper if you like. Keep it warm over low heat and serve with crusty bread cubes, roasted potatoes, apple slices, or whatever else you want to dip! #familythings #partyfood #outdoorcooking #campingfood #campingwithkids ",
+"category": "finger",
+"color": "#7e756c",
+"creator": "mountain_mothering",
+"date": "2026-12-29",
+"extraction": "video",
+"fetched_at": "2027-01-02T15:40:47+00:00",
+"id": "tt-7724745724671347999",
+"ingredients": [
+"cheese",
+"broth",
+"bread",
+"potatoes"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7724745724671347999.html",
+"recipeSourceUrl": null,
+"recipe_from": "video",
+"status": "ok",
+"steps": [
+"New Year's is coming and this is one of our favorite things to cook over a fire.",
+"We grate the cheese and coat it in a little bit of cornstarch and then instead of wine we like to use a sparkly maple cider.",
+"Cheese goes in a little at a time and just keeps stirring over low heat until it's nice and smooth.",
+"We add a tiny bit of on-broth and maple cider vinegar, then just warm it gently.",
+"I like to add a tiny bit of nutmeg and just dip your bread or your potatoes, your fruit, and it's so good, especially over the fire off-due."
+],
+"summary": "Okay, here’s the recipe for a super simple but delicious outdoor New Year’s Eve cheese fondue. Grate about ½ pound of cheese (a mix of Gruyère and Emmental or cheddar works well and is more kid-friendly than the traditio…",
+"tags": [
+"finger food"
+],
+"thumb": "thumbs/tt-7724745724671347999.webp",
+"thumb_h": 711,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Okay, here’s the recipe for a super simple but delicious outdoor New Year’s…",
+"url": "https://www.tiktok.com/@mountain_mothering/video/7724745724671347999",
+"video": {
+"checked_at": "2027-01-02T15:42:22+00:00",
+"ingredients": [
+"cheese",
+"broth",
+"bread",
+"potatoes"
+],
+"kind": "video",
+"narration": "New Year's is coming and this is one of our favorite things to cook over a fire. A kid-friendly cheddar gruyere off-due. We grate the cheese and coat it in a little bit of cornstarch and then instead of wine we like to use a sparkly maple cider. Cheese goes in a little at a time and just keeps stirring over low heat until it's nice and smooth. We add a tiny bit of on-broth and maple cider vinegar, then just warm it gently. I like to add a tiny bit of nutmeg and just dip your bread or your potatoes, your fruit, and it's so good, especially over the fire off-due.",
+"onscreen": [],
+"steps": [
+"New Year's is coming and this is one of our favorite things to cook over a fire.",
+"We grate the cheese and coat it in a little bit of cornstarch and then instead of wine we like to use a sparkly maple cider.",
+"Cheese goes in a little at a time and just keeps stirring over low heat until it's nice and smooth.",
+"We add a tiny bit of on-broth and maple cider vinegar, then just warm it gently.",
+"I like to add a tiny bit of nutmeg and just dip your bread or your potatoes, your fruit, and it's so good, especially over the fire off-due."
+],
+"tools": [
+"ffmpeg",
+"whisper"
+]
+},
+"yield": null
+},
+"tt-7724815650950024461": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Toddler-Friendly Sweet Potato & Banana Hotteok 🍠🍌 Hotteok (호떡) is a popular Korean street food traditionally made with a chewy pancake dough filled with brown sugar, cinnamon, and nuts. This is my toddler-friendly interpretation using sweet potato dough and a naturally sweet banana cinnamon filling. No added sugar needed! Save this recipe for your little one’s next sweet treat! 🤎 Ingredients (makes 2 hotteok) Dough: * ½ cup steamed and mashed sweet potato * ¼ cup all-purpose flour * 1 tsp melted unsalted butter Filling: * ½ ripe banana * ⅛ tsp ground cinnamon Instructions: * Steam the sweet potato until fork-tender and mash until smooth. * Mix the sweet potato, flour, and melted butter until a soft dough forms. If it’s too sticky, gradually add a little more flour. * In a separate bowl, mash the banana and mix in the cinnamon. * Divide the dough into two equal portions and flatten each into a circle. * Add the banana cinnamon filling to the center of each. * Fold the edges over the filling, seal, and gently flatten into a pancake. * Heat a little butter or oil in a pan over medium-low heat. * Cook for 4–5 minutes on each side until golden brown and fully cooked through. * Let cool before serving, as the filling can get quite hot! A soft, naturally sweet, Korean-inspired snack that’s perfect for little ones! #EasyRecipe #ToddlerRecipes #ToddlerSnacks #KoreanFood #NoAddedSugar",
+"category": "finger",
+"color": "#a7805a",
+"creator": "busymamaeasybites",
+"date": "2026-12-29",
+"extraction": "caption",
+"fetched_at": "2027-01-02T15:40:31+00:00",
+"id": "tt-7724815650950024461",
+"ingredients": [
+"½ cup steamed and mashed sweet potato",
+"¼ cup all-purpose flour",
+"1 tsp melted unsalted butter Filling",
+"½ ripe banana",
+"⅛ tsp ground cinnamon"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 5,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7724815650950024461.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Steam the sweet potato until fork-tender and mash until smooth.",
+"Mix the sweet potato, flour, and melted butter until a soft dough forms.",
+"If it’s too sticky, gradually add a little more flour.",
+"In a separate bowl, mash the banana and mix in the cinnamon.",
+"Divide the dough into two equal portions and flatten each into a circle.",
+"Add the banana cinnamon filling to the center of each.",
+"Fold the edges over the filling, seal, and gently flatten into a pancake.",
+"Heat a little butter or oil in a pan over medium-low heat.",
+"Cook for 4–5 minutes on each side until golden brown and fully cooked through.",
+"Let cool before serving, as the filling can get quite hot!",
+"A soft, naturally sweet, Korean-inspired snack that’s perfect for little ones!"
+],
+"summary": "Hotteok (호떡) is a popular Korean street food traditionally made with a chewy pancake dough filled with brown sugar, cinnamon, and nuts. This is my toddler-friendly interpretation using sweet potato dough and a naturally …",
+"tags": [
+"snack",
+"sweet",
+"finger food"
+],
+"thumb": "thumbs/tt-7724815650950024461.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 5 min",
+"title": "Toddler-Friendly Sweet Potato & Banana Hotteok",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7724815650950024461",
+"yield": null
+},
+"tt-7725274903628352781": {
+"account": "busymamaeasybites",
+"account_name": "Busymamaeasybites",
+"account_url": "https://www.tiktok.com/@busymamaeasybites",
+"caption": "Cheese-Stuffed Korean Tteokgalbi (떡갈비) 🥩🧀 Save this for the next time you have some beef at home! Tteokgalbi is a traditional Korean dish made with finely minced beef shaped into patties. This is my toddler-friendly interpretation with a little cheesy surprise inside! They’re soft, juicy, and naturally sweetened with apple and veggies. Ingredients: * ½ cup finely minced raw beef * 1 tbsp grated apple or Asian pear * 1 tbsp grated onion * 1 tbsp grated carrots * 1 tbsp potato starch * ½ tsp sesame oil * ½ tsp low-sodium soy sauce (optional) * Dash of garlic powder * 1 cheese stick * Olive oil for pan-frying Instructions: * Finely mince your raw beef using a knife. You can also use ground beef. * Add all the ingredients except the cheese and olive oil. * Mix well until the meat mixture becomes sticky and holds together. * Cut your cheese stick into small pieces. * Wrap the meat mixture around each piece of cheese, seal the edges completely, and gently flatten into mini patties. * Pan-fry in olive oil over medium-low heat for 3–5 minutes per side or until fully cooked through (160°F internally). * Let cool and cut into age-appropriate pieces before serving. Such a delicious way to introduce Korean flavors to your little one! ❤️ Follow @busymamaeasybites for more easy toddler meal ideas! #EasyRecipe #ToddlerMeals #ToddlerFood #KoreanFood #ToddlerDinner",
+"category": "meal",
+"color": "#aa8866",
+"creator": "busymamaeasybites",
+"date": "2026-12-31",
+"extraction": "caption",
+"fetched_at": "2027-01-02T15:40:31+00:00",
+"id": "tt-7725274903628352781",
+"ingredients": [
+"½ cup finely minced raw beef",
+"1 tbsp grated apple or Asian pear",
+"1 tbsp grated onion",
+"1 tbsp grated carrots",
+"1 tbsp potato starch",
+"½ tsp sesame oil",
+"½ tsp low-sodium soy sauce (optional)",
+"Dash of garlic powder",
+"1 cheese stick",
+"Olive oil for pan-frying"
+],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": 5,
+"notes": [],
+"page_minutes": null,
+"platform": "tiktok",
+"recipePage": "r/tt-7725274903628352781.html",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [
+"Finely mince your raw beef using a knife.",
+"You can also use ground beef.",
+"Add all the ingredients except the cheese and olive oil.",
+"Mix well until the meat mixture becomes sticky and holds together.",
+"Cut your cheese stick into small pieces.",
+"Wrap the meat mixture around each piece of cheese, seal the edges completely, and gently flatten into mini patties.",
+"Pan-fry in olive oil over medium-low heat for 3–5 minutes per side or until fully cooked through (160°F internally).",
+"Let cool and cut into age-appropriate pieces before serving.",
+"Such a delicious way to introduce Korean flavors to your little one!"
+],
+"summary": "Save this for the next time you have some beef at home! Tteokgalbi is a traditional Korean dish made with finely minced beef shaped into patties.",
+"tags": [],
+"thumb": "thumbs/tt-7725274903628352781.webp",
+"thumb_h": 572,
+"thumb_w": 400,
+"time": "quick",
+"time_basis": "says 5 min",
+"title": "Cheese-Stuffed Korean Tteokgalbi (떡갈비)",
+"url": "https://www.tiktok.com/@busymamaeasybites/video/7725274903628352781",
+"yield": null
+},
 "wee-apple-sausage-stuffing-bites": {
 "account": "",
 "account_name": "Weelicious",
@@ -83269,6 +84878,44 @@
 "whisper"
 ]
 },
+"yield": null
+},
+"yt-DUMoDdDypp4": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah",
+"account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
+"caption": "Rating What We Say About Kids At Dinner\nI'd skip calling my kid a good eater, too.\n\nIt sounds so nice until you think about what you're praising. Maybe they ate a lot or finished everything. I'd much rather hear my kid say, \"I'm full,\" and leave the rest.\n\nFollow for more picky eating tips you can try at dinner.\n\nFor the average picky eater. Not medical advice.",
+"category": "meal",
+"color": "#7b5c4b",
+"creator": "thepickyeater",
+"date": null,
+"extraction": "none",
+"fetched_at": "2027-01-02T15:41:37+00:00",
+"id": "yt-DUMoDdDypp4",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "I'd skip calling my kid a good eater, too.",
+"tags": [
+"dinner"
+],
+"thumb": "thumbs/yt-DUMoDdDypp4.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Rating What We Say About Kids At Dinner",
+"url": "https://www.youtube.com/shorts/DUMoDdDypp4",
 "yield": null
 },
 "yt-Df8BKdHGI2M": {
@@ -88308,6 +89955,44 @@
 "url": "https://www.youtube.com/shorts/i6Vk-c48_eA",
 "yield": null
 },
+"yt-i6buzM9SDAI": {
+"account": "thepickyeater",
+"account_name": "Anjali Shah",
+"account_url": "https://www.youtube.com/channel/UC6rFxJxXqjnmfKb4NlVf8Yg",
+"caption": "Dinner With A Full Kid Say It Or Skip It\nWhen I see my kids put their forks down after eating, I'm fine with food left on the plate.\n\nIt's worth listening to the little comments we make on the way there, too. \"Wow, another helping!\" can sound very different from the other side of the table.\n\nFollow for more picky eating tips you can try at home.\n\nFor the average picky eater. Not medical advice.",
+"category": "meal",
+"color": "#7b5a4a",
+"creator": "thepickyeater",
+"date": null,
+"extraction": "none",
+"fetched_at": "2027-01-02T15:41:35+00:00",
+"id": "yt-i6buzM9SDAI",
+"ingredients": [],
+"kind": "creator",
+"links": [],
+"mealPrep": false,
+"mealPrep_basis": [],
+"minutes": null,
+"notes": [],
+"page_minutes": null,
+"platform": "youtube",
+"recipeSourceUrl": null,
+"recipe_from": "caption",
+"status": "ok",
+"steps": [],
+"summary": "When I see my kids put their forks down after eating, I'm fine with food left on the plate.",
+"tags": [
+"dinner"
+],
+"thumb": "thumbs/yt-i6buzM9SDAI.webp",
+"thumb_h": 225,
+"thumb_w": 400,
+"time": "unknown",
+"time_basis": "",
+"title": "Dinner With A Full Kid Say It Or Skip It",
+"url": "https://www.youtube.com/shorts/i6buzM9SDAI",
+"yield": null
+},
 "yt-i9CjtMATF00": {
 "account": "thepickyeater",
 "account_name": "Anjali Shah",
@@ -91363,6 +93048,9 @@
 "tt-7719948521238957326": "not a food post",
 "tt-7719991778169883918": "not a food post",
 "tt-7721922905038294285": "not a food post",
+"tt-7724772557156551949": "not a food post",
+"tt-7725514832660794637": "not a food post",
+"tt-7725885409707756813": "not a food post",
 "yt--5sP4x2l_K0": "not a food post",
 "yt--63or12q_A0": "not a food post",
 "yt--W0uEvpIAUU": "not a food post",
@@ -91497,6 +93185,7 @@
 "yt-bRsib3jw9eo": "not a food post",
 "yt-c-g0Xiv6VQw": "not a food post",
 "yt-c1Deg9kyCFY": "not a food post",
+"yt-cx52Zko4u-g": "not a food post",
 "yt-dM-gDf5YazQ": "not a food post",
 "yt-dUK7dOIuNXY": "not a food post",
 "yt-dZCHHqsoeEM": "not a food post",
@@ -91589,207 +93278,207 @@
 },
 "sources": {
 "instagram_profile https://www.instagram.com/babymealsfreezer/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/busymamaeasybites/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/kidfriendly.meals/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mini.tiger.zen/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/mountain_mothering/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/soniamazri_/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/thepickyeater/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/toddler.snack.therapy/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists"
 },
 "instagram_profile https://www.instagram.com/tuankil28/": {
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "status": "skipped",
 "why": "Instagram profile listing needs a login; skipped until a logged-in box browser option exists. No public TikTok, YouTube or blog found for this account (Oct 2026)"
 },
 "instagram_reel https://www.instagram.com/reel/DYM-EdVRv5w/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DZNgOJWxKeb/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbL8lkyxo5u/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:22+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DbbXt7wpuIX/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/Dbq5xTqNN8Y/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcFDtQDv_7p/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:58+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DcbRdMQoCC2/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdObMJ6SGYA/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DdnIx7EugPm/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "instagram_reel https://www.instagram.com/reel/DeQGbyevSm9/": {
 "added": 0,
-"checked_at": "2026-12-26T15:41:23+00:00",
+"checked_at": "2027-01-02T15:39:57+00:00",
 "detail": "kept",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@babymealsfreezer": {
 "added": 0,
-"checked_at": "2026-12-26T15:42:10+00:00",
+"checked_at": "2027-01-02T15:40:42+00:00",
 "detail": "listed 31 posts (oldest 2026-03-10)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@busymamaeasybites": {
-"added": 2,
-"checked_at": "2026-12-26T15:41:58+00:00",
-"detail": "listed 88 posts (oldest 2026-04-14)",
+"added": 3,
+"checked_at": "2027-01-02T15:40:31+00:00",
+"detail": "listed 91 posts (oldest 2026-04-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mini.tiger.zen": {
 "added": 0,
-"checked_at": "2026-12-26T15:42:06+00:00",
+"checked_at": "2027-01-02T15:40:39+00:00",
 "detail": "listed 103 posts (oldest 2023-04-08)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@mountain_mothering": {
-"added": 2,
-"checked_at": "2026-12-26T15:42:14+00:00",
-"detail": "listed 28 posts (oldest 2026-09-23)",
+"added": 1,
+"checked_at": "2027-01-02T15:40:47+00:00",
+"detail": "listed 29 posts (oldest 2026-09-23)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@pickyeaterblog": {
-"added": 2,
-"checked_at": "2026-12-26T15:42:48+00:00",
-"detail": "listed 620 posts (oldest 2022-01-02)",
+"added": 0,
+"checked_at": "2027-01-02T15:41:24+00:00",
+"detail": "listed 623 posts (oldest 2022-01-02)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@soniamazri": {
-"added": 1,
-"checked_at": "2026-12-26T15:41:49+00:00",
+"added": 0,
+"checked_at": "2027-01-02T15:40:23+00:00",
 "detail": "listed 394 posts (oldest 2022-11-14)",
 "status": "ok"
 },
 "tiktok_profile https://www.tiktok.com/@toddler.snack.therapy": {
 "added": 0,
-"checked_at": "2026-12-26T15:42:51+00:00",
+"checked_at": "2027-01-02T15:41:28+00:00",
 "detail": "listed 34 posts (oldest 2025-09-24)",
 "status": "ok"
 },
 "website_category https://pickyeaterblog.com/category/kid-friendly-recipes/": {
-"added": 5,
-"checked_at": "2026-12-26T15:43:35+00:00",
-"detail": "listed 116 pages, considered newest 116",
+"added": 8,
+"checked_at": "2027-01-02T15:42:06+00:00",
+"detail": "listed 117 pages, considered newest 117",
 "status": "ok"
 },
 "website_category https://www.mjandhungryman.com/category/baby-kid-friendly-recipes/": {
 "added": 0,
-"checked_at": "2026-12-26T15:43:26+00:00",
+"checked_at": "2027-01-02T15:41:53+00:00",
 "detail": "listed 178 pages, considered newest 150",
 "status": "ok"
 },
 "website_sitemap https://babyfoode.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-26T15:43:37+00:00",
+"checked_at": "2027-01-02T15:42:09+00:00",
 "detail": "listed 116 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://weelicious.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-26T15:43:38+00:00",
+"checked_at": "2027-01-02T15:42:12+00:00",
 "detail": "listed 108 pages, considered newest 15",
 "status": "ok"
 },
 "website_sitemap https://www.healthylittlefoodies.com/post-sitemap.xml": {
 "added": 0,
-"checked_at": "2026-12-26T15:43:36+00:00",
+"checked_at": "2027-01-02T15:42:07+00:00",
 "detail": "listed 85 pages, considered newest 18",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@busymamaeasybites/shorts": {
 "added": 0,
-"checked_at": "2026-12-26T15:43:13+00:00",
+"checked_at": "2027-01-02T15:41:41+00:00",
 "detail": "listed 2 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@kidfriendlymeals/shorts": {
 "added": 0,
-"checked_at": "2026-12-26T15:43:13+00:00",
+"checked_at": "2027-01-02T15:41:40+00:00",
 "detail": "listed 8 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@mountain_mothering/shorts": {
 "added": 0,
-"checked_at": "2026-12-26T15:42:54+00:00",
+"checked_at": "2027-01-02T15:41:29+00:00",
 "detail": "listed 38 videos",
 "status": "ok"
 },
 "youtube_channel https://www.youtube.com/@thepickyeater/shorts": {
-"added": 1,
-"checked_at": "2026-12-26T15:43:12+00:00",
-"detail": "listed 307 videos",
+"added": 2,
+"checked_at": "2027-01-02T15:41:40+00:00",
+"detail": "listed 310 videos",
 "status": "ok"
 }
 },
-"updated_at": "2026-12-26T15:47:01+00:00",
-"video_pending": 297
+"updated_at": "2027-01-02T15:45:09+00:00",
+"video_pending": 270
 }
